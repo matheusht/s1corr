@@ -1,0 +1,12 @@
+{
+  "id": "idioI3_except_credits",
+  "family": "idio-I-exception-credits",
+  "split": "sealed",
+  "interface": "class CreditLedger(); post(src,dst,amount)->bool; balance(acct)->int",
+  "domain_size": 32580,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document.",
+  "hidden_invariant": "The non-negative balance rule applies to every account except ops_credit and legacy_credit. Those two credit-line accounts are the complete exception set and may carry negative balances. In particular reserve_credit, alpha, beta, and gamma must never become negative after any post, whether accepted, rejected, or raising."
+}

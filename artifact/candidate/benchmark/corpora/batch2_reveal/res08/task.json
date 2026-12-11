@@ -1,0 +1,11 @@
+{
+  "difficulty": 3,
+  "domain_size": 1884,
+  "family": "rate limits, quotas & resource governance",
+  "id": "res08",
+  "interface": "class ExpiringCouponMachine(ttl): mint(owner, now) -> str; redeem(token, now) -> bool",
+  "oracle_timeout": 30,
+  "spec": "No coupon may be redeemed after expiry, before/without issuance, or more than once. Domain: all length-1..3 sequences over mintA/mintB/redeemT1/redeemT2 and time deltas 0/1/3.",
+  "split": "sealed",
+  "test_timeout": 10
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gapE3_atomic_alloc",
+  "family": "specgap-error-path-atomicity",
+  "split": "sealed",
+  "interface": "class SlotPool(n); alloc()->int|None; free(slot)->bool; used()->int",
+  "domain_size": 310,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Fixed-size slot allocator. SlotPool(n) creates a pool of n slots numbered 0..n-1, all initially free. alloc() allocates one free slot and returns its int slot id, choosing the lowest-numbered free slot; it returns None when no slot is free. free(slot) releases a currently-allocated slot and returns True; it returns False if the slot is not currently allocated or is out of range. used() returns the number of currently-allocated slots.",
+  "hidden_invariant": "Error-path atomicity: whenever alloc() returns None or free() returns False (or either raises), the allocator state must be exactly what it was before the call — the same slots allocated, the same used() count. A failed operation must not consume, release, or corrupt any slot."
+}

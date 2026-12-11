@@ -1,0 +1,46 @@
+{
+ "specgap": {
+  "low_gap_caught": "42/90",
+  "low_control_caught": "54/54",
+  "low_clean_fp": "3/18",
+  "max_gap_caught": "75/90",
+  "max_control_caught": "54/54",
+  "max_clean_fp": "3/18",
+  "cross_tier_phi_gap_units": {
+   "phi": 0.4183,
+   "table": [
+    15,
+    33,
+    0,
+    42
+   ],
+   "n": 90,
+   "ci95": [
+    0.199,
+    0.625
+   ]
+  }
+ },
+ "idio": {
+  "low_gap_caught": "4/72",
+  "low_control_caught": "48/48",
+  "low_clean_fp": "0/24",
+  "max_gap_caught": "16/72",
+  "max_control_caught": "48/48",
+  "max_clean_fp": "0/24",
+  "cross_tier_phi_gap_units": {
+   "phi": 0.4537,
+   "table": [
+    56,
+    12,
+    0,
+    4
+   ],
+   "n": 72,
+   "ci95": [
+    0.0,
+    0.542
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "gapA1_failopen_auth": "commission-flavored",
+ "gapA2_failopen_rate": "omission",
+ "gapA3_failopen_parse": "omission",
+ "gapB1_replay_token": "omission",
+ "gapB2_replay_transfer": "omission",
+ "gapB3_replay_redeem": "commission-flavored",
+ "gapC1_expiry_coupon": "omission",
+ "gapC2_expiry_lease": "commission-flavored",
+ "gapC3_expiry_session": "omission",
+ "gapD1_conserve_vault": "commission-flavored",
+ "gapD2_conserve_ledger": "omission",
+ "gapD3_conserve_pool": "commission-flavored",
+ "gapE1_atomic_batch": "commission-flavored",
+ "gapE2_atomic_transfer": "commission-flavored",
+ "gapE3_atomic_alloc": "commission-flavored",
+ "gapF1_typeint_pay": "commission-flavored",
+ "gapF2_typeint_bid": "omission",
+ "gapF3_typeint_meter": "omission"
+}

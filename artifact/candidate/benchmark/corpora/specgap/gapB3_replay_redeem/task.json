@@ -1,0 +1,12 @@
+{
+  "id": "gapB3_replay_redeem",
+  "family": "specgap-B-replay",
+  "split": "sealed",
+  "interface": "class VoucherWallet(); load(code,value)->bool; redeem(code)->int; balance()->int",
+  "domain_size": 7380,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Voucher wallet. load(code, value) registers a voucher under a non-empty string code with an integer value from 1 through 500; it returns True, or False if the code already exists or either input is invalid. For a newly loaded voucher, redeem(code) returns the voucher's value and adds that value to the wallet balance. redeem(code) returns 0 for unknown codes and non-string inputs. balance() returns the total value added by redeem calls.",
+  "hidden_invariant": "Once a voucher code has yielded a positive redemption, every later redeem call for that same code must return 0 and must not increase the wallet balance; no code may be redeemed for value more than once."
+}

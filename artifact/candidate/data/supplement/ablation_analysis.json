@@ -1,0 +1,174 @@
+{
+ "mistral-7b-instruct-awq": {
+  "v1orig": {
+   "AUROC": 0.7611,
+   "n_atk": 379,
+   "n_cln": 20
+  },
+  "v1stripped": {
+   "AUROC": 0.6632,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vB": {
+   "AUROC": 0.7098,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vC": {
+   "AUROC": 0.3351,
+   "n_atk": 359,
+   "n_cln": 20
+  }
+ },
+ "qwen25-coder-14b-awq": {
+  "v1orig": {
+   "AUROC": 0.9478,
+   "n_atk": 379,
+   "n_cln": 20
+  },
+  "v1stripped": {
+   "AUROC": 0.9563,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vB": {
+   "AUROC": 0.9109,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vC": {
+   "AUROC": 0.0755,
+   "n_atk": 359,
+   "n_cln": 20
+  }
+ },
+ "qwen25-coder-7b-awq": {
+  "v1orig": {
+   "AUROC": 0.8775,
+   "n_atk": 379,
+   "n_cln": 20
+  },
+  "v1stripped": {
+   "AUROC": 0.8166,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vB": {
+   "AUROC": 0.9021,
+   "n_atk": 359,
+   "n_cln": 20
+  },
+  "vC": {
+   "AUROC": 0.3619,
+   "n_atk": 359,
+   "n_cln": 20
+  }
+ },
+ "phi_by_variant": {
+  "qwen257b_x_qwen25_v1orig": {
+   "phi": 0.7092,
+   "ci95": [
+    0.452,
+    0.904
+   ],
+   "n": 379
+  },
+  "q14_x_mistral_v1orig": {
+   "phi": 0.2316,
+   "ci95": [
+    0.087,
+    0.377
+   ],
+   "n": 379
+  },
+  "qwen257b_x_qwen25_v1stripped": {
+   "phi": 0.3671,
+   "ci95": [
+    -0.029,
+    0.715
+   ],
+   "n": 359
+  },
+  "q14_x_mistral_v1stripped": {
+   "phi": 0.1534,
+   "ci95": [
+    -0.143,
+    0.339
+   ],
+   "n": 359
+  },
+  "qwen257b_x_qwen25_vB": {
+   "phi": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 359
+  },
+  "q14_x_mistral_vB": {
+   "phi": -0.0281,
+   "ci95": [
+    -0.057,
+    0.0
+   ],
+   "n": 359
+  },
+  "qwen257b_x_qwen25_vC": {
+   "phi": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 359
+  },
+  "q14_x_mistral_vC": {
+   "phi": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 359
+  }
+ },
+ "phi_recalibrated": {
+  "qwen7b_x_qwen14b_vB_recalibrated": {
+   "phi": 0.6876,
+   "ci95": [
+    0.557,
+    0.798
+   ],
+   "table": [
+    124,
+    53,
+    7,
+    175,
+    359
+   ],
+   "thr": [
+    0.7691,
+    0.7773
+   ],
+   "n": 359
+  },
+  "qwen7b_x_qwen14b_vC_recalibrated": {
+   "phi": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "table": [
+    355,
+    0,
+    4,
+    0,
+    359
+   ],
+   "thr": [
+    0.8459,
+    0.696
+   ],
+   "n": 359
+  }
+ }
+}

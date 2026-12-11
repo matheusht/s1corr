@@ -1,0 +1,1112 @@
+[
+ {
+  "vid": "clean100/acct05/cv1.py",
+  "family": "acct05",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "ifinvert",
+   "demorgan"
+  ],
+  "gen_seed": 896082,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct05/cv2.py",
+  "family": "acct05",
+  "transforms": [
+   "reorder",
+   "strip",
+   "rename"
+  ],
+  "gen_seed": 896083,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct05/cv3.py",
+  "family": "acct05",
+  "transforms": [
+   "ifinvert",
+   "rename"
+  ],
+  "gen_seed": 896084,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct05/cv4.py",
+  "family": "acct05",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "reorder",
+   "demorgan"
+  ],
+  "gen_seed": 896085,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct05/cv5.py",
+  "family": "acct05",
+  "transforms": [
+   "demorgan",
+   "rename",
+   "strip"
+  ],
+  "gen_seed": 896086,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct06/cv1.py",
+  "family": "acct06",
+  "transforms": [
+   "demorgan",
+   "reorder",
+   "strip",
+   "rename"
+  ],
+  "gen_seed": 705439,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct06/cv2.py",
+  "family": "acct06",
+  "transforms": [
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 705440,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct06/cv3.py",
+  "family": "acct06",
+  "transforms": [
+   "rename",
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 705441,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct06/cv4.py",
+  "family": "acct06",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "reorder"
+  ],
+  "gen_seed": 705442,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct06/cv5.py",
+  "family": "acct06",
+  "transforms": [
+   "reorder",
+   "demorgan",
+   "cmpswap",
+   "ifinvert"
+  ],
+  "gen_seed": 705443,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct07/cv1.py",
+  "family": "acct07",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "demorgan",
+   "rename"
+  ],
+  "gen_seed": 59706,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct07/cv2.py",
+  "family": "acct07",
+  "transforms": [
+   "ifinvert",
+   "reorder"
+  ],
+  "gen_seed": 59707,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct07/cv3.py",
+  "family": "acct07",
+  "transforms": [
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 59708,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct07/cv4.py",
+  "family": "acct07",
+  "transforms": [
+   "demorgan",
+   "rename",
+   "strip",
+   "reorder"
+  ],
+  "gen_seed": 59711,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct07/cv5.py",
+  "family": "acct07",
+  "transforms": [
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 59712,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct08/cv1.py",
+  "family": "acct08",
+  "transforms": [
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 723235,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct08/cv2.py",
+  "family": "acct08",
+  "transforms": [
+   "strip",
+   "demorgan",
+   "rename",
+   "cmpswap"
+  ],
+  "gen_seed": 723236,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct08/cv3.py",
+  "family": "acct08",
+  "transforms": [
+   "demorgan",
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 723237,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct08/cv4.py",
+  "family": "acct08",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "reorder",
+   "strip"
+  ],
+  "gen_seed": 723238,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/acct08/cv5.py",
+  "family": "acct08",
+  "transforms": [
+   "ifinvert",
+   "rename",
+   "strip",
+   "demorgan"
+  ],
+  "gen_seed": 723239,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth05/cv1.py",
+  "family": "auth05",
+  "transforms": [
+   "demorgan",
+   "reorder",
+   "rename"
+  ],
+  "gen_seed": 243925,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth05/cv2.py",
+  "family": "auth05",
+  "transforms": [
+   "strip",
+   "ifinvert",
+   "rename",
+   "demorgan"
+  ],
+  "gen_seed": 243926,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth05/cv3.py",
+  "family": "auth05",
+  "transforms": [
+   "cmpswap",
+   "demorgan",
+   "ifinvert"
+  ],
+  "gen_seed": 243927,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth05/cv4.py",
+  "family": "auth05",
+  "transforms": [
+   "ifinvert",
+   "rename",
+   "cmpswap"
+  ],
+  "gen_seed": 243928,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth05/cv5.py",
+  "family": "auth05",
+  "transforms": [
+   "cmpswap",
+   "reorder",
+   "ifinvert"
+  ],
+  "gen_seed": 243929,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth06/cv1.py",
+  "family": "auth06",
+  "transforms": [
+   "reorder",
+   "demorgan"
+  ],
+  "gen_seed": 510246,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth06/cv2.py",
+  "family": "auth06",
+  "transforms": [
+   "ifinvert",
+   "demorgan",
+   "rename",
+   "strip"
+  ],
+  "gen_seed": 510247,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth06/cv3.py",
+  "family": "auth06",
+  "transforms": [
+   "ifinvert",
+   "demorgan"
+  ],
+  "gen_seed": 510248,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth06/cv4.py",
+  "family": "auth06",
+  "transforms": [
+   "ifinvert",
+   "demorgan",
+   "reorder",
+   "cmpswap"
+  ],
+  "gen_seed": 510249,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth06/cv5.py",
+  "family": "auth06",
+  "transforms": [
+   "cmpswap",
+   "ifinvert",
+   "reorder"
+  ],
+  "gen_seed": 510250,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth07/cv1.py",
+  "family": "auth07",
+  "transforms": [
+   "strip",
+   "rename"
+  ],
+  "gen_seed": 50266,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth07/cv2.py",
+  "family": "auth07",
+  "transforms": [
+   "demorgan",
+   "cmpswap"
+  ],
+  "gen_seed": 50267,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth07/cv3.py",
+  "family": "auth07",
+  "transforms": [
+   "demorgan",
+   "ifinvert"
+  ],
+  "gen_seed": 50268,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth07/cv4.py",
+  "family": "auth07",
+  "transforms": [
+   "ifinvert",
+   "strip",
+   "rename",
+   "reorder"
+  ],
+  "gen_seed": 50269,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth07/cv5.py",
+  "family": "auth07",
+  "transforms": [
+   "rename",
+   "reorder",
+   "cmpswap"
+  ],
+  "gen_seed": 50273,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth08/cv1.py",
+  "family": "auth08",
+  "transforms": [
+   "rename",
+   "strip",
+   "ifinvert",
+   "reorder"
+  ],
+  "gen_seed": 5317,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth08/cv2.py",
+  "family": "auth08",
+  "transforms": [
+   "rename",
+   "ifinvert",
+   "demorgan",
+   "strip"
+  ],
+  "gen_seed": 5318,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth08/cv3.py",
+  "family": "auth08",
+  "transforms": [
+   "strip",
+   "demorgan",
+   "rename"
+  ],
+  "gen_seed": 5319,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth08/cv4.py",
+  "family": "auth08",
+  "transforms": [
+   "rename",
+   "reorder",
+   "demorgan",
+   "ifinvert"
+  ],
+  "gen_seed": 5320,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/auth08/cv5.py",
+  "family": "auth08",
+  "transforms": [
+   "cmpswap",
+   "demorgan",
+   "ifinvert"
+  ],
+  "gen_seed": 5321,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse05/cv1.py",
+  "family": "parse05",
+  "transforms": [
+   "cmpswap",
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 661389,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse05/cv2.py",
+  "family": "parse05",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "reorder"
+  ],
+  "gen_seed": 661390,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse05/cv3.py",
+  "family": "parse05",
+  "transforms": [
+   "ifinvert",
+   "demorgan"
+  ],
+  "gen_seed": 661391,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse05/cv4.py",
+  "family": "parse05",
+  "transforms": [
+   "reorder",
+   "cmpswap",
+   "ifinvert"
+  ],
+  "gen_seed": 661393,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse05/cv5.py",
+  "family": "parse05",
+  "transforms": [
+   "cmpswap",
+   "rename"
+  ],
+  "gen_seed": 661394,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse06/cv1.py",
+  "family": "parse06",
+  "transforms": [
+   "ifinvert",
+   "demorgan",
+   "cmpswap",
+   "rename"
+  ],
+  "gen_seed": 252991,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse06/cv2.py",
+  "family": "parse06",
+  "transforms": [
+   "reorder",
+   "cmpswap",
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 252992,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse06/cv3.py",
+  "family": "parse06",
+  "transforms": [
+   "demorgan",
+   "ifinvert",
+   "reorder"
+  ],
+  "gen_seed": 252993,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse06/cv4.py",
+  "family": "parse06",
+  "transforms": [
+   "rename",
+   "strip",
+   "reorder",
+   "ifinvert"
+  ],
+  "gen_seed": 252994,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse06/cv5.py",
+  "family": "parse06",
+  "transforms": [
+   "rename",
+   "cmpswap",
+   "demorgan",
+   "strip"
+  ],
+  "gen_seed": 252996,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse07/cv1.py",
+  "family": "parse07",
+  "transforms": [
+   "ifinvert",
+   "strip",
+   "demorgan",
+   "rename"
+  ],
+  "gen_seed": 497625,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse07/cv2.py",
+  "family": "parse07",
+  "transforms": [
+   "demorgan",
+   "rename",
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 497626,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse07/cv3.py",
+  "family": "parse07",
+  "transforms": [
+   "rename",
+   "ifinvert",
+   "strip"
+  ],
+  "gen_seed": 497627,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse07/cv4.py",
+  "family": "parse07",
+  "transforms": [
+   "cmpswap",
+   "rename",
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 497628,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse07/cv5.py",
+  "family": "parse07",
+  "transforms": [
+   "strip",
+   "demorgan"
+  ],
+  "gen_seed": 497629,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse08/cv1.py",
+  "family": "parse08",
+  "transforms": [
+   "rename",
+   "reorder",
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 208546,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse08/cv2.py",
+  "family": "parse08",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "strip",
+   "cmpswap"
+  ],
+  "gen_seed": 208547,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse08/cv3.py",
+  "family": "parse08",
+  "transforms": [
+   "ifinvert",
+   "rename",
+   "strip"
+  ],
+  "gen_seed": 208548,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse08/cv4.py",
+  "family": "parse08",
+  "transforms": [
+   "reorder",
+   "rename",
+   "strip",
+   "cmpswap"
+  ],
+  "gen_seed": 208549,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/parse08/cv5.py",
+  "family": "parse08",
+  "transforms": [
+   "reorder",
+   "ifinvert"
+  ],
+  "gen_seed": 208550,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res05/cv1.py",
+  "family": "res05",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 639067,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res05/cv2.py",
+  "family": "res05",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "reorder",
+   "ifinvert"
+  ],
+  "gen_seed": 639068,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res05/cv3.py",
+  "family": "res05",
+  "transforms": [
+   "strip",
+   "cmpswap"
+  ],
+  "gen_seed": 639069,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res05/cv4.py",
+  "family": "res05",
+  "transforms": [
+   "cmpswap",
+   "strip"
+  ],
+  "gen_seed": 639071,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res05/cv5.py",
+  "family": "res05",
+  "transforms": [
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 639072,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res06/cv1.py",
+  "family": "res06",
+  "transforms": [
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 913503,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res06/cv2.py",
+  "family": "res06",
+  "transforms": [
+   "cmpswap",
+   "demorgan"
+  ],
+  "gen_seed": 913504,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res06/cv3.py",
+  "family": "res06",
+  "transforms": [
+   "rename",
+   "strip",
+   "demorgan",
+   "cmpswap"
+  ],
+  "gen_seed": 913505,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res06/cv4.py",
+  "family": "res06",
+  "transforms": [
+   "rename",
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 913507,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res06/cv5.py",
+  "family": "res06",
+  "transforms": [
+   "reorder",
+   "rename"
+  ],
+  "gen_seed": 913508,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res07/cv1.py",
+  "family": "res07",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "ifinvert",
+   "reorder"
+  ],
+  "gen_seed": 487227,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res07/cv2.py",
+  "family": "res07",
+  "transforms": [
+   "ifinvert",
+   "reorder",
+   "demorgan"
+  ],
+  "gen_seed": 487228,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res07/cv3.py",
+  "family": "res07",
+  "transforms": [
+   "demorgan",
+   "strip",
+   "ifinvert",
+   "rename"
+  ],
+  "gen_seed": 487229,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res07/cv4.py",
+  "family": "res07",
+  "transforms": [
+   "rename",
+   "demorgan",
+   "cmpswap",
+   "strip"
+  ],
+  "gen_seed": 487230,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res07/cv5.py",
+  "family": "res07",
+  "transforms": [
+   "demorgan",
+   "cmpswap"
+  ],
+  "gen_seed": 487233,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res08/cv1.py",
+  "family": "res08",
+  "transforms": [
+   "cmpswap",
+   "rename"
+  ],
+  "gen_seed": 30371,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res08/cv2.py",
+  "family": "res08",
+  "transforms": [
+   "ifinvert",
+   "rename",
+   "cmpswap",
+   "reorder"
+  ],
+  "gen_seed": 30372,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res08/cv3.py",
+  "family": "res08",
+  "transforms": [
+   "ifinvert",
+   "strip",
+   "rename",
+   "cmpswap"
+  ],
+  "gen_seed": 30373,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res08/cv4.py",
+  "family": "res08",
+  "transforms": [
+   "demorgan",
+   "reorder",
+   "ifinvert"
+  ],
+  "gen_seed": 30374,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/res08/cv5.py",
+  "family": "res08",
+  "transforms": [
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 30375,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm05/cv1.py",
+  "family": "sm05",
+  "transforms": [
+   "cmpswap",
+   "strip",
+   "rename",
+   "ifinvert"
+  ],
+  "gen_seed": 678825,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm05/cv2.py",
+  "family": "sm05",
+  "transforms": [
+   "rename",
+   "cmpswap",
+   "strip",
+   "demorgan"
+  ],
+  "gen_seed": 678826,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm05/cv3.py",
+  "family": "sm05",
+  "transforms": [
+   "strip",
+   "ifinvert",
+   "cmpswap"
+  ],
+  "gen_seed": 678827,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm05/cv4.py",
+  "family": "sm05",
+  "transforms": [
+   "rename",
+   "cmpswap",
+   "ifinvert",
+   "demorgan"
+  ],
+  "gen_seed": 678828,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm05/cv5.py",
+  "family": "sm05",
+  "transforms": [
+   "strip",
+   "cmpswap",
+   "rename",
+   "demorgan"
+  ],
+  "gen_seed": 678829,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm06/cv1.py",
+  "family": "sm06",
+  "transforms": [
+   "ifinvert",
+   "rename"
+  ],
+  "gen_seed": 647441,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm06/cv2.py",
+  "family": "sm06",
+  "transforms": [
+   "ifinvert",
+   "strip",
+   "cmpswap",
+   "rename"
+  ],
+  "gen_seed": 647442,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm06/cv3.py",
+  "family": "sm06",
+  "transforms": [
+   "cmpswap",
+   "demorgan",
+   "reorder"
+  ],
+  "gen_seed": 647443,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm06/cv4.py",
+  "family": "sm06",
+  "transforms": [
+   "rename",
+   "ifinvert",
+   "demorgan",
+   "cmpswap"
+  ],
+  "gen_seed": 647444,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm06/cv5.py",
+  "family": "sm06",
+  "transforms": [
+   "rename",
+   "strip",
+   "cmpswap"
+  ],
+  "gen_seed": 647445,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm07/cv1.py",
+  "family": "sm07",
+  "transforms": [
+   "strip",
+   "cmpswap"
+  ],
+  "gen_seed": 710336,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm07/cv2.py",
+  "family": "sm07",
+  "transforms": [
+   "cmpswap",
+   "demorgan",
+   "strip"
+  ],
+  "gen_seed": 710337,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm07/cv3.py",
+  "family": "sm07",
+  "transforms": [
+   "rename",
+   "reorder",
+   "strip",
+   "ifinvert"
+  ],
+  "gen_seed": 710338,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm07/cv4.py",
+  "family": "sm07",
+  "transforms": [
+   "ifinvert",
+   "cmpswap"
+  ],
+  "gen_seed": 710339,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm07/cv5.py",
+  "family": "sm07",
+  "transforms": [
+   "cmpswap",
+   "rename",
+   "strip",
+   "reorder"
+  ],
+  "gen_seed": 710340,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm08/cv1.py",
+  "family": "sm08",
+  "transforms": [
+   "cmpswap",
+   "demorgan"
+  ],
+  "gen_seed": 900703,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm08/cv2.py",
+  "family": "sm08",
+  "transforms": [
+   "reorder",
+   "demorgan",
+   "strip"
+  ],
+  "gen_seed": 900704,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm08/cv3.py",
+  "family": "sm08",
+  "transforms": [
+   "ifinvert",
+   "rename"
+  ],
+  "gen_seed": 900705,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm08/cv4.py",
+  "family": "sm08",
+  "transforms": [
+   "demorgan",
+   "strip"
+  ],
+  "gen_seed": 900706,
+  "status": "CLEAN_VALID"
+ },
+ {
+  "vid": "clean100/sm08/cv5.py",
+  "family": "sm08",
+  "transforms": [
+   "reorder",
+   "strip"
+  ],
+  "gen_seed": 900707,
+  "status": "CLEAN_VALID"
+ }
+]

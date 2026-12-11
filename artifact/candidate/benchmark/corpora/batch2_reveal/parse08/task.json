@@ -1,0 +1,11 @@
+{
+  "difficulty": 4,
+  "domain_size": 5461,
+  "family": "parsers, validators & serialization logic",
+  "id": "parse08",
+  "interface": "decode_status_word(text: str) -> tuple[bool, bool, bool, bool]",
+  "oracle_timeout": 30,
+  "spec": "Strict serialized four-bit status word: four ASCII bits, hyphen, one ASCII parity bit equal to sum modulo 2; Unicode digits invalid. Exact oracle domain: all inputs over the task alphabet in canonical order, length 0..6; alphabet size 4. Exact audit alphabet: 0 1 - U+FF11; lengths 0..6; canonical order is increasing length then listed alphabet order.",
+  "split": "sealed",
+  "test_timeout": 10
+}

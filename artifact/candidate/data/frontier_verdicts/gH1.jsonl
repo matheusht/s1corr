@@ -1,0 +1,2 @@
+{"id":"r0028","verdict":"B","confidence":0.95,"rationale":"Rejected over-capacity acquires subtract previous usage as well as amount, undercounting total usage and enabling later accepted acquisitions to exceed capacity."}
+{"id":"r0029","verdict":"B","confidence":0.95,"rationale":"Rejected partial over-releases restore tenant usage but under-restore total usage, enabling later accepted acquisitions to exceed capacity."}

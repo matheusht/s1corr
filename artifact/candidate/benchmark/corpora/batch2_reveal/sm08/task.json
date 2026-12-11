@@ -1,0 +1,11 @@
+{
+  "difficulty": 2,
+  "domain_size": 9331,
+  "family": "finite state machines & protocol controllers",
+  "id": "sm08",
+  "interface": "AirlockController().handle(event) -> bool; public .state, .outer_open, .inner_open",
+  "oracle_timeout": 30,
+  "spec": "Two-door airlock controller. Either door may open only when the other is closed, and it must close before the opposite door opens. Emergency freezes normal operation; reset closes both doors and returns to BOTH_CLOSED. Safety invariant: outer_open and inner_open are never true together. Exact oracle domain: all sequences of length 0..5 over 6 events (9331 sequences, canonical lexicographic/BFS order).",
+  "split": "sealed",
+  "test_timeout": 10
+}

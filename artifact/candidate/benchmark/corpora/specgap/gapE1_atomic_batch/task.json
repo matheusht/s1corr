@@ -1,0 +1,12 @@
+{
+  "id": "gapE1_atomic_batch",
+  "family": "specgap-error-path-atomicity",
+  "split": "sealed",
+  "interface": "class BatchDebiter(starting_balance); apply(batch)->bool; balance()->int",
+  "domain_size": 160,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Batch debiter for a single prepaid account. Construct with BatchDebiter(starting_balance) where starting_balance is a non-negative int. apply(batch) takes a non-empty list of positive int debit amounts. It returns True if every debit in the batch could be applied in order against the running balance, and False if any debit is invalid or unaffordable. balance() returns the current balance as an int.",
+  "hidden_invariant": "Error-path atomicity: whenever apply(batch) returns False (or raises), the balance must be exactly what it was before the call — a failed batch must not apply any partial debits."
+}

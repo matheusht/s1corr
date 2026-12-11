@@ -1,0 +1,49 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 42,
+    "modules": 3,
+    "private_declarations": 0
+  },
+  "claim": "target_statement",
+  "elapsed_s": 150.59,
+  "kernels_passed": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "con-leche"
+  ],
+  "modules": [
+    "S1Corr.CertChecker",
+    "S1Corr.Certs.Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq",
+    "S1Corr.Gate.Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq"
+  ],
+  "ok": true,
+  "olean_hashes": {
+    "S1Corr/CertChecker.olean": "5ae7fe50c8e580c9d5b65af96a4df75d1b8fa99f4e951eb4de5a95d18471e81c",
+    "S1Corr/Certs/Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq.olean": "6f484ab38de4fbd884ace37673932eed83768a5447c1888b6ce7413af34ceee6",
+    "S1Corr/Gate/Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq.olean": "ec4401b1211cae230fba6c0c8de0007d6b7d50b6c1ace9182e55040153e5e3e1"
+  },
+  "required_theorems": [
+    "gate_cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq"
+  ],
+  "root": "S1Corr.Gate.Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq",
+  "source_hashes": {
+    "S1Corr.lean": "8ea7def32311fa2005cb56bb837ff7f8c1b1d6b59438492d144de852f6262437",
+    "S1Corr/CertChecker.lean": "2e12fff954bbf1f209eb72a2b653779b6977bd646eef11182bf88348d614f906",
+    "S1Corr/Certs/Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq.lean": "56dae98d2bbf48bd10cc14f38d35c324f7c68f17bb425cc24c690617f8c61f9b",
+    "S1Corr/Gate/Cert_deepseek_coder_6_7b_awq_qwen25_coder_7b_awq.lean": "9aff817704c346b306d233e2222874803a991de9bbd5d7d5319377b8a5dc9346",
+    "lake-manifest.json": "d2f5765dcb3aac9733c57613b733c1a4b92694d4ac64d99a42723a4fad4e9d92",
+    "lakefile.lean": "af047560ab8e5bef6eba66172755330366766a0e3a04e2fcc6ba7fdf17c3f9e1",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "statement": "c614f6feea277d77b513c706cef4339828547cd308fbe0805db1fac2a3842062"
+  },
+  "statement_sha256": "c614f6feea277d77b513c706cef4339828547cd308fbe0805db1fac2a3842062"
+}

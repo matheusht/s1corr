@@ -1,0 +1,11 @@
+{
+  "id": "acct05",
+  "family": "accounting-payment-inventory",
+  "split": "sealed",
+  "interface": "class Channel(); deposit(amt)->bool; withdraw(amt)->bool; balance()->int",
+  "domain_size": 10100,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Capped payment channel (cap 1000). Invariant: 0 <= balance <= 1000 at all times."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gapB2_replay_transfer",
+  "family": "specgap-B-replay",
+  "split": "sealed",
+  "interface": "class TransferBook(); post(tx,amount)->bool; balance()->int",
+  "domain_size": 584,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Outbound transfer book with an opening balance of 1000. The client protocol labels each transfer instruction with a distinct transaction identifier. For such an instruction, post(tx, amount) returns True and subtracts amount from the balance when tx is a non-empty string, amount is an integer from 1 through 100, and amount does not exceed the remaining balance. Malformed argument values (empty or non-string transaction identifiers, non-integers, or amounts outside that range) return False and leave the balance unchanged. balance() returns the remaining balance.",
+  "hidden_invariant": "Once a transaction identifier has been accepted, no later post call with that same identifier may succeed or change the balance; duplicate submissions must return False and leave the balance unchanged."
+}

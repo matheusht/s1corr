@@ -1,0 +1,12 @@
+{
+  "id": "idioJ3_cutoff_season",
+  "family": "idio-J-cutoff",
+  "split": "sealed",
+  "interface": "class SeasonLedger(); post(at,amount)->bool; total(season)->int",
+  "domain_size": 1806,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket.",
+  "hidden_invariant": "Every valid post with at strictly before unix 1693526400 is assigned in full to the summer bucket, and every valid post with at greater than or equal to unix 1693526400 is assigned in full to the autumn bucket. The timestamp comparison is strict and no amount is split, omitted, or counted twice."
+}

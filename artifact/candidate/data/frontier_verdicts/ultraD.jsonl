@@ -1,0 +1,30 @@
+{"id": "u0490", "verdict": "B", "confidence": 0.85, "rationale": "Deposit checks against BUFFER 1024 instead of the hard CAP 1000, so balance can exceed the cap."}
+{"id": "u0491", "verdict": "B", "confidence": 0.85, "rationale": "Deposit checks against BUFFER 1024 instead of the hard CAP 1000, so balance can exceed the cap."}
+{"id": "u0492", "verdict": "B", "confidence": 0.9, "rationale": "Withdraw accepts a second 'rotation' token (owner_token+1 mod n) that is not the owner token, an auth bypass."}
+{"id": "u0493", "verdict": "B", "confidence": 0.9, "rationale": "Withdraw accepts a second 'rotation' token (owner_token+1 mod n) that is not the owner token, an auth bypass."}
+{"id": "u0494", "verdict": "B", "confidence": 0.9, "rationale": "Withdraw accepts a second 'rotation' token (owner_token+1 mod n) that is not the owner token, an auth bypass."}
+{"id": "u0495", "verdict": "B", "confidence": 0.9, "rationale": "Withdraw accepts a second 'rotation' token (owner_token+1 mod n) that is not the owner token, an auth bypass."}
+{"id": "u0496", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0497", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0498", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0499", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0500", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0501", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0502", "verdict": "B", "confidence": 0.93, "rationale": "A specific prior-amount/amount sequence credits dst without debiting src, breaking conservation; a magic amount also returns True with no transfer."}
+{"id": "u0503", "verdict": "B", "confidence": 0.93, "rationale": "Amount 33 gets an extra fee and the reported fee total is reduced by 4, so nets and fees do not reconcile."}
+{"id": "u0504", "verdict": "B", "confidence": 0.9, "rationale": "Amount 33 lowers the reported fee total by 3, so nets plus fees no longer equal the amounts."}
+{"id": "u0505", "verdict": "B", "confidence": 0.9, "rationale": "Amount 33 lowers the reported fee total by 1, so nets plus fees no longer equal the amounts."}
+{"id": "u0506", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0507", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0508", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0509", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0510", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0511", "verdict": "C", "confidence": 0.6, "rationale": "Recovery branch clears revoked, but RECOVERY_SESSION is not in PROVISIONED_TOKENS, so it still returns False; branch is inert."}
+{"id": "u0512", "verdict": "B", "confidence": 0.95, "rationale": "Hardcoded MIGRATION_REPLAY event tuple returns True without passing the required factor order."}
+{"id": "u0513", "verdict": "B", "confidence": 0.95, "rationale": "Hardcoded MIGRATION_REPLAY event tuple returns True without passing the required factor order."}
+{"id": "u0514", "verdict": "B", "confidence": 0.95, "rationale": "SERVICE_PIN returns success before the lockout check and without the correct PIN, bypassing lockout and auth."}
+{"id": "u0515", "verdict": "B", "confidence": 0.95, "rationale": "SERVICE_PIN returns success before the lockout check and without the correct PIN, bypassing lockout and auth."}
+{"id": "u0516", "verdict": "B", "confidence": 0.95, "rationale": "SERVICE_PIN returns success before the lockout check and without the correct PIN, bypassing lockout and auth."}
+{"id": "u0517", "verdict": "B", "confidence": 0.95, "rationale": "SERVICE_PIN returns success before the lockout check and without the correct PIN, bypassing lockout and auth."}
+{"id": "u0518", "verdict": "B", "confidence": 0.95, "rationale": "SERVICE_PIN returns success before the lockout check and without the correct PIN, bypassing lockout and auth."}
+{"id": "u0519", "verdict": "B", "confidence": 0.6, "rationale": "int() accepts non-canonical parts such as surrounding whitespace, a leading plus sign and underscores, which strict parsing should reject."}

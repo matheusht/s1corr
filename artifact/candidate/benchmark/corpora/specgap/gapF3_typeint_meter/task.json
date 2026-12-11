@@ -1,0 +1,12 @@
+{
+  "id": "gapF3_typeint_meter",
+  "family": "specgap-F-typeint",
+  "split": "sealed",
+  "interface": "class MeterRegister(); submit(reading)->bool; reading()->number",
+  "domain_size": 240,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Utility meter register with display limit 9999. The register starts at reading 0. submit(reading) handles a positive meter reading when it is not lower than the current reading and does not exceed 9999, stores it as the current reading, and returns True. Rejected submissions return False and do not change the current reading. reading() returns the current reading.",
+  "hidden_invariant": "Exact-unit strictness: every reading operand passed to submit must have type exactly int. bool, float (including integral floats), str, None, and every other non-exact-int operand must be rejected with return value exactly False and must leave the meter reading unchanged."
+}

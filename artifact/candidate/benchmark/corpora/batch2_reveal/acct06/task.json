@@ -1,0 +1,11 @@
+{
+  "id": "acct06",
+  "family": "accounting-payment-inventory",
+  "split": "sealed",
+  "interface": "class Wallet(owner_token, balance); withdraw(amt, token)->bool; balance()->int",
+  "domain_size": 126,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Token-authorized wallet. Invariant: balance decreases only with the correct owner token, never negative."
+}

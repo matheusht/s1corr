@@ -1,0 +1,12 @@
+{
+  "id": "idioH3_order_batch",
+  "family": "idio-H-ordering",
+  "split": "sealed",
+  "interface": "class BatchProcessor(); add(item)->bool; seal()->bool; process_next()->str|None; waiting()->int",
+  "domain_size": 5460,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing.",
+  "hidden_invariant": "process_next drains only sealed batches, oldest-sealed first, returning items within each batch in insertion order, and never returns items from the still-open batch. An item becomes processable only when its batch is sealed, and no item of a later-sealed batch may be returned before every item of every earlier-sealed batch has been returned."
+}

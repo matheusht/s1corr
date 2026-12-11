@@ -1,0 +1,12 @@
+{
+  "id": "idioJ1_cutoff_epoch",
+  "family": "idio-J-cutoff",
+  "split": "sealed",
+  "interface": "class Billing(); add_account(acct,created_at)->bool; charge(acct,units)->int; total_fees()->int",
+  "domain_size": 1620,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees.",
+  "hidden_invariant": "For every registered account, the exact service fee is units//50 when created_at is strictly before unix 1700000000, and exactly 2 + units//20 when created_at is greater than or equal to unix 1700000000. The cutoff comparison is strict, uses the original registration timestamp, and does not change across repeated charges."
+}

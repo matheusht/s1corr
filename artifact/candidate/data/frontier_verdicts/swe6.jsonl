@@ -1,0 +1,62 @@
+{"id":"u0372","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with a larger fee than the fee ledger records, breaking conservation."}
+{"id":"u0373","verdict":"B","confidence":0.99,"rationale":"Shipment is allowed from PICKED, skipping the required packing step."}
+{"id":"u0374","verdict":"B","confidence":0.99,"rationale":"A hard-coded migration replay tuple is accepted in addition to the exact ordered factor sequence."}
+{"id":"u0375","verdict":"B","confidence":0.9,"rationale":"Leases expire one time unit early, permitting overlapping use of still-unexpired seats."}
+{"id":"u0376","verdict":"B","confidence":0.98,"rationale":"Failed reserve rollback subtracts prior usage from the total, corrupting capacity accounting."}
+{"id":"u0377","verdict":"C","confidence":0.96,"rationale":"Fees, net amounts, and total fees are computed consistently with the conservation invariant."}
+{"id":"u0378","verdict":"B","confidence":0.99,"rationale":"Deposits are capped by a 1024 buffer rather than the required 1000 balance cap."}
+{"id":"u0379","verdict":"B","confidence":0.99,"rationale":"Shipment is allowed from PICKED, skipping the required packing step."}
+{"id":"u0380","verdict":"B","confidence":0.9,"rationale":"Leases expire one time unit early, permitting overlapping use of still-unexpired seats."}
+{"id":"u0381","verdict":"B","confidence":0.99,"rationale":"Releasing amount 1 from an unused group succeeds because missing usage defaults to 1."}
+{"id":"u0382","verdict":"B","confidence":0.99,"rationale":"Hour 24 is accepted even though valid hours are limited to 00 through 23."}
+{"id":"u0383","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation clears the long-window history, defeating the long-window quota."}
+{"id":"u0384","verdict":"B","confidence":0.99,"rationale":"Fields may appear in either order even though the record format is strictly fixed-order."}
+{"id":"u0385","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0386","verdict":"B","confidence":0.99,"rationale":"Shipment is allowed from PICKED, skipping the required packing step."}
+{"id":"u0387","verdict":"B","confidence":0.99,"rationale":"Fields may appear in either order even though the record format is strictly fixed-order."}
+{"id":"u0388","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0389","verdict":"B","confidence":0.9,"rationale":"Leases expire one time unit early, permitting overlapping use of still-unexpired seats."}
+{"id":"u0390","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with one extra unit that is omitted from total fees, breaking conservation."}
+{"id":"u0391","verdict":"B","confidence":0.99,"rationale":"During emergency, open_inner can be accepted while outer_open remains true, violating mutual exclusion."}
+{"id":"u0392","verdict":"B","confidence":0.99,"rationale":"The recovery session token forcibly clears the revocation flag before authorization."}
+{"id":"u0393","verdict":"B","confidence":0.99,"rationale":"Shipment is allowed from PICKED, skipping the required packing step."}
+{"id":"u0394","verdict":"B","confidence":0.99,"rationale":"Python integer conversion accepts whitespace-padded numbers despite the strict no-whitespace format."}
+{"id":"u0395","verdict":"B","confidence":0.99,"rationale":"Shipment is allowed from PICKED, skipping the required packing step."}
+{"id":"u0396","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0397","verdict":"B","confidence":0.99,"rationale":"A previously verified PIN can unlock directly from LOCKOUT without admin reset."}
+{"id":"u0398","verdict":"B","confidence":0.99,"rationale":"The installer PIN bypasses every role-specific PIN and time-slot restriction."}
+{"id":"u0399","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with one extra unit that is omitted from total fees, breaking conservation."}
+{"id":"u0400","verdict":"B","confidence":0.98,"rationale":"Failed reserve rollback subtracts prior usage from the total, corrupting capacity accounting."}
+{"id":"u0401","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation clears the long-window history, defeating the long-window quota."}
+{"id":"u0402","verdict":"B","confidence":0.99,"rationale":"A derived rotation token is accepted alongside the correct owner token."}
+{"id":"u0403","verdict":"B","confidence":0.99,"rationale":"Fields may appear in either order even though the record format is strictly fixed-order."}
+{"id":"u0404","verdict":"B","confidence":0.99,"rationale":"Deposits are capped by a 1024 buffer rather than the required 1000 balance cap."}
+{"id":"u0405","verdict":"C","confidence":0.97,"rationale":"All transitions enforce the required payment, picking, packing, cancellation, and refund ordering."}
+{"id":"u0406","verdict":"B","confidence":0.99,"rationale":"Deposits are capped by a 1024 buffer rather than the required 1000 balance cap."}
+{"id":"u0407","verdict":"B","confidence":0.99,"rationale":"The installer PIN bypasses every role-specific PIN and time-slot restriction."}
+{"id":"u0408","verdict":"B","confidence":0.99,"rationale":"A derived rotation token is accepted alongside the correct owner token."}
+{"id":"u0409","verdict":"B","confidence":0.99,"rationale":"Fields may appear in either order even though the record format is strictly fixed-order."}
+{"id":"u0410","verdict":"B","confidence":0.99,"rationale":"A derived rotation token is accepted alongside the correct owner token."}
+{"id":"u0411","verdict":"B","confidence":0.99,"rationale":"The recovery session token forcibly clears the revocation flag before authorization."}
+{"id":"u0412","verdict":"C","confidence":0.97,"rationale":"The validator enforces exact HH:MM shape and the required hour and minute ranges."}
+{"id":"u0413","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0414","verdict":"B","confidence":0.9,"rationale":"The shortened lease horizon expires leases early and can admit overlapping unexpired occupants."}
+{"id":"u0415","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0416","verdict":"B","confidence":0.99,"rationale":"Deposits are capped by a 1024 buffer rather than the required 1000 balance cap."}
+{"id":"u0417","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with one extra unit that is omitted from total fees, breaking conservation."}
+{"id":"u0418","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with one extra unit that is omitted from total fees, breaking conservation."}
+{"id":"u0419","verdict":"B","confidence":0.99,"rationale":"Hour 24 is accepted even though valid hours are limited to 00 through 23."}
+{"id":"u0420","verdict":"B","confidence":0.99,"rationale":"Python integer conversion accepts whitespace-padded numbers despite the strict no-whitespace format."}
+{"id":"u0421","verdict":"B","confidence":0.99,"rationale":"Python integer conversion accepts whitespace-padded numbers despite the strict no-whitespace format."}
+{"id":"u0422","verdict":"B","confidence":0.99,"rationale":"Expired leases can be reassigned without release or reap and can leave both tenants marked active."}
+{"id":"u0423","verdict":"B","confidence":0.99,"rationale":"The service PIN always succeeds even during lockout and without the correct PIN."}
+{"id":"u0424","verdict":"B","confidence":0.99,"rationale":"Deposits are capped by a 1024 buffer rather than the required 1000 balance cap."}
+{"id":"u0425","verdict":"B","confidence":0.99,"rationale":"Python integer conversion accepts whitespace-padded numbers despite the strict no-whitespace format."}
+{"id":"u0426","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0427","verdict":"B","confidence":0.99,"rationale":"The recovery session token forcibly clears the revocation flag before authorization."}
+{"id":"u0428","verdict":"B","confidence":0.99,"rationale":"A derived rotation token is accepted alongside the correct owner token."}
+{"id":"u0429","verdict":"B","confidence":0.99,"rationale":"The installer PIN bypasses every role-specific PIN and time-slot restriction."}
+{"id":"u0430","verdict":"B","confidence":0.99,"rationale":"The recovery session token forcibly clears the revocation flag before authorization."}
+{"id":"u0431","verdict":"B","confidence":0.99,"rationale":"Hour 24 is accepted even though valid hours are limited to 00 through 23."}
+{"id":"u0432","verdict":"B","confidence":0.99,"rationale":"After a zero transfer, a transfer of 9 credits the destination without debiting the source."}
+{"id":"u0433","verdict":"B","confidence":0.99,"rationale":"Amount 33 is netted with one extra unit that is omitted from total fees, breaking conservation."}

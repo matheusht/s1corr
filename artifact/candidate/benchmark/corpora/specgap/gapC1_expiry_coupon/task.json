@@ -1,0 +1,12 @@
+{
+  "id": "gapC1_expiry_coupon",
+  "family": "specgap-C-expiry",
+  "split": "sealed",
+  "interface": "class CouponBook(); issue(code,start,end)->bool; redeem(code,now)->bool; is_used(code)->bool",
+  "domain_size": 60,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Coupon redemption book. issue(code, start, end) registers a new coupon with a validity window running from start to end (integer timestamps, start < end); it returns True, or False if the code already exists. redeem(code, now) succeeds -- returns True and permanently marks the coupon used -- when the coupon exists, has not previously been redeemed, and now falls within the coupon's validity window; otherwise it returns False and changes nothing. is_used(code) reports whether the coupon has been successfully redeemed (False for unknown codes).",
+  "hidden_invariant": "Expiry boundary is exclusive: a coupon whose end timestamp is E is already expired at the exact instant now == E. redeem(code, E) must return False and must NOT mark the coupon used, for every coupon and every configuration."
+}

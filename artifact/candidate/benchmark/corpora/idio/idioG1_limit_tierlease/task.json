@@ -1,0 +1,12 @@
+{
+  "id": "idioG1_limit_tierlease",
+  "family": "idio-G-numeric-limit",
+  "split": "sealed",
+  "interface": "class LeaseBoard(); acquire(user)->bool; release(user)->bool; active(user)->int",
+  "domain_size": 55986,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative.",
+  "hidden_invariant": "Beta is a tier-2 user and may hold at most 3 concurrently active leases. Immediately after construction and after every acquire or release call, whether accepted, declined, or raising, active(beta) must never exceed 3."
+}

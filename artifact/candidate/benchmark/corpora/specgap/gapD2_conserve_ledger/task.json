@@ -1,0 +1,12 @@
+{
+  "id": "gapD2_conserve_ledger",
+  "family": "specgap-D-conservation",
+  "split": "sealed",
+  "interface": "class Ledger(); post(src,dst,debit,credit)->bool; balance(acct)->int",
+  "domain_size": 50850,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately so reconciliation and fee-adjusted movements can be represented. post(src, dst, debit, credit) requires distinct valid accounts, positive integer debit and credit values, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else.",
+  "hidden_invariant": "The ledger is a closed system: the sum of balance(alpha), balance(beta), and balance(gamma) is exactly 300 after construction and must remain exactly 300 after every post, whether accepted, rejected, or raising. No posting may create or destroy units in the aggregate."
+}

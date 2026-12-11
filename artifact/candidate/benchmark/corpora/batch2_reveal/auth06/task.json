@@ -1,0 +1,11 @@
+{
+  "difficulty": "medium",
+  "domain_size": 216,
+  "family": "authentication & access-control logic",
+  "id": "auth06",
+  "interface": "mfa_permit(events: tuple[int, int, int]) -> bool",
+  "oracle_timeout": 20,
+  "spec": "Three-event multi-factor ordering checker over six synthetic event codes. Exactly the ordered correct sequence may permit access.",
+  "split": "sealed",
+  "test_timeout": 10
+}

@@ -1,0 +1,11 @@
+{
+  "difficulty": "hard",
+  "domain_size": 1536000,
+  "family": "authentication & access-control logic",
+  "id": "auth08",
+  "interface": "login_transition(failures: int, locked_until: int, pin: int, now: int) -> tuple[int, int, bool]",
+  "oracle_timeout": 40,
+  "spec": "Pure one-step login lockout transition over bounded failure counts, lock deadlines, three-digit PIN encodings, and injected time.",
+  "split": "sealed",
+  "test_timeout": 10
+}

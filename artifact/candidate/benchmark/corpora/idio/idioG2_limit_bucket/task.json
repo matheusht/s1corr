@@ -1,0 +1,12 @@
+{
+  "id": "idioG2_limit_bucket",
+  "family": "idio-G-numeric-limit",
+  "split": "sealed",
+  "interface": "class BucketStore(); put(bucket,amount)->bool; take(bucket,amount)->bool; level(bucket)->int",
+  "domain_size": 65640,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative.",
+  "hidden_invariant": "The east bucket may hold at most 7 units in aggregate. Immediately after construction and after every put or take call, whether accepted, declined, or raising, level(east) must never exceed 7."
+}

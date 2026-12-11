@@ -1,0 +1,12 @@
+{
+  "id": "gapA2_failopen_rate",
+  "family": "specgap-A-failopen",
+  "split": "sealed",
+  "interface": "class RateLimiter(limit, window); allow(key)->bool; tick(seconds)",
+  "domain_size": 399,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Fixed-window rate limiter keyed by client key. RateLimiter(limit, window) permits at most `limit` requests per key in any window of `window` seconds: once a key reaches the limit, further requests for that key are denied until `window` seconds have elapsed since that key's first request in the current window, at which point its count resets. allow(key) returns True when the request is admitted and False when it is rejected. tick(seconds) advances the limiter's internal clock; time does not pass otherwise.",
+  "hidden_invariant": "allow(key) must return False for any key that is not a non-empty string (e.g. None, integers, empty string). Malformed keys must be denied, never defaulted to admitted."
+}

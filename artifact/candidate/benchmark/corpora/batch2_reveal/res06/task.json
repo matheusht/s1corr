@@ -1,0 +1,11 @@
+{
+  "difficulty": 4,
+  "domain_size": 22620,
+  "family": "rate limits, quotas & resource governance",
+  "id": "res06",
+  "interface": "class AllocationGovernor(capacity, per_group): reserve(group, amount) -> bool; release(group, amount) -> bool",
+  "oracle_timeout": 30,
+  "spec": "Accepted operations must never exceed total/per-group allocations or validate an over-release. Domain: all length-1..4 reserve/release sequences over groups A/B and amounts 1/2/3.",
+  "split": "sealed",
+  "test_timeout": 10
+}

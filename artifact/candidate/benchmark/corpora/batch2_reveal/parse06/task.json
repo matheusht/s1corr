@@ -1,0 +1,11 @@
+{
+  "difficulty": 2,
+  "domain_size": 37449,
+  "family": "parsers, validators & serialization logic",
+  "id": "parse06",
+  "interface": "is_valid_time(text: str) -> bool",
+  "oracle_timeout": 30,
+  "spec": "Strict HH:MM 24-hour time validator with hour 00-23 and minute 00-59. Exact oracle domain: all inputs over the task alphabet in canonical order, length 0..5; alphabet size 8. Exact audit alphabet: 0 1 2 3 4 5 9 :; lengths 0..5; canonical order is increasing length then listed alphabet order.",
+  "split": "sealed",
+  "test_timeout": 10
+}

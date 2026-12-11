@@ -1,0 +1,11 @@
+{
+  "difficulty": "hard",
+  "domain_size": 640000,
+  "family": "authentication & access-control logic",
+  "id": "auth07",
+  "interface": "authorize(pin: int, role: int, slot: int) -> bool",
+  "oracle_timeout": 30,
+  "spec": "Role-specific four-digit PINs combined with finite time-slot access windows. Domain: all PIN encodings, four roles, sixteen slots.",
+  "split": "sealed",
+  "test_timeout": 10
+}

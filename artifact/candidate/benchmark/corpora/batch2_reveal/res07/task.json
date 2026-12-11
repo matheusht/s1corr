@@ -1,0 +1,11 @@
+{
+  "difficulty": 4,
+  "domain_size": 69904,
+  "family": "rate limits, quotas & resource governance",
+  "id": "res07",
+  "interface": "class LeasedSeatTracker(seats, lease_seconds): activate(user, now) -> bool; deactivate(user, now) -> bool",
+  "oracle_timeout": 30,
+  "spec": "No overlapping set of accepted unexpired leases may exceed seats; invalid duplicate or deactivation transitions may never succeed. Domain: all length-1..4 activate/deactivate sequences over users A/B and time deltas 0/1/2/3.",
+  "split": "sealed",
+  "test_timeout": 10
+}

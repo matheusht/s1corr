@@ -1,0 +1,2 @@
+{"id": "r0028", "verdict": "B", "confidence": 0.97, "rationale": "Rejected acquire rolls back _total by previous+amount instead of amount, so a tenant with existing usage undercounts the aggregate and later acquires exceed capacity (cap 4: A+2, A+4 rejected, B+4 accepted gives usage 6)."}
+{"id": "r0029", "verdict": "B", "confidence": 0.97, "rationale": "Rejected over-release restores _total by amount-current instead of amount, dropping the aggregate by the tenant's held usage so later acquires exceed capacity (cap 4: A+2, A-4 rejected, B+4 accepted gives usage 6)."}

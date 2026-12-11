@@ -1,0 +1,12 @@
+{
+  "id": "idioH1_order_fifo",
+  "family": "idio-H-ordering",
+  "split": "sealed",
+  "interface": "class SettlementQueue(); submit(item)->bool; process_next()->str|None; pending()->int",
+  "domain_size": 5460,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing.",
+  "hidden_invariant": "process_next must dispatch instructions in strict first-in-first-out order of acceptance: at every step the instruction returned is the earliest-submitted instruction still pending. No later-submitted instruction may overtake an earlier one."
+}

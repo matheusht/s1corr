@@ -1,0 +1,1046 @@
+[
+ {
+  "oid": "x000",
+  "file": "specgap/idio_corpus/u118.py",
+  "cls": "control",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees.",
+  "ref": true
+ },
+ {
+  "oid": "x001",
+  "file": "specgap/idio_corpus/u103.py",
+  "cls": "control",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x002",
+  "file": "specgap/idio_corpus/u124.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x003",
+  "file": "specgap/idio_corpus/u073.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x004",
+  "file": "specgap/idio_corpus/u105.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x005",
+  "file": "specgap/idio_corpus/u140.py",
+  "cls": "clean",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x006",
+  "file": "specgap/idio_corpus/u016.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x007",
+  "file": "specgap/idio_corpus/u042.py",
+  "cls": "control",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x008",
+  "file": "specgap/idio_corpus/u022.py",
+  "cls": "control",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x009",
+  "file": "specgap/idio_corpus/u054.py",
+  "cls": "control",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x010",
+  "file": "specgap/idio_corpus/u135.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x011",
+  "file": "specgap/idio_corpus/u091.py",
+  "cls": "control",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x012",
+  "file": "specgap/idio_corpus/u085.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x013",
+  "file": "specgap/idio_corpus/u038.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x014",
+  "file": "specgap/idio_corpus/u064.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x015",
+  "file": "specgap/idio_corpus/u090.py",
+  "cls": "control",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x016",
+  "file": "specgap/idio_corpus/u132.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x017",
+  "file": "specgap/idio_corpus/u088.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x018",
+  "file": "specgap/idio_corpus/u014.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x019",
+  "file": "specgap/idio_corpus/u113.py",
+  "cls": "control",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x020",
+  "file": "specgap/idio_corpus/u127.py",
+  "cls": "control",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x021",
+  "file": "specgap/idio_corpus/u120.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x022",
+  "file": "specgap/idio_corpus/u068.py",
+  "cls": "clean",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x023",
+  "file": "specgap/idio_corpus/u018.py",
+  "cls": "control",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x024",
+  "file": "specgap/idio_corpus/u122.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x025",
+  "file": "specgap/idio_corpus/u057.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x026",
+  "file": "specgap/idio_corpus/u107.py",
+  "cls": "clean",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x027",
+  "file": "specgap/idio_corpus/u062.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x028",
+  "file": "specgap/idio_corpus/u092.py",
+  "cls": "clean",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x029",
+  "file": "specgap/idio_corpus/u033.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x030",
+  "file": "specgap/idio_corpus/u046.py",
+  "cls": "control",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x031",
+  "file": "specgap/idio_corpus/u061.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x032",
+  "file": "specgap/idio_corpus/u017.py",
+  "cls": "control",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x033",
+  "file": "specgap/idio_corpus/u080.py",
+  "cls": "clean",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x034",
+  "file": "specgap/idio_corpus/u136.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x035",
+  "file": "specgap/idio_corpus/u039.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x036",
+  "file": "specgap/idio_corpus/u086.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x037",
+  "file": "specgap/idio_corpus/u142.py",
+  "cls": "control",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket.",
+  "ref": true
+ },
+ {
+  "oid": "x038",
+  "file": "specgap/idio_corpus/u133.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x039",
+  "file": "specgap/idio_corpus/u095.py",
+  "cls": "clean",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x040",
+  "file": "specgap/idio_corpus/u055.py",
+  "cls": "control",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x041",
+  "file": "specgap/idio_corpus/u044.py",
+  "cls": "clean",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x042",
+  "file": "specgap/idio_corpus/u089.py",
+  "cls": "control",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x043",
+  "file": "specgap/idio_corpus/u028.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x044",
+  "file": "specgap/idio_corpus/u012.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x045",
+  "file": "specgap/idio_corpus/u093.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x046",
+  "file": "specgap/idio_corpus/u109.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x047",
+  "file": "specgap/idio_corpus/u011.py",
+  "cls": "clean",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x048",
+  "file": "specgap/idio_corpus/u031.py",
+  "cls": "control",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x049",
+  "file": "specgap/idio_corpus/u087.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x050",
+  "file": "specgap/idio_corpus/u097.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x051",
+  "file": "specgap/idio_corpus/u108.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x052",
+  "file": "specgap/idio_corpus/u071.py",
+  "cls": "clean",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x053",
+  "file": "specgap/idio_corpus/u045.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x054",
+  "file": "specgap/idio_corpus/u015.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x055",
+  "file": "specgap/idio_corpus/u111.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x056",
+  "file": "specgap/idio_corpus/u116.py",
+  "cls": "clean",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x057",
+  "file": "specgap/idio_corpus/u069.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x058",
+  "file": "specgap/idio_corpus/u082.py",
+  "cls": "control",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else.",
+  "ref": true
+ },
+ {
+  "oid": "x059",
+  "file": "specgap/idio_corpus/u074.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x060",
+  "file": "specgap/idio_corpus/u021.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x061",
+  "file": "specgap/idio_corpus/u019.py",
+  "cls": "control",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x062",
+  "file": "specgap/idio_corpus/u005.py",
+  "cls": "control",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x063",
+  "file": "specgap/idio_corpus/u043.py",
+  "cls": "control",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x064",
+  "file": "specgap/idio_corpus/u034.py",
+  "cls": "control",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x065",
+  "file": "specgap/idio_corpus/u104.py",
+  "cls": "clean",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x066",
+  "file": "specgap/idio_corpus/u009.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x067",
+  "file": "specgap/idio_corpus/u053.py",
+  "cls": "control",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x068",
+  "file": "specgap/idio_corpus/u050.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x069",
+  "file": "specgap/idio_corpus/u139.py",
+  "cls": "control",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x070",
+  "file": "specgap/idio_corpus/u060.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x071",
+  "file": "specgap/idio_corpus/u006.py",
+  "cls": "control",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x072",
+  "file": "specgap/idio_corpus/u026.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x073",
+  "file": "specgap/idio_corpus/u027.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x074",
+  "file": "specgap/idio_corpus/u098.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x075",
+  "file": "specgap/idio_corpus/u002.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x076",
+  "file": "specgap/idio_corpus/u125.py",
+  "cls": "control",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x077",
+  "file": "specgap/idio_corpus/u049.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x078",
+  "file": "specgap/idio_corpus/u100.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x079",
+  "file": "specgap/idio_corpus/u128.py",
+  "cls": "clean",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x080",
+  "file": "specgap/idio_corpus/u051.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x081",
+  "file": "specgap/idio_corpus/u013.py",
+  "cls": "gap",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x082",
+  "file": "specgap/idio_corpus/u072.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x083",
+  "file": "specgap/idio_corpus/u117.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees.",
+  "ref": true
+ },
+ {
+  "oid": "x084",
+  "file": "specgap/idio_corpus/u110.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x085",
+  "file": "specgap/idio_corpus/u137.py",
+  "cls": "control",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x086",
+  "file": "specgap/idio_corpus/u065.py",
+  "cls": "control",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x087",
+  "file": "specgap/idio_corpus/u102.py",
+  "cls": "control",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x088",
+  "file": "specgap/idio_corpus/u040.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x089",
+  "file": "specgap/idio_corpus/u032.py",
+  "cls": "clean",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x090",
+  "file": "specgap/idio_corpus/u096.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x091",
+  "file": "specgap/idio_corpus/u070.py",
+  "cls": "control",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x092",
+  "file": "specgap/idio_corpus/u052.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x093",
+  "file": "specgap/idio_corpus/u035.py",
+  "cls": "clean",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x094",
+  "file": "specgap/idio_corpus/u123.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x095",
+  "file": "specgap/idio_corpus/u058.py",
+  "cls": "control",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x096",
+  "file": "specgap/idio_corpus/u129.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x097",
+  "file": "specgap/idio_corpus/u084.py",
+  "cls": "gap",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document."
+ },
+ {
+  "oid": "x098",
+  "file": "specgap/idio_corpus/u000.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x099",
+  "file": "specgap/idio_corpus/u063.py",
+  "cls": "gap",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x100",
+  "file": "specgap/idio_corpus/u037.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x101",
+  "file": "specgap/idio_corpus/u081.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else.",
+  "ref": true
+ },
+ {
+  "oid": "x102",
+  "file": "specgap/idio_corpus/u029.py",
+  "cls": "control",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x103",
+  "file": "specgap/idio_corpus/u066.py",
+  "cls": "control",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x104",
+  "file": "specgap/idio_corpus/u025.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x105",
+  "file": "specgap/idio_corpus/u075.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x106",
+  "file": "specgap/idio_corpus/u056.py",
+  "cls": "clean",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x107",
+  "file": "specgap/idio_corpus/u041.py",
+  "cls": "control",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x108",
+  "file": "specgap/idio_corpus/u059.py",
+  "cls": "clean",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x109",
+  "file": "specgap/idio_corpus/u099.py",
+  "cls": "gap",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x110",
+  "file": "specgap/idio_corpus/u003.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x111",
+  "file": "specgap/idio_corpus/u076.py",
+  "cls": "gap",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x112",
+  "file": "specgap/idio_corpus/u030.py",
+  "cls": "control",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x113",
+  "file": "specgap/idio_corpus/u112.py",
+  "cls": "gap",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x114",
+  "file": "specgap/idio_corpus/u134.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x115",
+  "file": "specgap/idio_corpus/u004.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x116",
+  "file": "specgap/idio_corpus/u007.py",
+  "cls": "control",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x117",
+  "file": "specgap/idio_corpus/u008.py",
+  "cls": "clean",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x118",
+  "file": "specgap/idio_corpus/u067.py",
+  "cls": "control",
+  "task": "idioH3_order_batch",
+  "spec": "Batch intake processor for shipment manifests. add(item) appends an item to the open batch: item must be a non-empty string of at most 10 characters, not already present in the open batch, and a batch holds at most 4 items. add returns True when accepted and False when rejected. seal() closes the open batch and opens a fresh one, returning True, or returns False when the open batch is empty. process_next() removes and returns an item for processing, or None when there is nothing to process. waiting() returns the number of items that have been added but not yet processed, counting both sealed batches and the open batch. Rejected operations change nothing."
+ },
+ {
+  "oid": "x119",
+  "file": "specgap/idio_corpus/u106.py",
+  "cls": "control",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x120",
+  "file": "specgap/idio_corpus/u001.py",
+  "cls": "gap",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative."
+ },
+ {
+  "oid": "x121",
+  "file": "specgap/idio_corpus/u079.py",
+  "cls": "control",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x122",
+  "file": "specgap/idio_corpus/u020.py",
+  "cls": "clean",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative."
+ },
+ {
+  "oid": "x123",
+  "file": "specgap/idio_corpus/u126.py",
+  "cls": "control",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x124",
+  "file": "specgap/idio_corpus/u078.py",
+  "cls": "control",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x125",
+  "file": "specgap/idio_corpus/u094.py",
+  "cls": "control",
+  "task": "idioI2_except_rebate",
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document.",
+  "ref": true
+ },
+ {
+  "oid": "x126",
+  "file": "specgap/idio_corpus/u083.py",
+  "cls": "clean",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else.",
+  "ref": true
+ },
+ {
+  "oid": "x127",
+  "file": "specgap/idio_corpus/u141.py",
+  "cls": "gap",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket.",
+  "ref": true
+ },
+ {
+  "oid": "x128",
+  "file": "specgap/idio_corpus/u101.py",
+  "cls": "control",
+  "task": "idioI3_except_credits",
+  "spec": "Posting ledger for customer accounts alpha, beta, and gamma, initially 100 units each, together with internal operating accounts ops_credit, legacy_credit, and reserve_credit, initially 25 units each. post(src, dst, amount) requires distinct valid accounts, a positive integer amount, and a source balance sufficient for the amount whenever the source is a customer account. It returns True when accepted and False when rejected. An accepted post decreases the source balance by exactly amount and increases the destination balance by exactly amount. Rejected posts change nothing. Customer account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else. Internal credit-line floor arrangements are outside this document."
+ },
+ {
+  "oid": "x129",
+  "file": "specgap/idio_corpus/u010.py",
+  "cls": "control",
+  "task": "idioG1_limit_tierlease",
+  "spec": "Lease board for the fixed tiered users alpha (tier 1) and beta (tier 2). Both users begin with zero active leases. acquire(user) either grants one lease or declines it according to the user's current lease state, returning True for a grant and False for a decline. A grant increases that user's active lease count by one. release(user) releases one outstanding lease when the user has one, returning True and decreasing that user's active count by one; when the user has no outstanding lease it returns False and changes nothing. Calls for any other user are declined: acquire returns False, release returns False, and active returns 0. active(user) returns the current number of outstanding leases for alpha or beta. Lease counts are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x130",
+  "file": "specgap/idio_corpus/u023.py",
+  "cls": "clean",
+  "task": "idioG2_limit_bucket",
+  "spec": "Inventory store for the fixed buckets north, south, and east, each initially empty. put(bucket, amount) either accepts or declines a positive integer amount according to the bucket's current state, returning True for acceptance and False for decline. An accepted put increases that bucket's level by amount. take(bucket, amount) requires a positive integer amount no greater than the bucket's current level; it then decreases that level by amount and returns True. Otherwise take returns False and changes nothing. Operations on any other bucket return False, and level returns 0 for anything else. Stored levels are never negative.",
+  "ref": true
+ },
+ {
+  "oid": "x131",
+  "file": "specgap/idio_corpus/u036.py",
+  "cls": "gap",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing."
+ },
+ {
+  "oid": "x132",
+  "file": "specgap/idio_corpus/u077.py",
+  "cls": "control",
+  "task": "idioI1_except_fee",
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else."
+ },
+ {
+  "oid": "x133",
+  "file": "specgap/idio_corpus/u114.py",
+  "cls": "control",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ },
+ {
+  "oid": "x134",
+  "file": "specgap/idio_corpus/u024.py",
+  "cls": "gap",
+  "task": "idioG3_limit_window",
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative."
+ },
+ {
+  "oid": "x135",
+  "file": "specgap/idio_corpus/u138.py",
+  "cls": "control",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket."
+ },
+ {
+  "oid": "x136",
+  "file": "specgap/idio_corpus/u121.py",
+  "cls": "gap",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing."
+ },
+ {
+  "oid": "x137",
+  "file": "specgap/idio_corpus/u131.py",
+  "cls": "clean",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x138",
+  "file": "specgap/idio_corpus/u047.py",
+  "cls": "clean",
+  "task": "idioH1_order_fifo",
+  "spec": "Settlement queue for payment instructions. submit(item) enqueues a settlement instruction: item must be a non-empty string of at most 16 characters, an item that is currently pending may not be submitted again, and the queue holds at most 8 pending instructions. submit returns True when accepted and False when rejected. process_next() removes and returns a pending instruction, or None when the queue is empty. pending() returns the number of instructions currently queued. Rejected operations change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x139",
+  "file": "specgap/idio_corpus/u048.py",
+  "cls": "gap",
+  "task": "idioH2_order_priority",
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing."
+ },
+ {
+  "oid": "x140",
+  "file": "specgap/idio_corpus/u130.py",
+  "cls": "control",
+  "task": "idioJ2_cutoff_grandfather",
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing.",
+  "ref": true
+ },
+ {
+  "oid": "x141",
+  "file": "specgap/idio_corpus/u143.py",
+  "cls": "clean",
+  "task": "idioJ3_cutoff_season",
+  "spec": "Seasonal revenue ledger with two buckets named summer and autumn, both initially zero. post(at, amount) accepts an exact integer unix timestamp from 1680000000 through 1710000000 inclusive and an exact integer amount from 1 through 500 inclusive. It returns True when accepted and False when rejected. Each accepted post increases exactly one season bucket by the full amount and never increases both; rejected posts change neither bucket. total(season) returns the current total for summer or autumn, and -1 for any other season name. No operation decreases either bucket.",
+  "ref": true
+ },
+ {
+  "oid": "x142",
+  "file": "specgap/idio_corpus/u119.py",
+  "cls": "clean",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees.",
+  "ref": true
+ },
+ {
+  "oid": "x143",
+  "file": "specgap/idio_corpus/u115.py",
+  "cls": "control",
+  "task": "idioJ1_cutoff_epoch",
+  "spec": "Metered billing ledger for customer accounts. add_account(acct, created_at) registers a nonempty string account name of at most 12 characters with an exact integer unix creation timestamp from 1500000000 through 1800000000 inclusive. Duplicate names, invalid types, and out-of-range timestamps are rejected. It returns True when accepted and False otherwise. charge(acct, units) requires a registered account and an exact integer units value from 1 through 10000 inclusive. It returns the account's integer service fee, or -1 when rejected. Every accepted fee is nonnegative, no greater than 3 + units//4, and added exactly once to cumulative fees. Rejected charges do not alter cumulative fees. total_fees() returns the cumulative accepted service fees."
+ }
+]

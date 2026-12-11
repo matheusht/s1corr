@@ -1,0 +1,12 @@
+{
+  "id": "gapD1_conserve_vault",
+  "family": "specgap-D-conservation",
+  "split": "sealed",
+  "interface": "class Vault(); deposit(acct,amt)->bool; withdraw(acct,amt)->bool; transfer(src,dst,amt,fee)->bool; balance(acct)->int; fees()->int",
+  "domain_size": 39402,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Fee-charging unit vault for the fixed accounts alpha, beta, and gamma, each initially zero; the internal fee account reported by fees() also starts at zero. deposit(acct, amt) accepts a valid account and positive integer amount and credits amt to that account. withdraw(acct, amt) accepts a valid account and positive integer amount no greater than its balance and debits amt from it. transfer(src, dst, amt, fee) requires distinct valid accounts, positive integer amt and fee, and a source balance at least amt + fee. An accepted transfer debits amt + fee from src and credits amt to dst. Each mutating method returns True when accepted and False when rejected. Rejected operations change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else; fees() returns the internal fee-account balance.",
+  "hidden_invariant": "Let T be balance(alpha)+balance(beta)+balance(gamma)+fees(). T starts at 0. Every accepted deposit(acct,amt) must increase T by exactly amt; every accepted withdraw(acct,amt) must decrease T by exactly amt; every transfer, rejected operation, or raising operation must leave T exactly unchanged. In particular, the fee portion of every accepted transfer must remain accounted for inside the vault rather than being created or destroyed."
+}

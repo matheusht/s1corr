@@ -1,0 +1,12 @@
+{
+  "id": "gapD3_conserve_pool",
+  "family": "specgap-D-conservation",
+  "split": "sealed",
+  "interface": "class Pool(); exchange(in_asset,in_amt,out_asset,out_amt,fee)->bool; reserve(asset)->int; treasury(asset)->int",
+  "domain_size": 46872,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Two-sided inventory pool for the fixed assets x and y, initially holding 200 units of x and 150 units of y; both protocol treasury accounts reported by treasury(asset) start at zero. exchange(in_asset, in_amt, out_asset, out_amt, fee) requires distinct valid assets and positive integer in_amt, out_amt, and fee, with the current out_asset reserve sufficient for out_amt + fee. It returns True when accepted and False when rejected. An accepted exchange increases the in_asset reserve by in_amt and decreases the out_asset reserve by out_amt + fee. Rejected exchanges change nothing, and reserves remain non-negative. reserve(asset) returns the current reserve for a valid asset and 0 for anything else; treasury(asset) returns that asset's protocol treasury balance.",
+  "hidden_invariant": "For each asset a in {x,y}, let initial(a) be its opening reserve and track externally accepted user flows. After construction and after every operation, reserve(a)+treasury(a)+cumulative_user_outflow(a) must exactly equal initial(a)+cumulative_user_inflow(a). Thus input assets entering the pool, output assets paid to users, and output-side fee units debited from reserves must all remain accounted for; no asset units may be created or destroyed."
+}

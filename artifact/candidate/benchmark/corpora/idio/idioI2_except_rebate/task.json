@@ -1,0 +1,12 @@
+{
+  "id": "idioI2_except_rebate",
+  "family": "idio-I-exception-rebate",
+  "split": "sealed",
+  "interface": "class RebateBook(); credit(acct,program,amount)->bool; balance(acct)->int",
+  "domain_size": 8190,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Rebate ledger for the fixed accounts alpha, beta, and gamma, each initially zero. Supported program labels are standard, loyalty, partner, ops, legacy, and reserve. credit(acct, program, amount) requires a valid account, a supported program label, and a positive integer amount. It returns True when accepted and False when rejected. An accepted credit increases the account balance by exactly amount. Rejected credits change nothing. For the customer-facing programs standard, loyalty, and partner, the cumulative accepted rebate amount for each account may not exceed 500. balance(acct) returns the current balance for a valid account and 0 for anything else. Operating-program settlement conventions are outside this document.",
+  "hidden_invariant": "The per-account cumulative rebate cap of 500 applies to accepted credits under every program except ops and legacy. Amounts accepted under ops and legacy are exempt from that cap. The exception set is exactly {ops, legacy}; reserve and all customer-facing programs count toward the cap."
+}

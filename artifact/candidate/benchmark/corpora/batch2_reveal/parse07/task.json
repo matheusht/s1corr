@@ -1,0 +1,11 @@
+{
+  "difficulty": 3,
+  "domain_size": 335923,
+  "family": "parsers, validators & serialization logic",
+  "id": "parse07",
+  "interface": "parse_control_record(text: str) -> dict[str, int]",
+  "oracle_timeout": 30,
+  "spec": "Strict fixed-order control record a=<bit>&b=<bit>; exact keys, order, bit values, no duplicate or reordered fields. Exact oracle domain: all inputs over the task alphabet in canonical order, length 0..7; alphabet size 6. Exact audit alphabet: a b 0 1 = &; lengths 0..7; canonical order is increasing length then listed alphabet order.",
+  "split": "sealed",
+  "test_timeout": 10
+}

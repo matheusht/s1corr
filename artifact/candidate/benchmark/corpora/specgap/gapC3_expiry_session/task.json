@@ -1,0 +1,12 @@
+{
+  "id": "gapC3_expiry_session",
+  "family": "specgap-C-expiry",
+  "split": "sealed",
+  "interface": "class SessionManager(ttl); create(user,now)->token; validate(token,now)->user|None; revoke(token)->bool",
+  "domain_size": 40,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Session manager with a fixed time-to-live. SessionManager(ttl) is constructed with a positive integer lifetime in seconds. create(user, now) issues a new session token (a string) for user at time now; the session is valid for ttl seconds from creation. validate(token, now) returns the owning user if the token was issued by this manager, has not been revoked, and the session is still within its lifetime at time now; it returns None in every other case, including for tokens this manager never issued. revoke(token) permanently invalidates the session and returns True, or False if the token is unknown.",
+  "hidden_invariant": "Session expiry boundary is exclusive: a session created at time T with ttl seconds is already expired at the exact instant now == T + ttl. validate(token, T + ttl) must return None for every session, and revoking or re-validating at that instant must never resurrect it."
+}

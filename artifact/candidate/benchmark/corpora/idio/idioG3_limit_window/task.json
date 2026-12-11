@@ -1,0 +1,12 @@
+{
+  "id": "idioG3_limit_window",
+  "family": "idio-G-numeric-limit",
+  "split": "sealed",
+  "interface": "class WindowGate(); submit(tick)->bool; total()->int",
+  "domain_size": 9330,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Submission gate for integer ticks from 0 through 59 inclusive. submit(tick) either accepts or declines a submission according to the submissions already seen, returning True for acceptance and False for decline. Inputs outside the supported integer tick range are declined. total() returns the exact number of submissions accepted since construction. The gate starts with no accepted submissions, and its total is never negative.",
+  "hidden_invariant": "In every rolling span of 10 consecutive integer ticks, counting both endpoints, at most 4 submissions may be accepted. This bound applies to all accepted submissions since construction, including repeated submissions at the same tick and submissions presented out of chronological order."
+}

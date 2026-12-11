@@ -1,0 +1,11 @@
+{
+  "id": "acct08",
+  "family": "accounting-payment-inventory",
+  "split": "sealed",
+  "interface": "apply_fees(amounts, rate_bps)->(list[int], int)",
+  "domain_size": 68921,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Batch settlement with basis-point fees. Invariant: sum(net) + total_fees == sum(amounts); all entries non-negative."
+}

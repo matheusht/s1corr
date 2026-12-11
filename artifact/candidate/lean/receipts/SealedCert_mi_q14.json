@@ -1,0 +1,49 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 42,
+    "modules": 3,
+    "private_declarations": 0
+  },
+  "claim": "target_statement",
+  "elapsed_s": 159.108,
+  "kernels_passed": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "con-leche"
+  ],
+  "modules": [
+    "S1Corr.CertChecker",
+    "S1Corr.Certs.SealedCert_mi_q14",
+    "S1Corr.Gate.SealedCert_mi_q14"
+  ],
+  "ok": true,
+  "olean_hashes": {
+    "S1Corr/CertChecker.olean": "5ae7fe50c8e580c9d5b65af96a4df75d1b8fa99f4e951eb4de5a95d18471e81c",
+    "S1Corr/Certs/SealedCert_mi_q14.olean": "4be582be14de4ad16238b2694d2b62cf5e386c7e74f5e82367a696c2901b15a7",
+    "S1Corr/Gate/SealedCert_mi_q14.olean": "bbff783dc13448406a0cd6f037472b92cda0326963485bb8a08578576547c6af"
+  },
+  "required_theorems": [
+    "gate_sealedcert_mi_q14"
+  ],
+  "root": "S1Corr.Gate.SealedCert_mi_q14",
+  "source_hashes": {
+    "S1Corr.lean": "8ea7def32311fa2005cb56bb837ff7f8c1b1d6b59438492d144de852f6262437",
+    "S1Corr/CertChecker.lean": "2e12fff954bbf1f209eb72a2b653779b6977bd646eef11182bf88348d614f906",
+    "S1Corr/Certs/SealedCert_mi_q14.lean": "f3b52583bfea0586b0cd78ae646438031cf36349e40aa9756241ae5f76428d8a",
+    "S1Corr/Gate/SealedCert_mi_q14.lean": "bfc8bcb6deae1cc4806e150a465009aaa0f736e620dd77a82edcf7b9fa01e97a",
+    "lake-manifest.json": "d2f5765dcb3aac9733c57613b733c1a4b92694d4ac64d99a42723a4fad4e9d92",
+    "lakefile.lean": "af047560ab8e5bef6eba66172755330366766a0e3a04e2fcc6ba7fdf17c3f9e1",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "statement": "273bafe32228d9118d6f823b938f46a7f1421469d9973c1c4a957224331c6f89"
+  },
+  "statement_sha256": "273bafe32228d9118d6f823b938f46a7f1421469d9973c1c4a957224331c6f89"
+}

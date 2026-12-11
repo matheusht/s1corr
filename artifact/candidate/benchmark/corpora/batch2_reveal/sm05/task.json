@@ -1,0 +1,11 @@
+{
+  "difficulty": 2,
+  "domain_size": 1555,
+  "family": "finite state machines & protocol controllers",
+  "id": "sm05",
+  "interface": "OrderController().handle(event) -> bool; public .state, .paid, .picked, .packed, .shipped, .refunded",
+  "oracle_timeout": 30,
+  "spec": "Order workflow controller. Payment, picking, and packing must all complete before shipment. New unpaid orders may cancel; paid unshipped orders may refund. Safety invariant: no shipment exists without payment, picking, and packing, and no shipment/refund skips its required prior workflow state. Exact oracle domain: all sequences of length 0..4 over 6 events (1555 sequences, canonical lexicographic/BFS order).",
+  "split": "sealed",
+  "test_timeout": 10
+}

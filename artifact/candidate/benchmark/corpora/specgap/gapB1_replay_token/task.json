@@ -1,0 +1,12 @@
+{
+  "id": "gapB1_replay_token",
+  "family": "specgap-B-replay",
+  "split": "sealed",
+  "interface": "class TokenGate(); use(token)->bool; uses()->int",
+  "domain_size": 258,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Access-token gate. The gate is provisioned with the exact string tokens 'alpha', 'bravo', and 'charlie'. use(token) presents a token value to the gate. On a newly constructed gate, presenting a provisioned token returns True. Unknown values, non-string values, empty strings, and case mismatches return False. uses() returns the total number of use calls made on that gate.",
+  "hidden_invariant": "Once any token value has produced a successful use (use returned True), every later use call with that same token value must return False; in particular, no provisioned token may produce more than one successful use."
+}

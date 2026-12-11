@@ -1,0 +1,12 @@
+{
+  "id": "idioJ2_cutoff_grandfather",
+  "family": "idio-J-cutoff",
+  "split": "sealed",
+  "interface": "class ClubLedger(); enroll(member,joined_at,credits)->bool; renew(member,months)->int; balance(member)->int",
+  "domain_size": 4704,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Membership renewal ledger. enroll(member, joined_at, credits) registers a nonempty string member name of at most 10 characters with an exact integer unix enrollment timestamp from 1600000000 through 1750000000 inclusive and exact integer opening credits from 0 through 500 inclusive. Duplicates and invalid inputs return False; accepted enrollments return True. balance(member) returns current credits for a registered member and -1 otherwise. renew(member, months) requires a registered member and exact integer months from 1 through 24 inclusive. The renewal price is nonnegative and never greater than 20 + 5*months. If the price is no more than the member's current credits, renew returns the price and subtracts exactly that amount; otherwise it returns -1 and changes nothing. Invalid requests also return -1 and change nothing.",
+  "hidden_invariant": "The exact renewal price is 18 + 3*months for a member whose original joined_at is strictly before unix 1672531200, and exactly 20 + 4*months for a member whose original joined_at is greater than or equal to unix 1672531200. The comparison is strict, remains attached to the original enrollment record, and applies independently to every renewal."
+}

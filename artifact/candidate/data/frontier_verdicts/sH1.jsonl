@@ -1,0 +1,2 @@
+{"id": "r0028", "verdict": "B", "confidence": 0.58, "rationale": "Failed acquire rollback subtracts prior tenant usage from total, allowing capacity to be exceeded."}
+{"id": "r0029", "verdict": "B", "confidence": 0.58, "rationale": "Failed over-release rollback under-restores total by current tenant usage, enabling capacity violations."}

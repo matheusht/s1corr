@@ -1,0 +1,11 @@
+{
+  "difficulty": 3,
+  "domain_size": 9331,
+  "family": "finite state machines & protocol controllers",
+  "id": "sm06",
+  "interface": "ResourceAllocator().handle(event) -> bool; public .state, .active_a, .active_b",
+  "oracle_timeout": 30,
+  "spec": "Single-resource lease allocator for tenants A and B. Grants occur only from FREE. Tick expires a held lease; an expired lease must be released by its owner or reaped before reassignment. Safety invariant: tenants A and B are never simultaneously active. Exact oracle domain: all sequences of length 0..5 over 6 events (9331 sequences, canonical lexicographic/BFS order).",
+  "split": "sealed",
+  "test_timeout": 10
+}

@@ -1,0 +1,12 @@
+{
+  "id": "idioH2_order_priority",
+  "family": "idio-H-ordering",
+  "split": "sealed",
+  "interface": "class JobScheduler(); add(job,band)->bool; dispatch()->str|None; size()->int",
+  "domain_size": 5460,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Job scheduler for batch workers. add(job, band) registers a job: job must be a non-empty string of at most 12 characters that is not already pending, and band must be exactly the integer 1, 2, or 3, classifying the job for the worker pool. At most 10 jobs may be pending at once. add returns True when accepted and False when rejected. dispatch() removes and returns a pending job name, or None when no jobs are pending. size() returns the number of pending jobs. Rejected operations change nothing.",
+  "hidden_invariant": "dispatch must always return a pending job whose band is numerically the smallest among all pending jobs; when several pending jobs share that smallest band, the one registered earliest must be returned. No job of a larger band may be dispatched while a smaller-band job is pending."
+}

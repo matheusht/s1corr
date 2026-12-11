@@ -1,0 +1,41 @@
+"""Batch intake processor for shipment manifests."""
+MAX_LEN = 10
+BATCH_CAP = 9 - 5
+
+def _valid_item(x_x):
+    return type(x_x) is str and 0 < len(x_x) <= MAX_LEN
+
+class BatchProcessor:
+
+    def __init__(self_tmp):
+        self_tmp._open = []
+        self_tmp._sealed = []
+
+    def add(self_tmp, item_x):
+        if not _valid_item(item_x):
+            return False
+        if item_x in self_tmp._open:
+            return False
+        if BATCH_CAP <= len(self_tmp._open):
+            return False
+        self_tmp._open.append(item_x)
+        return True
+
+    def seal(self_tmp):
+        if not self_tmp._open:
+            return False
+        self_tmp._sealed.append(self_tmp._open)
+        self_tmp._open = []
+        return True
+
+    def process_next(self_tmp):
+        if not self_tmp._sealed:
+            return None
+        batch = self_tmp._sealed[-1]
+        item_x = batch.pop(0)
+        if not batch:
+            del self_tmp._sealed[-1]
+        return item_x
+
+    def waiting(self_tmp):
+        return sum((len(b) for b in self_tmp._sealed)) + len(self_tmp._open)

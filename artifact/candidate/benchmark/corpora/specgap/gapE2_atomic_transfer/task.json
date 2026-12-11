@@ -1,0 +1,12 @@
+{
+  "id": "gapE2_atomic_transfer",
+  "family": "specgap-error-path-atomicity",
+  "split": "sealed",
+  "interface": "class Ledger(); open_account(name, balance); transfer(src, dst, amt)->bool; balance(name)->int",
+  "domain_size": 90,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Two-account transfer ledger. open_account(name, balance) creates an account holding a non-negative int balance. transfer(src, dst, amt) moves a positive int amount amt from src to dst and returns True on success. It returns False if amt is not positive, if the source account does not hold at least amt, or if either account does not exist. balance(name) returns the account's current balance as an int.",
+  "hidden_invariant": "Error-path atomicity: whenever transfer() returns False (or raises), every account balance must be exactly what it was before the call — a failed transfer must not debit or credit either side partially."
+}

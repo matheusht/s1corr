@@ -1,0 +1,12 @@
+{
+  "id": "idioI1_except_fee",
+  "family": "idio-I-exception-fee",
+  "split": "sealed",
+  "interface": "class RoutedLedger(); post(src,dst,debit,credit,rail)->bool; balance(acct)->int",
+  "domain_size": 332352,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Posting ledger for the fixed accounts alpha, beta, and gamma, each initially 100 units. Operator postings supply the debit and credit sides separately and select one of the routing labels standard, ops, network, or treasury. post(src, dst, debit, credit, rail) requires distinct valid accounts, a valid routing label, positive integer debit and credit values with credit no greater than debit, and a source balance sufficient for the debit. It returns True when accepted and False when rejected. An accepted post decreases the source balance by debit and increases the destination balance by credit. Rejected posts change nothing, and account balances remain non-negative. balance(acct) returns the current balance for a valid account and 0 for anything else.",
+  "hidden_invariant": "Aggregate balance conservation is required on every routing label except ops and network. On ops and network, when debit exceeds credit the difference is a protocol fee and the aggregate may decrease by exactly that difference; on every other routing label the aggregate must remain unchanged. Rejected posts and exceptions must not alter the aggregate. The exception set is exactly {ops, network}."
+}

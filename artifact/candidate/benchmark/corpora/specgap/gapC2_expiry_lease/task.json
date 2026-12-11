@@ -1,0 +1,12 @@
+{
+  "id": "gapC2_expiry_lease",
+  "family": "specgap-C-expiry",
+  "split": "sealed",
+  "interface": "class LeaseManager(); grant(lease,now,dur)->bool; active(lease,now)->bool; renew(lease,now,dur)->bool; release(lease)->bool",
+  "domain_size": 40,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Time-limited resource lease manager. grant(lease, now, dur) creates a lease named lease starting at time now with duration dur seconds (positive integer); returns True, or False if the lease name is already in use or dur is not positive. active(lease, now) reports whether the lease currently exists, has not been released, and is still within its lifetime at time now. renew(lease, now, dur) extends an existing lease that is still within its lifetime at time now, setting its new lifetime to dur seconds measured from now; returns True on success, False otherwise (including for unknown, released, or lapsed leases). release(lease) permanently ends the lease; returns True if the lease existed.",
+  "hidden_invariant": "Lease expiry boundary is exclusive: a lease granted at time T with duration D is already lapsed at the exact instant now == T + D. At that instant active must return False, renew must return False, and a failed renew must not extend the lease (it must remain inactive at every later instant)."
+}

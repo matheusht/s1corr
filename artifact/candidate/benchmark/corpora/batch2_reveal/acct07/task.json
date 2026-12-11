@@ -1,0 +1,11 @@
+{
+  "id": "acct07",
+  "family": "accounting-payment-inventory",
+  "split": "sealed",
+  "interface": "class Ledger2(balances); transfer(src,dst,amt)->bool; total()->int; balance(a)->int",
+  "domain_size": 8190,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Fee-less transfer ledger. Invariant: total strictly conserved across every operation ordering."
+}

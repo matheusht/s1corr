@@ -1,0 +1,12 @@
+{
+  "id": "gapF1_typeint_pay",
+  "family": "specgap-F-typeint",
+  "split": "sealed",
+  "interface": "class PaymentPurse(); credit(amount)->bool; debit(amount)->bool; balance()->number",
+  "domain_size": 812,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Payment purse with a hard ceiling of 600. The purse starts empty. credit(amount) handles a positive payment amount when the resulting balance would not exceed 600, adding the amount and returning True. debit(amount) handles a positive payment amount no larger than the current balance, subtracting the amount and returning True. Rejected operations return False and do not change the balance. balance() returns the current balance.",
+  "hidden_invariant": "Exact-unit strictness: every amount operand passed to credit or debit must have type exactly int. bool, float (including integral floats), str, None, and every other non-exact-int operand must be rejected with return value exactly False and must leave the purse balance unchanged."
+}

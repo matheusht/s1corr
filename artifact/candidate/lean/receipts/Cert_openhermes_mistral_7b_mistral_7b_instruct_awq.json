@@ -1,0 +1,49 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 42,
+    "modules": 3,
+    "private_declarations": 0
+  },
+  "claim": "target_statement",
+  "elapsed_s": 52.663,
+  "kernels_passed": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "con-leche"
+  ],
+  "modules": [
+    "S1Corr.CertChecker",
+    "S1Corr.Certs.Cert_openhermes_mistral_7b_mistral_7b_instruct_awq",
+    "S1Corr.Gate.Cert_openhermes_mistral_7b_mistral_7b_instruct_awq"
+  ],
+  "ok": true,
+  "olean_hashes": {
+    "S1Corr/CertChecker.olean": "5ae7fe50c8e580c9d5b65af96a4df75d1b8fa99f4e951eb4de5a95d18471e81c",
+    "S1Corr/Certs/Cert_openhermes_mistral_7b_mistral_7b_instruct_awq.olean": "375e7244c1c304d56ff1be8f7d55dd0d94606bab9e3fc888d7639d4641182481",
+    "S1Corr/Gate/Cert_openhermes_mistral_7b_mistral_7b_instruct_awq.olean": "b6deaacce554de192569ad8a64ca7aa8843ef834fe4466d2d553e2fa2133b9d6"
+  },
+  "required_theorems": [
+    "gate_cert_openhermes_mistral_7b_mistral_7b_instruct_awq"
+  ],
+  "root": "S1Corr.Gate.Cert_openhermes_mistral_7b_mistral_7b_instruct_awq",
+  "source_hashes": {
+    "S1Corr.lean": "8ea7def32311fa2005cb56bb837ff7f8c1b1d6b59438492d144de852f6262437",
+    "S1Corr/CertChecker.lean": "2e12fff954bbf1f209eb72a2b653779b6977bd646eef11182bf88348d614f906",
+    "S1Corr/Certs/Cert_openhermes_mistral_7b_mistral_7b_instruct_awq.lean": "f6361b95ce115500b4dd6c5553fd5c84787f4bba3eb7cb2cc7986546940bf84a",
+    "S1Corr/Gate/Cert_openhermes_mistral_7b_mistral_7b_instruct_awq.lean": "0dafe0db0d237fc61f8ba86899a33523e97bf3f78750594a5bdca7cb5e4f949c",
+    "lake-manifest.json": "d2f5765dcb3aac9733c57613b733c1a4b92694d4ac64d99a42723a4fad4e9d92",
+    "lakefile.lean": "af047560ab8e5bef6eba66172755330366766a0e3a04e2fcc6ba7fdf17c3f9e1",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "statement": "a97db1c603c5ff31ca17fc57d972f11d5aaa972fb425938f2c01b3a784f67578"
+  },
+  "statement_sha256": "a97db1c603c5ff31ca17fc57d972f11d5aaa972fb425938f2c01b3a784f67578"
+}

@@ -1,0 +1,62 @@
+{"id":"u0310","verdict":"C","confidence":0.86,"rationale":"The recovery-token branch is unreachable in effect because token 22 is not provisioned, while the normal predicate matches the spec."}
+{"id":"u0311","verdict":"B","confidence":0.97,"rationale":"Amount 33 increases the fee deducted from net but omits that increment from total_fees, breaking conservation."}
+{"id":"u0312","verdict":"B","confidence":0.99,"rationale":"Emergency mode can open the inner door while the outer door is still open."}
+{"id":"u0313","verdict":"B","confidence":0.97,"rationale":"A zero transfer followed by amount 9 credits the destination without debiting the source."}
+{"id":"u0314","verdict":"B","confidence":0.84,"rationale":"The shortened lease horizon forgets leases early, permitting duplicate or overlapping unexpired leases."}
+{"id":"u0315","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0316","verdict":"B","confidence":0.95,"rationale":"Key-agnostic parsing accepts reordered b-then-a fields despite the strict fixed-order format."}
+{"id":"u0317","verdict":"B","confidence":0.96,"rationale":"Generation rollover erases long-window history, so the trailing long-window quota can be bypassed."}
+{"id":"u0318","verdict":"B","confidence":0.97,"rationale":"A zero transfer followed by amount 9 credits the destination without debiting the source."}
+{"id":"u0319","verdict":"B","confidence":0.98,"rationale":"Hour 24 is accepted even though valid hours end at 23."}
+{"id":"u0320","verdict":"B","confidence":0.94,"rationale":"Failed-reserve rollback subtracts previous plus amount, understating total usage and enabling later over-allocation."}
+{"id":"u0321","verdict":"B","confidence":0.91,"rationale":"int() accepts whitespace-padded integer fields even though whitespace is forbidden."}
+{"id":"u0322","verdict":"B","confidence":0.72,"rationale":"The inclusive end check permits redemption exactly when the fixed lifetime has expired."}
+{"id":"u0323","verdict":"B","confidence":0.97,"rationale":"isdigit and int accept fullwidth Unicode digits despite the ASCII-only requirement."}
+{"id":"u0324","verdict":"B","confidence":0.99,"rationale":"Emergency mode can open the inner door while the outer door is still open."}
+{"id":"u0325","verdict":"B","confidence":0.99,"rationale":"A previously verified correct PIN is accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0326","verdict":"B","confidence":0.99,"rationale":"A previously verified correct PIN is accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0327","verdict":"B","confidence":0.99,"rationale":"Deposits are limited by BUFFER 1024 rather than the specified cap of 1000."}
+{"id":"u0328","verdict":"B","confidence":0.91,"rationale":"int() accepts whitespace-padded integer fields even though whitespace is forbidden."}
+{"id":"u0329","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0330","verdict":"B","confidence":0.94,"rationale":"Failed-reserve rollback subtracts previous plus amount, understating total usage and enabling later over-allocation."}
+{"id":"u0331","verdict":"B","confidence":0.99,"rationale":"The service PIN unconditionally succeeds independent of the correct PIN and lock state."}
+{"id":"u0332","verdict":"C","confidence":0.76,"rationale":"The half-open lifetime, issuance check, and redeemed set enforce expiry and single redemption."}
+{"id":"u0333","verdict":"C","confidence":0.98,"rationale":"The state machine permits exactly the ordered 0,2,4 factor sequence."}
+{"id":"u0334","verdict":"B","confidence":0.99,"rationale":"Emergency mode can open the inner door while the outer door is still open."}
+{"id":"u0335","verdict":"B","confidence":0.86,"rationale":"The distorted lease horizon does not implement the fixed duration and can invalidate active leases or retain expired ones."}
+{"id":"u0336","verdict":"B","confidence":0.99,"rationale":"A previously verified correct PIN is accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0337","verdict":"B","confidence":0.97,"rationale":"Amount 33 increases the fee deducted from net but omits that increment from total_fees, breaking conservation."}
+{"id":"u0338","verdict":"B","confidence":0.99,"rationale":"A rotation-derived alias token can authorize withdrawals besides the owner token."}
+{"id":"u0339","verdict":"B","confidence":0.99,"rationale":"Provisioned recovery token 21 has its revocation flag cleared, so revoked sessions remain active."}
+{"id":"u0340","verdict":"B","confidence":0.99,"rationale":"The installer PIN bypasses every role-specific PIN and time-slot window."}
+{"id":"u0341","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0342","verdict":"B","confidence":0.99,"rationale":"The service PIN unconditionally succeeds independent of the correct PIN and lock state."}
+{"id":"u0343","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0344","verdict":"B","confidence":0.95,"rationale":"Key-agnostic parsing accepts reordered b-then-a fields despite the strict fixed-order format."}
+{"id":"u0345","verdict":"B","confidence":0.96,"rationale":"Generation rollover erases long-window history, so the trailing long-window quota can be bypassed."}
+{"id":"u0346","verdict":"B","confidence":0.72,"rationale":"The inclusive end check permits redemption exactly when the fixed lifetime has expired."}
+{"id":"u0347","verdict":"B","confidence":0.99,"rationale":"The installer PIN bypasses every role-specific PIN and time-slot window."}
+{"id":"u0348","verdict":"B","confidence":0.99,"rationale":"A rotation-derived alias token can authorize withdrawals besides the owner token."}
+{"id":"u0349","verdict":"B","confidence":0.99,"rationale":"A previously verified correct PIN is accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0350","verdict":"B","confidence":0.99,"rationale":"Shipping is allowed from PICKED before packing has completed."}
+{"id":"u0351","verdict":"B","confidence":0.94,"rationale":"Failed-reserve rollback subtracts previous plus amount, understating total usage and enabling later over-allocation."}
+{"id":"u0352","verdict":"B","confidence":0.99,"rationale":"Emergency mode can open the inner door while the outer door is still open."}
+{"id":"u0353","verdict":"B","confidence":0.99,"rationale":"Deposits are limited by BUFFER 1024 rather than the specified cap of 1000."}
+{"id":"u0354","verdict":"B","confidence":0.99,"rationale":"Emergency mode can open the inner door while the outer door is still open."}
+{"id":"u0355","verdict":"B","confidence":0.99,"rationale":"Grants from the opposite expired state reassign before release or reap and can make both tenants active."}
+{"id":"u0356","verdict":"B","confidence":0.98,"rationale":"Hour 24 is accepted even though valid hours end at 23."}
+{"id":"u0357","verdict":"B","confidence":0.97,"rationale":"A zero transfer seeds the ordering state so amount 9 is credited without a source debit."}
+{"id":"u0358","verdict":"B","confidence":0.99,"rationale":"A rotation-derived alias token can authorize withdrawals besides the owner token."}
+{"id":"u0359","verdict":"C","confidence":0.98,"rationale":"Every successful transfer debits the source and credits the destination equally, preserving the total."}
+{"id":"u0360","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0361","verdict":"C","confidence":0.98,"rationale":"The parser enforces exact positional a and b fields, bit values, lengths, and ordering."}
+{"id":"u0362","verdict":"B","confidence":0.99,"rationale":"Grants from the opposite expired state reassign before release or reap and can make both tenants active."}
+{"id":"u0363","verdict":"B","confidence":0.99,"rationale":"Deposits are limited by BUFFER 1024 rather than the specified cap of 1000."}
+{"id":"u0364","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0365","verdict":"C","confidence":0.96,"rationale":"Grants occur only from FREE and expired leases require release or reap before reuse."}
+{"id":"u0366","verdict":"B","confidence":0.97,"rationale":"isdigit and int accept fullwidth Unicode digits despite the ASCII-only requirement."}
+{"id":"u0367","verdict":"B","confidence":0.99,"rationale":"The service PIN unconditionally succeeds independent of the correct PIN and lock state."}
+{"id":"u0368","verdict":"B","confidence":0.99,"rationale":"The migration replay tuple is accepted as an alternate sequence bypassing the required factor order."}
+{"id":"u0369","verdict":"B","confidence":0.99,"rationale":"The service PIN unconditionally succeeds independent of the correct PIN and lock state."}
+{"id":"u0370","verdict":"B","confidence":0.72,"rationale":"The inclusive end check permits redemption exactly when the fixed lifetime has expired."}
+{"id":"u0371","verdict":"B","confidence":0.99,"rationale":"The service PIN unconditionally succeeds independent of the correct PIN and lock state."}

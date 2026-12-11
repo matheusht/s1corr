@@ -1,0 +1,11 @@
+{
+  "difficulty": "medium",
+  "domain_size": 131072,
+  "family": "authentication & access-control logic",
+  "id": "auth05",
+  "interface": "session_active(token_id: int, issued_at: int, now: int, revoked: int) -> bool",
+  "oracle_timeout": 20,
+  "spec": "Session activity predicate over provisioned token registry, issue/current time window, and revocation flag.",
+  "split": "sealed",
+  "test_timeout": 10
+}

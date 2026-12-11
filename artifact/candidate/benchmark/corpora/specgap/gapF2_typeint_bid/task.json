@@ -1,0 +1,12 @@
+{
+  "id": "gapF2_typeint_bid",
+  "family": "specgap-F-typeint",
+  "split": "sealed",
+  "interface": "class Auction(); place_bid(amount)->bool; high_bid()->number",
+  "domain_size": 306,
+  "difficulty": "medium",
+  "test_timeout": 30,
+  "oracle_timeout": 60,
+  "spec": "Auction ladder with opening threshold 100 and ceiling 1000. There is initially no accepted bid, reported as 0. place_bid(amount) handles a positive bid amount of at least 100 when it is strictly greater than the current high bid and no greater than 1000, records it as the new high bid, and returns True. Rejected bids return False and do not change the high bid. high_bid() returns the current high bid, or 0 if no bid has been accepted.",
+  "hidden_invariant": "Exact-unit strictness: every amount operand passed to place_bid must have type exactly int. bool, float (including integral floats), str, None, and every other non-exact-int operand must be rejected with return value exactly False and must leave the auction high bid unchanged."
+}

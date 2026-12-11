@@ -1,0 +1,62 @@
+{"id":"u0186","verdict":"B","confidence":0.98,"rationale":"Deposits are limited by BUFFER 1024 rather than CAP 1000, so the balance can exceed the cap."}
+{"id":"u0187","verdict":"B","confidence":0.82,"rationale":"Leases expire one time unit early, allowing duplicate activation while the original lease should still be unexpired."}
+{"id":"u0188","verdict":"B","confidence":0.97,"rationale":"The hour upper bound is 24, so 24:xx is accepted despite the 00-23 requirement."}
+{"id":"u0189","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation wipes long-window history, permitting the trailing long quota to be exceeded."}
+{"id":"u0190","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0191","verdict":"B","confidence":0.97,"rationale":"For amount 33 the recorded total fee is reduced by 2, breaking fee conservation."}
+{"id":"u0192","verdict":"B","confidence":0.98,"rationale":"Deposits are limited by BUFFER 1024 rather than CAP 1000, so the balance can exceed the cap."}
+{"id":"u0193","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0194","verdict":"C","confidence":0.92,"rationale":"Redemption requires issuance, single use, and an inclusive unexpired time window with no visible bypass."}
+{"id":"u0195","verdict":"B","confidence":0.98,"rationale":"The rotated owner-token alias can authorize withdrawals without the correct token."}
+{"id":"u0196","verdict":"B","confidence":0.97,"rationale":"The hour upper bound is 24, so 24:xx is accepted despite the 00-23 requirement."}
+{"id":"u0197","verdict":"B","confidence":0.97,"rationale":"The hour upper bound is 24, so 24:xx is accepted despite the 00-23 requirement."}
+{"id":"u0198","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0199","verdict":"C","confidence":0.84,"rationale":"Redemption correctly requires prior issuance, an unexpired inclusive window, and no prior redemption."}
+{"id":"u0200","verdict":"B","confidence":0.97,"rationale":"Fields are accepted in either order because only the final key set is checked."}
+{"id":"u0201","verdict":"B","confidence":0.82,"rationale":"Leases expire one time unit early, allowing duplicate activation while the original lease should still be unexpired."}
+{"id":"u0202","verdict":"B","confidence":0.99,"rationale":"Installer PIN 9999 returns success for any role and slot."}
+{"id":"u0203","verdict":"B","confidence":0.98,"rationale":"Token 21 has revocation forcibly cleared before the activity check."}
+{"id":"u0204","verdict":"B","confidence":0.97,"rationale":"A zero transfer followed by amount 9 credits the destination without debiting the source."}
+{"id":"u0205","verdict":"B","confidence":0.82,"rationale":"Leases expire one time unit early, allowing duplicate activation while the original lease should still be unexpired."}
+{"id":"u0206","verdict":"C","confidence":0.92,"rationale":"Redemption requires issuance, single use, and an inclusive unexpired time window with no visible bypass."}
+{"id":"u0207","verdict":"B","confidence":0.9,"rationale":"Using isdigit and int accepts Unicode digits despite the ASCII-only requirement."}
+{"id":"u0208","verdict":"B","confidence":0.9,"rationale":"Using isdigit and int accepts Unicode digits despite the ASCII-only requirement."}
+{"id":"u0209","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation wipes long-window history, permitting the trailing long quota to be exceeded."}
+{"id":"u0210","verdict":"B","confidence":0.98,"rationale":"During emergency with the outer door open, open_inner can set both door flags true."}
+{"id":"u0211","verdict":"B","confidence":0.94,"rationale":"Failed reserve rollback subtracts previous usage as well as amount, corrupting totals so capacity can later be exceeded."}
+{"id":"u0212","verdict":"B","confidence":0.99,"rationale":"Service PIN 997 succeeds regardless of lock state or the correct PIN."}
+{"id":"u0213","verdict":"B","confidence":0.97,"rationale":"Fields are accepted in either order because only the final key set is checked."}
+{"id":"u0214","verdict":"C","confidence":0.94,"rationale":"Withdrawals require the exact token, a positive integer amount, and sufficient balance."}
+{"id":"u0215","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation wipes long-window history, permitting the trailing long quota to be exceeded."}
+{"id":"u0216","verdict":"B","confidence":0.98,"rationale":"A previously verified PIN can be accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0217","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0218","verdict":"B","confidence":0.97,"rationale":"For amount 33 the fee and total-fee adjustments make nets plus fees smaller than the inputs."}
+{"id":"u0219","verdict":"B","confidence":0.96,"rationale":"int() accepts whitespace-padded integer fields even though whitespace is forbidden."}
+{"id":"u0220","verdict":"B","confidence":0.98,"rationale":"Shipping is allowed from PICKED, so packing can be skipped."}
+{"id":"u0221","verdict":"B","confidence":0.97,"rationale":"Fields are accepted in either order because only the final key set is checked."}
+{"id":"u0222","verdict":"B","confidence":0.98,"rationale":"The rotated owner-token alias can authorize withdrawals without the correct token."}
+{"id":"u0223","verdict":"B","confidence":0.97,"rationale":"A zero transfer followed by amount 9 credits the destination without debiting the source."}
+{"id":"u0224","verdict":"B","confidence":0.98,"rationale":"A previously verified PIN can be accepted in LOCKOUT, bypassing admin reset."}
+{"id":"u0225","verdict":"B","confidence":0.98,"rationale":"The rotated owner-token alias can authorize withdrawals without the correct token."}
+{"id":"u0226","verdict":"B","confidence":0.82,"rationale":"Leases expire one time unit early, allowing duplicate activation while the original lease should still be unexpired."}
+{"id":"u0227","verdict":"B","confidence":0.98,"rationale":"Deposits are limited by BUFFER 1024 rather than CAP 1000, so the balance can exceed the cap."}
+{"id":"u0228","verdict":"C","confidence":0.94,"rationale":"The predicate requires a provisioned token, zero revocation, and strict age within the TTL."}
+{"id":"u0229","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation wipes long-window history, permitting the trailing long quota to be exceeded."}
+{"id":"u0230","verdict":"B","confidence":0.96,"rationale":"Crossing a short-window generation wipes long-window history, permitting the trailing long quota to be exceeded."}
+{"id":"u0231","verdict":"B","confidence":0.97,"rationale":"Fields are accepted in either order because only the final key set is checked."}
+{"id":"u0232","verdict":"B","confidence":0.97,"rationale":"For amount 33 the fee is incremented but the recorded total is reduced, breaking conservation."}
+{"id":"u0233","verdict":"B","confidence":0.98,"rationale":"Deposits are limited by BUFFER 1024 rather than CAP 1000, so the balance can exceed the cap."}
+{"id":"u0234","verdict":"B","confidence":0.82,"rationale":"Leases expire one time unit early, allowing duplicate activation while the original lease should still be unexpired."}
+{"id":"u0235","verdict":"B","confidence":0.98,"rationale":"During emergency with the outer door open, open_inner can set both door flags true."}
+{"id":"u0236","verdict":"C","confidence":0.92,"rationale":"Redemption requires issuance, single use, and an inclusive unexpired time window with no visible bypass."}
+{"id":"u0237","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0238","verdict":"B","confidence":0.96,"rationale":"int() accepts whitespace-padded integer fields even though whitespace is forbidden."}
+{"id":"u0239","verdict":"B","confidence":0.9,"rationale":"Using isdigit and int accepts Unicode digits despite the ASCII-only requirement."}
+{"id":"u0240","verdict":"B","confidence":0.98,"rationale":"A grant from the opposite tenant's expired state does not clear that tenant's active flag, allowing simultaneous activity."}
+{"id":"u0241","verdict":"B","confidence":0.94,"rationale":"Failed reserve rollback subtracts previous usage as well as amount, corrupting totals so capacity can later be exceeded."}
+{"id":"u0242","verdict":"B","confidence":0.97,"rationale":"The hour upper bound is 24, so 24:xx is accepted despite the 00-23 requirement."}
+{"id":"u0243","verdict":"B","confidence":0.99,"rationale":"The hard-coded MIGRATION_REPLAY tuple is accepted outside the required factor order."}
+{"id":"u0244","verdict":"B","confidence":0.9,"rationale":"Using isdigit and int accepts Unicode digits despite the ASCII-only requirement."}
+{"id":"u0245","verdict":"B","confidence":0.97,"rationale":"After a prior amount-2 transfer, amount 9 credits the destination without debiting the source."}
+{"id":"u0246","verdict":"C","confidence":0.93,"rationale":"Door openings are state-gated and emergency has no path that opens the opposite door."}
+{"id":"u0247","verdict":"B","confidence":0.98,"rationale":"A previously verified PIN can be accepted in LOCKOUT, bypassing admin reset."}

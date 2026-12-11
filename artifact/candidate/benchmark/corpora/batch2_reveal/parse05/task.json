@@ -1,0 +1,11 @@
+{
+  "difficulty": 3,
+  "domain_size": 335923,
+  "family": "parsers, validators & serialization logic",
+  "id": "parse05",
+  "interface": "parse_int_list(text: str) -> tuple[int, ...]",
+  "oracle_timeout": 30,
+  "spec": "Strict bracketed list of one to three canonical ASCII decimal integers separated by semicolons; no whitespace or leading zeros. Exact oracle domain: all inputs over the task alphabet in canonical order, length 0..7; alphabet size 6. Exact audit alphabet: [ ] 0 1 ; SPACE; lengths 0..7; canonical order is increasing length then listed alphabet order.",
+  "split": "sealed",
+  "test_timeout": 10
+}

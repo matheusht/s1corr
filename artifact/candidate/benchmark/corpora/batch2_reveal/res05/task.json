@@ -1,0 +1,11 @@
+{
+  "difficulty": 4,
+  "domain_size": 9330,
+  "family": "rate limits, quotas & resource governance",
+  "id": "res05",
+  "interface": "class DualWindowRateLimiter(short_limit, short_window, long_limit, long_window): allow(user, now) -> bool",
+  "oracle_timeout": 30,
+  "spec": "Accepted requests for each user must never exceed either trailing short-window or trailing long-window quota. Domain: all length-1..5 sequences over users A/B and time deltas 0/1/8.",
+  "split": "sealed",
+  "test_timeout": 10
+}
