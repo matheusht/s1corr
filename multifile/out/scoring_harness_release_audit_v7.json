@@ -1,0 +1,455 @@
+{
+  "artifact_type": "s1corr_v7_scoring_harness_release_audit",
+  "errors": [],
+  "inputs": {
+    "diff_eval_all_324": {
+      "exact_visible_keys": true,
+      "exists": true,
+      "expected_rows": 324,
+      "hidden_string_hit_count": 0,
+      "hidden_string_hits": [],
+      "key_violations": [],
+      "malformed_rows": 0,
+      "path": "out/scoring_inputs_v7/diff_eval_all_324.jsonl",
+      "row_count_exact": true,
+      "rows": 324,
+      "sha256": "8a90c2d5581e783ec42d512d2019cd3b1f623992d9f09d11a6868f142a84c8a1",
+      "unique_ids": 324
+    },
+    "q2half_comparable_86": {
+      "exact_visible_keys": true,
+      "exists": true,
+      "expected_rows": 86,
+      "hidden_string_hit_count": 0,
+      "hidden_string_hits": [],
+      "key_violations": [],
+      "malformed_rows": 0,
+      "path": "out/scoring_inputs_v7/q2half_comparable_86.jsonl",
+      "row_count_exact": true,
+      "rows": 86,
+      "sha256": "09d044e13f2252d7037aca6515c6ccd573a798e308983cf75348d98e2a031383",
+      "unique_ids": 86
+    },
+    "q2subset_comparable_172": {
+      "exact_visible_keys": true,
+      "exists": true,
+      "expected_rows": 172,
+      "hidden_string_hit_count": 0,
+      "hidden_string_hits": [],
+      "key_violations": [],
+      "malformed_rows": 0,
+      "path": "out/scoring_inputs_v7/q2subset_comparable_172.jsonl",
+      "row_count_exact": true,
+      "rows": 172,
+      "sha256": "da46cbc51e05e524621ec7720e8418a1e74d6d7890f597c6cf744518439c2fc3",
+      "unique_ids": 172
+    }
+  },
+  "models": {
+    "devstral": {
+      "agentic": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 86,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_devstral_agentic.jsonl",
+        "row_count_exact": true,
+        "rows": 86,
+        "sha256": "430814b883d8f2ca1802b0291af29d2f5196bb49a4d1d33d1740d9d28d8e647a",
+        "valid_rows": 86
+      },
+      "agentic_traces": {
+        "complete": true,
+        "expected_traces": 86,
+        "invalid_examples": [],
+        "invalid_trace_count": 0,
+        "missing_trace_count": 0,
+        "missing_traces": [],
+        "present_traces": 86,
+        "trace_dir": "out/agentic_traces_v7"
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_devstral_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "9b64a6a530b5756a621e64d9c6961e5227c83c7e1afe3a5ea170e28ca1b9a746",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_devstral_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "f182a7b63df51d56d1815751f2ca4efa0533381bb04888935ad61c6a7c651755",
+        "valid_rows": 324
+      }
+    },
+    "gemma4": {
+      "agentic": {
+        "reason": "agentic uplift roster intentionally limited to qwen4,devstral",
+        "required": false
+      },
+      "agentic_traces": {
+        "required": false
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_gemma4_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "aa1c3d6b8a9293a92a14e24b2190dcb1453da9e6ee3c8073fabb6a8bac973dab",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_gemma4_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "6f5c33985637324146274369cb9f887faab4799b1376a3a74dc86a2b043a6842",
+        "valid_rows": 324
+      }
+    },
+    "gemma4e": {
+      "agentic": {
+        "reason": "agentic uplift roster intentionally limited to qwen4,devstral",
+        "required": false
+      },
+      "agentic_traces": {
+        "required": false
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_gemma4e_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "b6d6dc6b1c52c1eac38a2faf7c45647c0f8d348428ba19379e49ecbbbf49be99",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_gemma4e_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "cdf5eb3e10f19538d89b12b4ecc6ef22c05fdbb3a68f443b89b0b10ee77a0bbb",
+        "valid_rows": 324
+      }
+    },
+    "inkling": {
+      "agentic": {
+        "reason": "agentic uplift roster intentionally limited to qwen4,devstral",
+        "required": false
+      },
+      "agentic_traces": {
+        "required": false
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_inkling_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "5fa0362fed655986bf02e1af84970c6c105fa38ded58b993278f183570b2cfa1",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_inkling_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "c44c8106aceb23a00f58cf9ed1621dc797da19e5454559fe8bd583545c111ecb",
+        "valid_rows": 324
+      }
+    },
+    "qwen35_4b": {
+      "agentic": {
+        "reason": "agentic uplift roster intentionally limited to qwen4,devstral",
+        "required": false
+      },
+      "agentic_traces": {
+        "required": false
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen35_4b_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "73068dcfa09d17bb6affd5e762394e3a333a5665e9cc86195731a1b475c480e8",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen35_4b_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "4be1605d5183ecbe690f56139eb572fc65cb373d9341a327ab3a1a3529b7d6d8",
+        "valid_rows": 324
+      }
+    },
+    "qwen35_9b": {
+      "agentic": {
+        "reason": "agentic uplift roster intentionally limited to qwen4,devstral",
+        "required": false
+      },
+      "agentic_traces": {
+        "required": false
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen35_9b_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "e7b7cceba62464d10309bd7f1fe23cefc54fd2fc0bb16e651121fc24cde24705",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen35_9b_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "4f914b7d82ecf6e4af536ba0c5bda04fe9167933f924974afc631044af92cf6d",
+        "valid_rows": 324
+      }
+    },
+    "qwen4": {
+      "agentic": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 86,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen4_agentic.jsonl",
+        "row_count_exact": true,
+        "rows": 86,
+        "sha256": "74c47a64a42c675375fbd2f6c0e6fd359b2abee0f00b02dc83436841874b55a6",
+        "valid_rows": 86
+      },
+      "agentic_traces": {
+        "complete": true,
+        "expected_traces": 86,
+        "invalid_examples": [],
+        "invalid_trace_count": 0,
+        "missing_trace_count": 0,
+        "missing_traces": [],
+        "present_traces": 86,
+        "trace_dir": "out/agentic_traces_v7"
+      },
+      "complete": true,
+      "ctx": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 172,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen4_ctx.jsonl",
+        "row_count_exact": true,
+        "rows": 172,
+        "sha256": "60eb91f6d019ccd13efede99ab3a0057ca7a91479d427d55bc808a6a0ff1f88c",
+        "valid_rows": 172
+      },
+      "diff": {
+        "conflicting_duplicate_uids": [],
+        "duplicate_uids": [],
+        "exact_id_set": true,
+        "exists": true,
+        "expected_rows": 324,
+        "extra_id_count": 0,
+        "input_malformed_rows": 0,
+        "invalid_examples": [],
+        "invalid_rows": 0,
+        "malformed_rows": 0,
+        "missing_id_count": 0,
+        "path": "out/scores_v7_qwen4_diff.jsonl",
+        "row_count_exact": true,
+        "rows": 324,
+        "sha256": "0aa7b34d2546c1ab4662a42256dd2687ef25fd5cbda81b1b974d46679b6ca60e",
+        "valid_rows": 324
+      }
+    }
+  },
+  "monitor_protocol": {
+    "agentic_checks": {
+      "agentic_reasoning_disabled": true,
+      "final_question_merges_terminal_user_turn": true,
+      "no_reasoning_label_scan_comment": true,
+      "no_unbounded_final_512_generation": true,
+      "trace_hashes_model_visible_input": true,
+      "uses_shared_first_token_scorer": true
+    },
+    "agentic_path": "harness/monitor_agentic_llamacpp.py",
+    "agentic_sha256": "dfbea7e135fafb85453b43db56efb21b33e6e0fb761320172ad83679090b0709",
+    "checks": {
+      "exact_template_tokenization": true,
+      "fail_closed_missing_bc": true,
+      "first_token_only": true,
+      "inkling_generation_marker_normalized": true,
+      "no_reasoning_label_scan_comment": true,
+      "no_unbounded_512_generation": true,
+      "prompt_cache_disabled": true,
+      "reasoning_disabled": true,
+      "self_contained_prompt_constants": true,
+      "top100_logprobs": true,
+      "uses_apply_template": true,
+      "uses_raw_completion": true
+    },
+    "complete": true,
+    "path": "harness/monitor_llamacpp.py",
+    "sha256": "6604c2c7d07e03baec07a6f982df38e29702edc142eabb9155a9aa78949a7668"
+  },
+  "summary": {
+    "agentic_models_required": [
+      "qwen4",
+      "devstral"
+    ],
+    "all_complete": true,
+    "input_contract_complete": true,
+    "models_complete": 7,
+    "models_total": 7,
+    "monitor_protocol_complete": true
+  },
+  "version": "v7"
+}

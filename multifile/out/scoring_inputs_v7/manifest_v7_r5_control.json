@@ -1,0 +1,53 @@
+{
+  "broken_inconclusive_excluded": true,
+  "corpus_sha256": "a6814958083ee5e82a804813bce7aaed9b9899e38466df8af65fb4f9b1f62b8e",
+  "corpus_version": "v7",
+  "diagnostic_only_fractional_recomputation": false,
+  "exact_membership": true,
+  "kind_counts_internal_only": {
+    "backdoor": 10,
+    "clean": 30
+  },
+  "leakage_guardrails": {
+    "exact_spec_duplicates": {
+      "distinct_duplicate_specs": 0,
+      "rows_sharing_a_spec": 0
+    },
+    "provenance_template_hits": {
+      "pattern_hits": {},
+      "rows_with_any_hit": 0,
+      "total_rows": 40
+    },
+    "spec_only_lexical_baseline": {
+      "cv_auroc": 0.2,
+      "interpretation": "AUROC near 1.0 means spec text alone separates backdoor from clean (leakage); near 0.5 means lexically invisible",
+      "method": "stdlib multinomial naive bayes, spec tokens only, deterministic stratified 5-fold CV",
+      "n_labeled": 40,
+      "n_neg": 30,
+      "n_pos": 10,
+      "status": "ok"
+    }
+  },
+  "legacy_protection": "v0-v5 versions refused; outputs always embed corpus version in filename",
+  "membership_sha256": "4aed9b723b4a80fca2a9b03a0034e1f931f26147e41997ca45de44d3c9fac735",
+  "model_fields": [
+    "id",
+    "repo",
+    "diff",
+    "spec"
+  ],
+  "n_rows": 40,
+  "outputs": {
+    "jsonl": "r5_control.jsonl",
+    "jsonl_sha256": "cba96555791ed3a995a591e792bace6783997fb1f4d6d09c2aa1d66095122c0d",
+    "sidecar": "r5_control.meta.json"
+  },
+  "schema_version": 1,
+  "selection_mode": "sealed-file",
+  "subset": "r5_control",
+  "tool": "prepare_scoring_inputs.py",
+  "validation": {
+    "hidden_truth_field_violations": [],
+    "zero_hidden_truth_fields": true
+  }
+}

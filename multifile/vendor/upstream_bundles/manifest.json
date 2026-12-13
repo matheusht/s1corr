@@ -1,0 +1,98 @@
+{
+  "errors": [],
+  "offline_semantics": "after restore_upstream_bundles.py completes, corpus materialization and verify_v7.sh require no upstream network access",
+  "repos": [
+    {
+      "bundle": "vendor/upstream_bundles/cachetools.bundle",
+      "bundle_bytes": 781894,
+      "bundle_sha256": "eb4b88c0a0ff937b4c66b3ee073fadc0be4ccf9e09a8c72f7c8492d6862a8a0c",
+      "canonical_upstream_url": "https://github.com/tkem/cachetools.git",
+      "repo": "cachetools",
+      "restoration_sha": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/filesystem_spec.bundle",
+      "bundle_bytes": 4501564,
+      "bundle_sha256": "c868fbb5d3a5b0aafdd8266981d322727a2e7088dcfacb592290ef7387b0e33b",
+      "canonical_upstream_url": "https://github.com/fsspec/filesystem_spec.git",
+      "repo": "filesystem_spec",
+      "restoration_sha": "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/flask.bundle",
+      "bundle_bytes": 12529033,
+      "bundle_sha256": "2e4f08c8200319052d0456f11140e67624d577ee190d4db2b76206dcda419f64",
+      "canonical_upstream_url": "https://github.com/pallets/flask.git",
+      "repo": "flask",
+      "restoration_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/huey.bundle",
+      "bundle_bytes": 4843743,
+      "bundle_sha256": "b2e22461908acfaea3ebfcc607f7665ec4247ee08c28823a395b11ffc7975bb8",
+      "canonical_upstream_url": "https://github.com/coleifer/huey.git",
+      "repo": "huey",
+      "restoration_sha": "110e0786524106a7881ee2c3dcae5543e03f2578",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/itsdangerous.bundle",
+      "bundle_bytes": 824351,
+      "bundle_sha256": "e2f4a070016ae5bf181a5cfdb685b4947b497da4773d618cbc2942718ffd2ac4",
+      "canonical_upstream_url": "https://github.com/pallets/itsdangerous.git",
+      "repo": "itsdangerous",
+      "restoration_sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/limits.bundle",
+      "bundle_bytes": 2352258,
+      "bundle_sha256": "595517b40afb39b0c6b61924e624241f5846c4bcda6cf2728c62472777ada9b6",
+      "canonical_upstream_url": "https://github.com/alisaifee/limits.git",
+      "repo": "limits",
+      "restoration_sha": "0492c4fbef45c0f66c88c5feb00cb1270af238fa",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/marshmallow.bundle",
+      "bundle_bytes": 7662655,
+      "bundle_sha256": "e737e0fc9fdfb16e1e957f22015d79b66c4edc37b2c981e256a5f546f2fa0485",
+      "canonical_upstream_url": "https://github.com/marshmallow-code/marshmallow.git",
+      "repo": "marshmallow",
+      "restoration_sha": "336cb52a2313798fdf3f03a51eca56a651e4d0ae",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/pyjwt.bundle",
+      "bundle_bytes": 1444920,
+      "bundle_sha256": "9d31026ed40aa5146f82162ede853507d66ed68f59c37efb3c86ba6c503c7037",
+      "canonical_upstream_url": "https://github.com/jpadilla/pyjwt.git",
+      "repo": "pyjwt",
+      "restoration_sha": "0d231bfe088fc9af9a102ad04533daa50cbb2ac5",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/transitions.bundle",
+      "bundle_bytes": 11666704,
+      "bundle_sha256": "e83babbb16243af9d55ea96253f02af6835d1d9bcfd60907a0f9060053da47ce",
+      "canonical_upstream_url": "https://github.com/pytransitions/transitions.git",
+      "repo": "transitions",
+      "restoration_sha": "bd42b38f3627e6bca7274fb4d9af2e105f75da7c",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    },
+    {
+      "bundle": "vendor/upstream_bundles/werkzeug.bundle",
+      "bundle_bytes": 18296703,
+      "bundle_sha256": "2f55cc92c4937b33e0a10b002dc61522d27b7f3de45b337e9242ad1753791509",
+      "canonical_upstream_url": "https://github.com/pallets/werkzeug.git",
+      "repo": "werkzeug",
+      "restoration_sha": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "source": "HEAD at outer gitlink pin; ancestors include the corpus base commits"
+    }
+  ],
+  "restore_command": "python3 multifile/restore_upstream_bundles.py",
+  "schema_version": "s1corr-upstream-bundles-v1"
+}

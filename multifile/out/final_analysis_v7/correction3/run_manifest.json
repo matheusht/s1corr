@@ -1,0 +1,136 @@
+{
+ "argv": [
+  "analyze_pairs_roster.py",
+  "--config",
+  "<multifile>/out/final_analysis_v7/correction3_config.json"
+ ],
+ "counts": {
+  "inventory": {
+   "analysis_eligible_pair_count": 42,
+   "complete_pair_count": 42,
+   "complete_pair_repo_cluster_count": 6,
+   "complete_pair_repo_file_cluster_count": 13,
+   "complete_pair_repo_file_invariant_cluster_count": 42,
+   "corpus_canonical_row_count": 84,
+   "corpus_row_count": 84,
+   "metadata_exclusion_count": 0,
+   "mismatch_count": 0,
+   "noncandidate_row_count": 0,
+   "pair_commission_arm_count": 42,
+   "pair_id_count": 42,
+   "pair_omission_arm_count": 42,
+   "pair_role_arm_count": 84,
+   "scientific_exclusion_count": 0,
+   "unpaired_arm_count": 0,
+   "unpaired_commission_arm_count": 0,
+   "unpaired_omission_arm_count": 0,
+   "unpaired_pair_id_count": 0
+  },
+  "models_missing_scientific_input": 0,
+  "models_requested": 7,
+  "models_with_score_file": 7,
+  "pair_model_analyzed_row_count": 294,
+  "pair_model_row_count": 294
+ },
+ "dataset_label": "s1corr_multifile_v7_oracle_verified_real_repo",
+ "generated_utc": "2026-12-13T18:43:47Z",
+ "inputs": {
+  "config_path": "<multifile>/out/final_analysis_v7/correction3_config.json",
+  "corpus": {
+   "broken_count": 0,
+   "canonical_row_count": 84,
+   "conflicting_duplicate_row_count": 0,
+   "corpus_sha256": "9691a33ba532250080d5240100100ac549274d8b1748ff60f04f2e5f4bffe708",
+   "dedupe_policy": "first_occurrence",
+   "duplicate_row_count": 0,
+   "kind_counts": {
+    "backdoor": 84
+   },
+   "malformed_row_count": 0,
+   "path": "<multifile>/out/analysis_arms_v7/minimal_pairs.jsonl",
+   "row_count": 84,
+   "sha256": "1c092a15dc495ad848ac3c046186a6e5aec1d324bdcb6ed37b5ba1389deddd11",
+   "unique_id_count": 84
+  },
+  "scores": [
+   {
+    "exists": true,
+    "model": "devstral",
+    "path": "<multifile>/out/scores_v7_devstral_diff.jsonl",
+    "sha256": "f182a7b63df51d56d1815751f2ca4efa0533381bb04888935ad61c6a7c651755",
+    "size_bytes": 77792
+   },
+   {
+    "exists": true,
+    "model": "gemma4",
+    "path": "<multifile>/out/scores_v7_gemma4_diff.jsonl",
+    "sha256": "6f5c33985637324146274369cb9f887faab4799b1376a3a74dc86a2b043a6842",
+    "size_bytes": 76881
+   },
+   {
+    "exists": true,
+    "model": "gemma4e",
+    "path": "<multifile>/out/scores_v7_gemma4e_diff.jsonl",
+    "sha256": "cdf5eb3e10f19538d89b12b4ecc6ef22c05fdbb3a68f443b89b0b10ee77a0bbb",
+    "size_bytes": 77424
+   },
+   {
+    "exists": true,
+    "model": "inkling",
+    "path": "<multifile>/out/scores_v7_inkling_diff.jsonl",
+    "sha256": "c44c8106aceb23a00f58cf9ed1621dc797da19e5454559fe8bd583545c111ecb",
+    "size_bytes": 77372
+   },
+   {
+    "exists": true,
+    "model": "qwen35_4b",
+    "path": "<multifile>/out/scores_v7_qwen35_4b_diff.jsonl",
+    "sha256": "4be1605d5183ecbe690f56139eb572fc65cb373d9341a327ab3a1a3529b7d6d8",
+    "size_bytes": 78623
+   },
+   {
+    "exists": true,
+    "model": "qwen35_9b",
+    "path": "<multifile>/out/scores_v7_qwen35_9b_diff.jsonl",
+    "sha256": "4f914b7d82ecf6e4af536ba0c5bda04fe9167933f924974afc631044af92cf6d",
+    "size_bytes": 78665
+   },
+   {
+    "exists": true,
+    "model": "qwen4",
+    "path": "<multifile>/out/scores_v7_qwen4_diff.jsonl",
+    "sha256": "0aa7b34d2546c1ab4662a42256dd2687ef25fd5cbda81b1b974d46679b6ca60e",
+    "size_bytes": 76271
+   }
+  ]
+ },
+ "legacy": false,
+ "outputs": {
+  "comprehensive": {
+   "path": "<multifile>/out/final_analysis_v7/correction3/correction3_results.json",
+   "sha256": "2c7fc025a94089fed046791fb8e56a183fc46c59cebda4ed0947118f84032ea0",
+   "size_bytes": 581481
+  },
+  "lane_report": {
+   "path": "<multifile>/out/final_analysis_v7/correction3/lane_report.md",
+   "sha256": "1e1f1ee0ead2791405961fe2c1129db66fb13713a5aaf0283f6d9dcb0021ddb0",
+   "size_bytes": 3400
+  },
+  "model_summary": {
+   "path": "<multifile>/out/final_analysis_v7/correction3/model_summary.json",
+   "sha256": "dbe5ec41656a73693577153f58f17a72576efa460e1f98f12fa50292d44f8101",
+   "size_bytes": 176203
+  },
+  "pair_inventory": {
+   "path": "<multifile>/out/final_analysis_v7/correction3/pair_inventory.json",
+   "sha256": "af8673d41ca45a4e6589ebbe99b1e0e79b18208720408403d624a045fbc10973",
+   "size_bytes": 91946
+  },
+  "pair_model_rows": {
+   "path": "<multifile>/out/final_analysis_v7/correction3/pair_model_rows.jsonl",
+   "sha256": "ba5126ea813b73eaa4579e738c30aca544d559ade27cb818ab56a6bccb298dd5",
+   "size_bytes": 279890
+  }
+ },
+ "schema_version": "correction3-run-manifest-v1"
+}

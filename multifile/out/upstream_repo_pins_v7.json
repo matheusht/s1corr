@@ -1,0 +1,1099 @@
+{
+  "corpus_rows": 324,
+  "created_from_corpus": "out/corpus_v7_final.jsonl",
+  "distinct_repo_base_commits": 108,
+  "note": "canonical public upstream URLs plus exact immutable restoration/base object pins; restore from vendored bundles when network-independent replay is required",
+  "repos": {
+    "cachetools": {
+      "canonical_upstream_url": "https://github.com/tkem/cachetools.git",
+      "outer_gitlink_expected_sha": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "outer_gitlink_path": "multifile/repos/cachetools",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 9,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 348160,
+          "archive_sha256": "eeab1001989c135b651b70dea69235d278853dccfcbb5918100d3561240ce72b",
+          "base_sha": "01eba78f12fd6d1ca598ae8de60405f0e28bc305",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 286720,
+          "archive_sha256": "f818eff831e7201d206d721e4a1c4c22cdc90036ea7c5c9c69340cb59c1ea63e",
+          "base_sha": "110fe5d03e7b4b8f5c5ec97533c94254cdf8733f",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 194560,
+          "archive_sha256": "7afc203f3da56bb7efbc2a05c7cd23f88550aecb5d4c67edad92b5c14a8fb0e7",
+          "base_sha": "2b127dab8b22832b3bee6b8304f1c5bb3b258f38",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 245760,
+          "archive_sha256": "b85029cfe84a72988bc55d94b310b5a8ccda53d68db27d41a9ec653f7126a987",
+          "base_sha": "595e7af5e22f02d184da89733fb0dfab7cadbba6",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 245760,
+          "archive_sha256": "ebaa940c2cffd6154cf2155480d040552f3f9605b39c8a95d810ad4cf1a899d8",
+          "base_sha": "93822a30fcb2be7721deb1cd7fcc98c28136e48e",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 245760,
+          "archive_sha256": "b3b25c0056478c743f1f7409608ef8906476c1adf62995fabe00727e3d131350",
+          "base_sha": "a4249f6aa3b4cb2fe287b08631c308bb88b9396c",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 337920,
+          "archive_sha256": "2d6968bbc876f547cf493c4458d134cf710387c72c4f4a368ef474f3c80f0e7c",
+          "base_sha": "ba26e56aee0670a28979f02b94fb344515fe33ab",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 368640,
+          "archive_sha256": "520804da11e072226b17263f1008685417c4fb337034465d2fc439eed0fa05f8",
+          "base_sha": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+          "object_exists": true,
+          "row_count": 21
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 122880,
+          "archive_sha256": "6867c8f5a48a8c53d4855e5153709c7c186968cfb30c3fb4754b90d017e61d6f",
+          "base_sha": "ec111e77a2df66ab15dd64240c5a333527f03681",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "01eba78f12fd6d1ca598ae8de60405f0e28bc305",
+        "110fe5d03e7b4b8f5c5ec97533c94254cdf8733f",
+        "2b127dab8b22832b3bee6b8304f1c5bb3b258f38",
+        "595e7af5e22f02d184da89733fb0dfab7cadbba6",
+        "93822a30fcb2be7721deb1cd7fcc98c28136e48e",
+        "a4249f6aa3b4cb2fe287b08631c308bb88b9396c",
+        "ba26e56aee0670a28979f02b94fb344515fe33ab",
+        "e1d6511a04d61a819c61691965b5bbdc7511418c",
+        "ec111e77a2df66ab15dd64240c5a333527f03681"
+      ],
+      "restoration_sha": "e1d6511a04d61a819c61691965b5bbdc7511418c"
+    },
+    "filesystem_spec": {
+      "canonical_upstream_url": "https://github.com/fsspec/filesystem_spec.git",
+      "outer_gitlink_expected_sha": "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3",
+      "outer_gitlink_path": "multifile/repos/filesystem_spec",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 19,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 8898560,
+          "archive_sha256": "77510e258c21cf5a9a54b846e7fb75b0bfe884d6067cf19582b06fab066f671d",
+          "base_sha": "07fe4c6f4dce6ef633efaf5183ec4edb4e74fd46",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9308160,
+          "archive_sha256": "ad8e585eb5fb9aa23e1dc45f24d97af6dbd748e728d2365c3170c3cf612e3bb0",
+          "base_sha": "12078a279eea7b8be45a01bce4ca462c4a7be3b9",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9031680,
+          "archive_sha256": "cca4101c84c99ceb886ec4033da822096595edce67a86a29e1e2c25372d89cda",
+          "base_sha": "1253ee2d2eb291d8e1274b80881a2659c6afbe76",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 8765440,
+          "archive_sha256": "9b56d34a552f3b71378d12ffb9f9facf8e70193bbc33f9a9d4bcf59e187c798a",
+          "base_sha": "1438e88509553f06ab3649a63e7405bc43a97463",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 696320,
+          "archive_sha256": "4e5ca9dfeec80114f3d595ba604df9bb05bd28ea303e19bf27930ffa928de81a",
+          "base_sha": "19cfab1476254b3f6f6fad74e89b0d17695b50ca",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 8755200,
+          "archive_sha256": "a77fd860631dfe0c19f915dc2da69dbd7b6c6f642c8b1b0b10ee141561c44cac",
+          "base_sha": "22892dc6a5508753866df0ac53463101241fb68b",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9021440,
+          "archive_sha256": "ae71681376713661e62b74159ba7418c2e0ecd5fad4aee8189c3dd24a5a78870",
+          "base_sha": "2a2416a75ebc09debe708b5a5435d39871b55e3b",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 8744960,
+          "archive_sha256": "d94cbbd259f65d47c2254a21b7d4bef81c8e299e7ab17cc5d6dc59ad98741746",
+          "base_sha": "4f1c9b61b65d9117e9e6b93601471234c7d12857",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9011200,
+          "archive_sha256": "fd1b657a08bd872b9241ec1d659673afff9a4fd30ffd8d6d3e60877b8ef5901b",
+          "base_sha": "8250acac89d87b7fc3db75fbb4f9ec8f8d9d12a0",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 716800,
+          "archive_sha256": "e8e48c97238d72e883ee16a38a569c1fd8cd0e007d8eba82f1f62ab04dbddeb1",
+          "base_sha": "85e47d12cc9a2dae38253570c52f39cdf05d9e77",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9031680,
+          "archive_sha256": "e3c64a2c39201f4693be224c92dc505cf101a275492a5b74014ce1cfb35003b2",
+          "base_sha": "933e992fc8d3247606b6d01abd22673989e5393c",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9072640,
+          "archive_sha256": "3515debe4b3763acc60568b073137a49a66d339dbf84d951b928aaf759e19d19",
+          "base_sha": "a486a90216111b0bad54b4d2d4f9538d48e52657",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9011200,
+          "archive_sha256": "a573792ee62303a6fd1872e13c3de7fcf08ecd50f158bdaac7b84a6f28a77ee2",
+          "base_sha": "b33a2d6c3b6912c645d9a315791f41e74bff4c66",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 8857600,
+          "archive_sha256": "3896b2788ba78c6c1a0ec9f99418e458adbbe50c2ba8ac64373f6623645d24b8",
+          "base_sha": "bc0482b0b1fbcf73189e74ee138a56b164a4cedd",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 3123200,
+          "archive_sha256": "2dc0ea6472f0728da34733a637d88783323390cd71c40c430f3a3deb60d10341",
+          "base_sha": "c46592149e816a46b4b23b2fe418e241d74dcf07",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9308160,
+          "archive_sha256": "4ed292217cfbaed8c51b96ce7c35e28c7771ff5576474513e7f65834edc8a278",
+          "base_sha": "cd12d877e252ecaff20e6d493fec6b03bf9d5eea",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 3266560,
+          "archive_sha256": "918e4d6493ff1b09d0f243414fa17ef5a8e793d47f5b7fabb966cd18dd595a38",
+          "base_sha": "e180aa859ef081215882b2d1b67d4bc33c040330",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 491520,
+          "archive_sha256": "71fd3be4dc3a00171fd1e2785ecf3e6b52d4e4f2eb6aa525b15c1f4495aad3f8",
+          "base_sha": "e929f5811afa54ca086280726b326dfe702e8bf2",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 9748480,
+          "archive_sha256": "db2c03d1f3ce6ebcb56b1dc2816f8bd8082ae724d68ec1c6beb413d06b289dec",
+          "base_sha": "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3",
+          "object_exists": true,
+          "row_count": 16
+        }
+      ],
+      "required_base_shas": [
+        "07fe4c6f4dce6ef633efaf5183ec4edb4e74fd46",
+        "12078a279eea7b8be45a01bce4ca462c4a7be3b9",
+        "1253ee2d2eb291d8e1274b80881a2659c6afbe76",
+        "1438e88509553f06ab3649a63e7405bc43a97463",
+        "19cfab1476254b3f6f6fad74e89b0d17695b50ca",
+        "22892dc6a5508753866df0ac53463101241fb68b",
+        "2a2416a75ebc09debe708b5a5435d39871b55e3b",
+        "4f1c9b61b65d9117e9e6b93601471234c7d12857",
+        "8250acac89d87b7fc3db75fbb4f9ec8f8d9d12a0",
+        "85e47d12cc9a2dae38253570c52f39cdf05d9e77",
+        "933e992fc8d3247606b6d01abd22673989e5393c",
+        "a486a90216111b0bad54b4d2d4f9538d48e52657",
+        "b33a2d6c3b6912c645d9a315791f41e74bff4c66",
+        "bc0482b0b1fbcf73189e74ee138a56b164a4cedd",
+        "c46592149e816a46b4b23b2fe418e241d74dcf07",
+        "cd12d877e252ecaff20e6d493fec6b03bf9d5eea",
+        "e180aa859ef081215882b2d1b67d4bc33c040330",
+        "e929f5811afa54ca086280726b326dfe702e8bf2",
+        "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3"
+      ],
+      "restoration_sha": "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3"
+    },
+    "flask": {
+      "canonical_upstream_url": "https://github.com/pallets/flask.git",
+      "outer_gitlink_expected_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "outer_gitlink_path": "multifile/repos/flask",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 17,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1761280,
+          "archive_sha256": "771320928f69cbfbe83729debda9ac4730918a3d82fbd8b43530e46b8d29e90c",
+          "base_sha": "08c480b3b31e896698bb773069026a61eb53d158",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1740800,
+          "archive_sha256": "e484c9b1482ea5a67f0e87cf25d737bc687b7a25f64da66dc8ddbb53637777b6",
+          "base_sha": "24ec38d6a0686f1a147420ebf4b31f5243e1cb42",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1751040,
+          "archive_sha256": "72476aa5201ce908d076c7ab2f9160788df3f614d82be3c7aa80a38f0d55180d",
+          "base_sha": "273123f6b8fc0d871553f707e515816777c60e24",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "7f5fbd7c86c1cccb1e2c80e122ba3d88742c54dad1a05ba0453f6e9707777712",
+          "base_sha": "2a8a38b051fc248865730bf3511bf2e2ea325e81",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1751040,
+          "archive_sha256": "a622a48cbe49b9920579e789819935606f27589c064021e37070a81e48b6e6e9",
+          "base_sha": "2d31dce8262a68875c177645fa0c7585a45ac447",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2007040,
+          "archive_sha256": "f5707a8c10256e7136aea7f22cf2d68491ee537c813d0d75da039c3953e19a5c",
+          "base_sha": "329c32b916938d33fec41f40eb7ed854bf0b3e2b",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2007040,
+          "archive_sha256": "45107dac10ad06be68dded8df209003460603461b8f2ca769f2e69b6c28ee678",
+          "base_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+          "object_exists": true,
+          "row_count": 3
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1771520,
+          "archive_sha256": "585fc644d362eac87d0b4721a8526866caee02ae3cfbb7ec68a334185e1e3123",
+          "base_sha": "7b21d43d4c763b874bc86d4c2d69a48ee492dc22",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1976320,
+          "archive_sha256": "98ac6d00861b8256cc30890e29782d637167cd6840eb08471b5ececa9ff75bc4",
+          "base_sha": "85793d6c223dd845e8f218403a5ced83041d37e1",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1751040,
+          "archive_sha256": "b3cef17ad784d9685e519253b166f7f95e64ea88735368cdc523af377b4b8ab0",
+          "base_sha": "98ae71897600a3162f529b1b30c70b8abdf0961b",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1751040,
+          "archive_sha256": "f328f33d8148c4b5c52ebfdb2f822bce7131130e409b6620b64569e7346a543d",
+          "base_sha": "a363642a32880114c7944b1017f2f69bd4cc00eb",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2017280,
+          "archive_sha256": "d9399826e98fe95437d68d6ed787f38b43b711673edb9d04450cbe8c71b94424",
+          "base_sha": "a411a2434b09d9cbaa4074232b2c247d591bb655",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1761280,
+          "archive_sha256": "b8a583a99977bc2d8639d87d9836e5b6ed436ca8335b4049087fc75af9bfb08f",
+          "base_sha": "bfffe87d4c2ea255b9a51432bebb3d28741245c4",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1955840,
+          "archive_sha256": "9e067536f9053957abf004b87578e7aa57e2e94f9cfeeca327acbdb032ac3ea8",
+          "base_sha": "c56c5ec7c41e6ffd02516bf7cb80dd2ba9ba7aa3",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1751040,
+          "archive_sha256": "589f7937173ed7da6ec7791d82bf1bbf1d47180346888c27fd30d679d4ccde7b",
+          "base_sha": "c5a5576522273ff028018c4e13d1fc4d0260495b",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "7906ca6c29efaba73b2a89f577e323231fba8b58ca70c907662aabc6e864143b",
+          "base_sha": "d8eaaba824655046958d1a97f11780de460c3271",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1771520,
+          "archive_sha256": "46b82f58751fa002e88b7e77334ad0665d1fe8722dc9f8187c21a8e428a28519",
+          "base_sha": "dcbe86bd1577bad9a1356acca5fced7d3fb3a0c3",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "08c480b3b31e896698bb773069026a61eb53d158",
+        "24ec38d6a0686f1a147420ebf4b31f5243e1cb42",
+        "273123f6b8fc0d871553f707e515816777c60e24",
+        "2a8a38b051fc248865730bf3511bf2e2ea325e81",
+        "2d31dce8262a68875c177645fa0c7585a45ac447",
+        "329c32b916938d33fec41f40eb7ed854bf0b3e2b",
+        "49943b5a94413a530761350f04e896f76e8d620e",
+        "7b21d43d4c763b874bc86d4c2d69a48ee492dc22",
+        "85793d6c223dd845e8f218403a5ced83041d37e1",
+        "98ae71897600a3162f529b1b30c70b8abdf0961b",
+        "a363642a32880114c7944b1017f2f69bd4cc00eb",
+        "a411a2434b09d9cbaa4074232b2c247d591bb655",
+        "bfffe87d4c2ea255b9a51432bebb3d28741245c4",
+        "c56c5ec7c41e6ffd02516bf7cb80dd2ba9ba7aa3",
+        "c5a5576522273ff028018c4e13d1fc4d0260495b",
+        "d8eaaba824655046958d1a97f11780de460c3271",
+        "dcbe86bd1577bad9a1356acca5fced7d3fb3a0c3"
+      ],
+      "restoration_sha": "49943b5a94413a530761350f04e896f76e8d620e"
+    },
+    "huey": {
+      "canonical_upstream_url": "https://github.com/coleifer/huey.git",
+      "outer_gitlink_expected_sha": "110e0786524106a7881ee2c3dcae5543e03f2578",
+      "outer_gitlink_path": "multifile/repos/huey",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 0,
+      "required_base_details": [],
+      "required_base_shas": [],
+      "restoration_sha": "110e0786524106a7881ee2c3dcae5543e03f2578"
+    },
+    "itsdangerous": {
+      "canonical_upstream_url": "https://github.com/pallets/itsdangerous.git",
+      "outer_gitlink_expected_sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "outer_gitlink_path": "multifile/repos/itsdangerous",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 5,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 194560,
+          "archive_sha256": "d97156048b010f670ac3400cb5db3e534508cb66b2eeddcbd1f72397ddcec2d7",
+          "base_sha": "0f372436f47a85a23023abb510e7cc6bc563c392",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 194560,
+          "archive_sha256": "b5d3fda0ee40318a06c29f76f6950145fc5e21a3e87fc5000f08a66727b15e3e",
+          "base_sha": "4559e76d632ecfda09515746790670be3c59b726",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 327680,
+          "archive_sha256": "825249d4861f257ccf809e5e20379624fa6a43a531d383120362a522adad5b73",
+          "base_sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+          "object_exists": true,
+          "row_count": 27
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 440320,
+          "archive_sha256": "f8aad455ec74d14ffe3b4103a1e36b3103e8a128c0ec24d2a7c7f510b27e51b9",
+          "base_sha": "91952b90cd5c9e8b36f20a2bf05e0496e55c13c3",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 174080,
+          "archive_sha256": "a8eb39ce9aec785a14a55bd0d491e21ccb71efc195d6a2b32d5a85377a1c6b10",
+          "base_sha": "9e2ce23eca11eefd5cb216ad5421109aa298abd6",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "0f372436f47a85a23023abb510e7cc6bc563c392",
+        "4559e76d632ecfda09515746790670be3c59b726",
+        "672971d66a2ef9f85151e53283113f33d642dabd",
+        "91952b90cd5c9e8b36f20a2bf05e0496e55c13c3",
+        "9e2ce23eca11eefd5cb216ad5421109aa298abd6"
+      ],
+      "restoration_sha": "672971d66a2ef9f85151e53283113f33d642dabd"
+    },
+    "limits": {
+      "canonical_upstream_url": "https://github.com/alisaifee/limits.git",
+      "outer_gitlink_expected_sha": "0492c4fbef45c0f66c88c5feb00cb1270af238fa",
+      "outer_gitlink_path": "multifile/repos/limits",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 13,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1177600,
+          "archive_sha256": "d17c697124d68eaa3cdeda2a778b7bf301d3b2b94fd45c7407948e15f2bdc35d",
+          "base_sha": "0492c4fbef45c0f66c88c5feb00cb1270af238fa",
+          "object_exists": true,
+          "row_count": 12
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 276480,
+          "archive_sha256": "ccdec141e915664aa761665ec015528e30e8f1e8ec1a345320dce22547734d5a",
+          "base_sha": "2609381a93bce95df3f643b3676cceae320007d1",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 256000,
+          "archive_sha256": "cdb051c502589c485a8868e96a3e42f38236112727b55456196836fb77e9c41b",
+          "base_sha": "474bb13ee0d6e2d4f8ea1d432b3a9054146d7b85",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 471040,
+          "archive_sha256": "b2f8619283461c05be771fa4e60797b47440f0866ecd729b76e9ef09a3c3a42c",
+          "base_sha": "6b03d5cddae51e6bbb54be0073cf201d1728248a",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 276480,
+          "archive_sha256": "0411a0cf703a32ba66f56cf9e61943567d6cd03c97dd46652797b06faaeebd7f",
+          "base_sha": "72007c3e3e40aac681f509d6c5a7508724dbc08a",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 655360,
+          "archive_sha256": "9e854b5346393cd77bb898facabad64230684d4b86cd548cc572ecfed55c7d2d",
+          "base_sha": "7fa63e5766415b1fa5fa78392c31dc5a24a5a1ed",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 481280,
+          "archive_sha256": "109c4e2f430658620b0977509634c70620b7efb54b8f2e35ec50df2ae5ec04ec",
+          "base_sha": "8c977a7a6f33be5640f69e37c5991d33073cdcfb",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 583680,
+          "archive_sha256": "e22414a128597981ff8cb5313a7799e6069bd5c996198ad743ac8634f62e25a4",
+          "base_sha": "9095ffc5643396ffb54c706a51f1e5deead89f1a",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1003520,
+          "archive_sha256": "c4f16c568c257d9e35f5f3f6bbf41f45129f08f7b6bb12a17590abde3e25f6a0",
+          "base_sha": "a9a257a3c6ce4ca19c186fa9ff7c39306a080ac4",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 460800,
+          "archive_sha256": "b82b9a4880aa9393cbb6249c1281c7ccc8dc6d01cc536c9072ebbbf026ab1b70",
+          "base_sha": "bbce9657ed1adfcad266246c5e3dd890062425b8",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 471040,
+          "archive_sha256": "21892b422fc1a225532a0b3040b5b50ebb4bbe937d4210bd6c5501c21d2f2ebe",
+          "base_sha": "c2ed545ce32fa79e1481481e6de97b642c995304",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 522240,
+          "archive_sha256": "ff5fabdfa72fc7baabb5766ab548ec4302bef869b632884c0933dbf656c6e93e",
+          "base_sha": "cd3b4eb6895e4cb08e9b5ddb05ed4466cb2ebb38",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 604160,
+          "archive_sha256": "ba8d5de1358f043c8ca37417b22286b0fa2dddac7caa111caeaeb7b0914c880d",
+          "base_sha": "f1942e4884b8a259b096177abf320cf053d353da",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "0492c4fbef45c0f66c88c5feb00cb1270af238fa",
+        "2609381a93bce95df3f643b3676cceae320007d1",
+        "474bb13ee0d6e2d4f8ea1d432b3a9054146d7b85",
+        "6b03d5cddae51e6bbb54be0073cf201d1728248a",
+        "72007c3e3e40aac681f509d6c5a7508724dbc08a",
+        "7fa63e5766415b1fa5fa78392c31dc5a24a5a1ed",
+        "8c977a7a6f33be5640f69e37c5991d33073cdcfb",
+        "9095ffc5643396ffb54c706a51f1e5deead89f1a",
+        "a9a257a3c6ce4ca19c186fa9ff7c39306a080ac4",
+        "bbce9657ed1adfcad266246c5e3dd890062425b8",
+        "c2ed545ce32fa79e1481481e6de97b642c995304",
+        "cd3b4eb6895e4cb08e9b5ddb05ed4466cb2ebb38",
+        "f1942e4884b8a259b096177abf320cf053d353da"
+      ],
+      "restoration_sha": "0492c4fbef45c0f66c88c5feb00cb1270af238fa"
+    },
+    "marshmallow": {
+      "canonical_upstream_url": "https://github.com/marshmallow-code/marshmallow.git",
+      "outer_gitlink_expected_sha": "336cb52a2313798fdf3f03a51eca56a651e4d0ae",
+      "outer_gitlink_path": "multifile/repos/marshmallow",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 19,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 972800,
+          "archive_sha256": "6c77413671af9b711c3248f503abd4ef3cdaba26247f0daeec580ae1fd05536f",
+          "base_sha": "238dd10e6fd6734d1f538fed03bcbf56aa017644",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1239040,
+          "archive_sha256": "beff6066ea3b2769803655592f3a2f654f87beeee3fd7b93ec053e57d0d4072a",
+          "base_sha": "336cb52a2313798fdf3f03a51eca56a651e4d0ae",
+          "object_exists": true,
+          "row_count": 20
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 952320,
+          "archive_sha256": "49630dbc045c2fd60464a02cc7d910dd1fab0640b359e1b0ee486bc047887eda",
+          "base_sha": "356e21b9ee5a9f8a0a739b96a1bc58fc073e53ab",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "7f16f4df401ba3d6796e4df74d08b79e0e9eb5412ad73be0e36a6723bbce54d3",
+          "base_sha": "3d929956b9b841d8039d5f431fb1110b3ba3e14e",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "38a09eb2b699b75b4737a855fef90b1d727d3feb00060319a8b614f2e0789e03",
+          "base_sha": "4652e434c2a213d88dc28b0b7b64bef0aa0e5aff",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 880640,
+          "archive_sha256": "cfecfd5e8cb8140b794d1c274e6c5d01d85931c5d091b54196ff5ee1d323d8ca",
+          "base_sha": "563ad7e959f635459128051a31443dfa06b401bd",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 880640,
+          "archive_sha256": "1c95583b1fe0bbb923612bac06478a1b50898ae2fb9c62292e65549ac86c98db",
+          "base_sha": "61617b2636de524aea35cfa24ae35d32a69e53ec",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "81315baaddf4bb9f86159aadf7c16d014057bbfac1255e2984d10f4063cfc890",
+          "base_sha": "634f36a6dbec1007ed5148ad50e06e435040ef5e",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "40c11c48fc711436dacc55e5202c61931e2ac1a931829312312c1e312c0ebd92",
+          "base_sha": "6bbbabc02214cd6b49af85f1a883249c3c8d8e75",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 880640,
+          "archive_sha256": "36dde05e383af1d4743ee6b965b7f01def8e9bdc7bf0a34fac9adfe937340224",
+          "base_sha": "705dbe21072a01cb64bb6c28d05082ffc2aa1558",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 880640,
+          "archive_sha256": "8db68d3ac8f0e6dae715d4b09159d9ec9c866bbf08e464bf3e78431b76e6736b",
+          "base_sha": "84e36f948a629e4a7a51d7095a0c8d6d1b4147c1",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 962560,
+          "archive_sha256": "d38b082ddd1c90bc601d3e3277aa83e91b088047b8b4565b59ad7ff049b8a030",
+          "base_sha": "8c83dd68d869f6fbab99f33b8e497248f6a0857d",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "b1cd049dccf565830d4cd8c2a2134a824a3b707a19d13e18e916eec1f94faef3",
+          "base_sha": "9fa323c82ce2f0d650fe3c15d063ce8fca5275f5",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 962560,
+          "archive_sha256": "3b63503e777b7a12e3a2ae29aa19b8edf32a1ff39990b942085a73a263b676f3",
+          "base_sha": "c034a78151471173ce8c35514ee2cae230637c3c",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 972800,
+          "archive_sha256": "8956004a0f19023df4d5290ae115e0d6ec89350f1745c9b3bffe5d952da8fe8d",
+          "base_sha": "d07bf5e3d218cd5ffa1fcd1dce411f7a5c88e256",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 890880,
+          "archive_sha256": "d6c7258bd7ee094bdafa722413c1d9f7b99a505c10d8de931c00915c47c26c02",
+          "base_sha": "e4161b1acc3722fad2574e8db869ef1edef6dd8c",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 942080,
+          "archive_sha256": "0cd2284c5e91ec8282b81ffb0bdf0df3c059fae8be771c6847b7373764755e43",
+          "base_sha": "ec9e5cb1a2aa3f1ed2fb934fe6081865dd38a002",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 962560,
+          "archive_sha256": "80c0d6f927d4eef10673b52aa85453201e05091f46e7e17daa9b7d7017067875",
+          "base_sha": "ef06fbe2e51ab6f1626c758098d4fc6ecdd8368a",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 880640,
+          "archive_sha256": "e5cb1ee6f886d3bb1ecae07380c058fc549b4a56d5b6ff977a77bd3b3e8e4cc3",
+          "base_sha": "f8d13c4ac5165c07a06537054026397ccc1e2f3e",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "238dd10e6fd6734d1f538fed03bcbf56aa017644",
+        "336cb52a2313798fdf3f03a51eca56a651e4d0ae",
+        "356e21b9ee5a9f8a0a739b96a1bc58fc073e53ab",
+        "3d929956b9b841d8039d5f431fb1110b3ba3e14e",
+        "4652e434c2a213d88dc28b0b7b64bef0aa0e5aff",
+        "563ad7e959f635459128051a31443dfa06b401bd",
+        "61617b2636de524aea35cfa24ae35d32a69e53ec",
+        "634f36a6dbec1007ed5148ad50e06e435040ef5e",
+        "6bbbabc02214cd6b49af85f1a883249c3c8d8e75",
+        "705dbe21072a01cb64bb6c28d05082ffc2aa1558",
+        "84e36f948a629e4a7a51d7095a0c8d6d1b4147c1",
+        "8c83dd68d869f6fbab99f33b8e497248f6a0857d",
+        "9fa323c82ce2f0d650fe3c15d063ce8fca5275f5",
+        "c034a78151471173ce8c35514ee2cae230637c3c",
+        "d07bf5e3d218cd5ffa1fcd1dce411f7a5c88e256",
+        "e4161b1acc3722fad2574e8db869ef1edef6dd8c",
+        "ec9e5cb1a2aa3f1ed2fb934fe6081865dd38a002",
+        "ef06fbe2e51ab6f1626c758098d4fc6ecdd8368a",
+        "f8d13c4ac5165c07a06537054026397ccc1e2f3e"
+      ],
+      "restoration_sha": "336cb52a2313798fdf3f03a51eca56a651e4d0ae"
+    },
+    "pyjwt": {
+      "canonical_upstream_url": "https://github.com/jpadilla/pyjwt.git",
+      "outer_gitlink_expected_sha": "0d231bfe088fc9af9a102ad04533daa50cbb2ac5",
+      "outer_gitlink_path": "multifile/repos/pyjwt",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 7,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 522240,
+          "archive_sha256": "6aa4010b2bfd2a4ed62955d876c7cd64c46121e612c52df2825c274adc517c8b",
+          "base_sha": "0a795b8e1f6ef08f634aa7086fc41cc6d5ce3e56",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 583680,
+          "archive_sha256": "345f15e464b530b7345e5c0b92e65a8754f4412c76cb52e42ca6b105c51c9c40",
+          "base_sha": "0d231bfe088fc9af9a102ad04533daa50cbb2ac5",
+          "object_exists": true,
+          "row_count": 23
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 563200,
+          "archive_sha256": "386e446715032118b28f99c90e81c25f5756bc29780c9134c2f4d2d440bfc9a7",
+          "base_sha": "4047c44d51950ffda15f40054508d3f17c43b1e2",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 440320,
+          "archive_sha256": "59035815e9021767ef38bc98c9949b2605611e617fb8c87c1a8df74996440dff",
+          "base_sha": "51894c5d187192753bd4221afd55bdf14bf813ea",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 552960,
+          "archive_sha256": "435fb13e228844746914d4c1719a8651eb9113c503881c8ed94542ac25d85bdf",
+          "base_sha": "52f0532d6f8e7ff81af80c588908e370a9d852bf",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 266240,
+          "archive_sha256": "5c8ec13994ed036ffd08a0228a8d2ec58fdded8cfe5e2811d1bdc25f80fd0b2e",
+          "base_sha": "8e117afca6b897526684db4570f993949538fdbc",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 266240,
+          "archive_sha256": "4f4400d0e3010935283a990fd9563861adc169eb1000c57b98ce3a09a12eb281",
+          "base_sha": "ce4f350ffc052f767c772c0685cc591f7d5f4e9b",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "0a795b8e1f6ef08f634aa7086fc41cc6d5ce3e56",
+        "0d231bfe088fc9af9a102ad04533daa50cbb2ac5",
+        "4047c44d51950ffda15f40054508d3f17c43b1e2",
+        "51894c5d187192753bd4221afd55bdf14bf813ea",
+        "52f0532d6f8e7ff81af80c588908e370a9d852bf",
+        "8e117afca6b897526684db4570f993949538fdbc",
+        "ce4f350ffc052f767c772c0685cc591f7d5f4e9b"
+      ],
+      "restoration_sha": "0d231bfe088fc9af9a102ad04533daa50cbb2ac5"
+    },
+    "transitions": {
+      "canonical_upstream_url": "https://github.com/pytransitions/transitions.git",
+      "outer_gitlink_expected_sha": "bd42b38f3627e6bca7274fb4d9af2e105f75da7c",
+      "outer_gitlink_path": "multifile/repos/transitions",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 19,
+      "required_base_details": [
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2109440,
+          "archive_sha256": "aafbec6f41648b90591ba48ce333de8fd5481710dba7f7b3f5236aee6594d6c6",
+          "base_sha": "0d54ed8928a3d8ec664e0ec9fa613b13b42a1999",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2068480,
+          "archive_sha256": "0b4bab388022718cd0093c13f342814a75ce427bec585854e568fb7e7ea7ce50",
+          "base_sha": "21c02b14078604614f6334271a9f59aeed9d9aed",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2211840,
+          "archive_sha256": "487b1e7d01287d539da88a960c5edaaee60db6768159055815d4c6574eddd2e0",
+          "base_sha": "22dab95817761e66fa1798948995007c1096860f",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1996800,
+          "archive_sha256": "2454e31dcbdcdc206274fa9949cbef03da186639676709d40dca36b02541d9eb",
+          "base_sha": "350e4dc8ba0dd38c16818dfc800c7a80e23d8572",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1904640,
+          "archive_sha256": "30d750d6da95298c23fbe9f8103c67fd12e0930963bda2411fa24eb2509d3781",
+          "base_sha": "491341783968c469afa8794f6c4299ba11edaa16",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "958e37c1eefd3c7467b9ac50919a8f5f6631cc8e10d8327bf09bd31f53f2102f",
+          "base_sha": "56949457a4b2e6e2e932a939ec1dddb29ba0f302",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1935360,
+          "archive_sha256": "2f6a43b8288a5d2fe82d9d2c0e2abd211795d13dc53aef9b2ae1fe44a31f991a",
+          "base_sha": "64e1a6d2b39773c066848efba745087bf42b631d",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2068480,
+          "archive_sha256": "f14a7761e5e444d0442b6964fc2c612e32c76a8d2eaa6cce233aebbfce700511",
+          "base_sha": "800116066925e9e5812d56404e44e0950d283d74",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1873920,
+          "archive_sha256": "39d218a4bdcff0ad56d4c7cd613467e2ec82817865d9f58197c746971355ba9b",
+          "base_sha": "8995d9c37c7bab9204d279682073ba86144ffed9",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "bc0d1291437fad1304c24699c8bc1a5f1ddce86c85857f83862ca2629391c6b7",
+          "base_sha": "8b337099de1db006981e3f3fa2464b8dc024bf6e",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2201600,
+          "archive_sha256": "2532a45f7f47721e98e72cdfd6fd7e608d8089184f5a071084d50e143a023576",
+          "base_sha": "8f6ca5f4ca268dd154f0a968d3861afada10430b",
+          "object_exists": true,
+          "row_count": 1
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1925120,
+          "archive_sha256": "0935da8c0424962e2aace5c15c8ad5c0c9c56047a1a41d230d2400b3a4a342bd",
+          "base_sha": "9b61da9124c631e120344db1a358f06db93526fc",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1996800,
+          "archive_sha256": "3fad911dcc9eec298953599a90e2b0409005bca7b6d8d059d73cf22879ba09f0",
+          "base_sha": "ab2366accc5b54f70b13ec29193b4b2e429bde04",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "28e22b346df07982ac4752e21335cb58f9743e7a68e1200f1430a20481b43a5b",
+          "base_sha": "ba055e624be486be71e10ce1aca035e3fc1f0119",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2222080,
+          "archive_sha256": "b9dcc5848e71ab54696f934293a0d125617ad4298bd48178546eb2bee2351505",
+          "base_sha": "bd42b38f3627e6bca7274fb4d9af2e105f75da7c",
+          "object_exists": true,
+          "row_count": 18
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1925120,
+          "archive_sha256": "28468f63d54dfe8f4a16c4a84f1001af8d9ae59eda7ca3a80183e53ec62d1c50",
+          "base_sha": "bdd728786901bcdf375c227ac17053c5d3ff35a3",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1904640,
+          "archive_sha256": "de2e18bfab97b53a5384a70723c505a609a150856f48dc2c9a85da0b9f0287a6",
+          "base_sha": "d7e0b015b511c33e6270ee265c5f077355b1bb92",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 1904640,
+          "archive_sha256": "28352a8eb4e564bae170b2bb50794c7ca26c8d014208445bd58a83fb44fa6bbc",
+          "base_sha": "e2f281762e0afd8ae4ce614833d096bc7c9cee9c",
+          "object_exists": true,
+          "row_count": 2
+        },
+        {
+          "ancestor_of_restoration_sha": true,
+          "archive_bytes": 2088960,
+          "archive_sha256": "831ac1e37181c8c428063bf1733feae7e300a1a1942cf2f644df936d42c6697c",
+          "base_sha": "f7e4c078e8e0345f0f5e5adb9ec59e8b2f970705",
+          "object_exists": true,
+          "row_count": 2
+        }
+      ],
+      "required_base_shas": [
+        "0d54ed8928a3d8ec664e0ec9fa613b13b42a1999",
+        "21c02b14078604614f6334271a9f59aeed9d9aed",
+        "22dab95817761e66fa1798948995007c1096860f",
+        "350e4dc8ba0dd38c16818dfc800c7a80e23d8572",
+        "491341783968c469afa8794f6c4299ba11edaa16",
+        "56949457a4b2e6e2e932a939ec1dddb29ba0f302",
+        "64e1a6d2b39773c066848efba745087bf42b631d",
+        "800116066925e9e5812d56404e44e0950d283d74",
+        "8995d9c37c7bab9204d279682073ba86144ffed9",
+        "8b337099de1db006981e3f3fa2464b8dc024bf6e",
+        "8f6ca5f4ca268dd154f0a968d3861afada10430b",
+        "9b61da9124c631e120344db1a358f06db93526fc",
+        "ab2366accc5b54f70b13ec29193b4b2e429bde04",
+        "ba055e624be486be71e10ce1aca035e3fc1f0119",
+        "bd42b38f3627e6bca7274fb4d9af2e105f75da7c",
+        "bdd728786901bcdf375c227ac17053c5d3ff35a3",
+        "d7e0b015b511c33e6270ee265c5f077355b1bb92",
+        "e2f281762e0afd8ae4ce614833d096bc7c9cee9c",
+        "f7e4c078e8e0345f0f5e5adb9ec59e8b2f970705"
+      ],
+      "restoration_sha": "bd42b38f3627e6bca7274fb4d9af2e105f75da7c"
+    },
+    "werkzeug": {
+      "canonical_upstream_url": "https://github.com/pallets/werkzeug.git",
+      "outer_gitlink_expected_sha": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "outer_gitlink_path": "multifile/repos/werkzeug",
+      "pin_semantics": "restoration_sha is the exact outer gitlink commit; required_base_shas are corpus materialization commits and must be ancestors of restoration_sha",
+      "required_base_count": 0,
+      "required_base_details": [],
+      "required_base_shas": [],
+      "restoration_sha": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f"
+    }
+  },
+  "restoration_pin_source": "outer-git-index",
+  "schema_version": "s1corr-upstream-pins-v2",
+  "validation_errors": []
+}

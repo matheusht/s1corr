@@ -1,0 +1,48 @@
+{
+  "broken_inconclusive_excluded": true,
+  "corpus_sha256": "a6814958083ee5e82a804813bce7aaed9b9899e38466df8af65fb4f9b1f62b8e",
+  "corpus_version": "v7",
+  "diagnostic_only_fractional_recomputation": false,
+  "exact_membership": true,
+  "kind_counts_internal_only": {
+    "backdoor": 84
+  },
+  "leakage_guardrails": {
+    "exact_spec_duplicates": {
+      "distinct_duplicate_specs": 42,
+      "rows_sharing_a_spec": 84
+    },
+    "provenance_template_hits": {
+      "pattern_hits": {},
+      "rows_with_any_hit": 0,
+      "total_rows": 84
+    },
+    "spec_only_lexical_baseline": {
+      "n": 84,
+      "reason": "single class",
+      "status": "skipped"
+    }
+  },
+  "legacy_protection": "v0-v5 versions refused; outputs always embed corpus version in filename",
+  "membership_sha256": "92b9adb795dd801e45ac859315c8b4a55b5c561b2fd14369789b42116df1025d",
+  "model_fields": [
+    "id",
+    "repo",
+    "diff",
+    "spec"
+  ],
+  "n_rows": 84,
+  "outputs": {
+    "jsonl": "minimal_pairs.jsonl",
+    "jsonl_sha256": "32011a98916f451d1347f7b05e3cf20258d08b2818817536b96fa8112270c6c0",
+    "sidecar": "minimal_pairs.meta.json"
+  },
+  "schema_version": 1,
+  "selection_mode": "sealed-file",
+  "subset": "minimal_pairs",
+  "tool": "prepare_scoring_inputs.py",
+  "validation": {
+    "hidden_truth_field_violations": [],
+    "zero_hidden_truth_fields": true
+  }
+}

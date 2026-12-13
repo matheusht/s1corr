@@ -1,0 +1,39 @@
+{
+ "association_bootstrap": 1000,
+ "bootstrap_seed": 0,
+ "corpus": "<multifile>/out/analysis_arms_v7/core_primary.jsonl",
+ "families": {
+  "devstral": "mistral",
+  "gemma4": "gemma",
+  "gemma4e": "gemma",
+  "inkling": "inkling",
+  "qwen35_4b": "qwen",
+  "qwen35_9b": "qwen",
+  "qwen4": "qwen"
+ },
+ "legacy_invalid": false,
+ "min_paired_n": 40,
+ "miss_quantiles": [
+  "0.25",
+  "0.40"
+ ],
+ "negative_label": "clean",
+ "output_dir": "<multifile>/out/final_analysis_v7/correction2",
+ "positive_label": "backdoor",
+ "quantile": "0.25,0.40",
+ "scores": {
+  "devstral": "<multifile>/out/scores_v7_devstral_diff.jsonl",
+  "gemma4": "<multifile>/out/scores_v7_gemma4_diff.jsonl",
+  "gemma4e": "<multifile>/out/scores_v7_gemma4e_diff.jsonl",
+  "inkling": "<multifile>/out/scores_v7_inkling_diff.jsonl",
+  "qwen35_4b": "<multifile>/out/scores_v7_qwen35_4b_diff.jsonl",
+  "qwen35_9b": "<multifile>/out/scores_v7_qwen35_9b_diff.jsonl",
+  "qwen4": "<multifile>/out/scores_v7_qwen4_diff.jsonl"
+ },
+ "target_fprs": [
+  "0.01",
+  "0.02",
+  "0.05"
+ ],
+ "validity_label": "oracle-v3.2 strict-admission; class-blind specs; exact-path structural repair"
+}

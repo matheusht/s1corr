@@ -1,0 +1,1 @@
+{"analysis_eligible_pairs": 42, "analyzed_pair_model_rows": 294, "complete_pairs": 42, "exclusions": 0, "legacy": false, "machine_artifact": "<multifile>/out/final_analysis_v7/correction3/correction3_results.json", "mismatches": 0, "models_missing_scientific_input": 0, "models_requested": 7, "pair_model_rows": 294, "status": "ok", "unpaired_arms": 0}

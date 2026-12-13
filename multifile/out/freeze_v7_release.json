@@ -1,0 +1,14 @@
+{
+  "corpus": "out/corpus_v7_final.jsonl",
+  "corpus_sha256": "a6814958083ee5e82a804813bce7aaed9b9899e38466df8af65fb4f9b1f62b8e",
+  "downstream_contract": {
+    "requires_error_count": 0,
+    "requires_status": "frozen"
+  },
+  "error_count": 0,
+  "errors": [],
+  "manifest": "out/manifest_v7_final.json",
+  "rows": 324,
+  "schema_version": "s1corr-v7-freeze-receipt-1.0",
+  "status": "frozen"
+}

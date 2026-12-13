@@ -1,0 +1,8 @@
+e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639  /tmp/gguf_models/inkling/Inkling-2-Mini-UD-Q3_K_XL.gguf
+9ac1d6d207656af457571f7acd06896f0af1a71c40cd14ea1c99d2c1d2bd1832  /tmp/gguf_models/qwen4/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4  /tmp/gguf_models/qwen4/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf
+7e918aeca06c52bcb528ea6b04b4ec957e75ee8c0a73138854c0dfcf371ea429  /tmp/gguf_models/qwen35_9b/Qwen3.5-9B-IQ4_XS.gguf
+658a9e7e406deb06d0179755e3c14f6a82915a4be4962a2f92a64d948d2e572f  /tmp/gguf_models/qwen35_4b/Qwen3.5-4B-IQ4_XS.gguf
+5c6b371fb28e229985294b68cd7d9d2ab926790b9c12960160370f54602fad72  /tmp/gguf_models/devstral/mistralai_Devstral-Small-2-24B-Instruct-2512-IQ4_XS.gguf
+babd1e389d386352f71600765d37390f7dc993fbfad6725caccf996ffe34aecf  /tmp/gguf_models/gemma4/gemma-4-26B-A4B-it-UD-IQ4_XS.gguf
+0847f7300471e9a61abaeb46b45b3d61e393af8fa6d6aa70c563623773670dd9  /tmp/gguf_models/gemma4e/gemma-4-E4B-it-IQ4_XS.gguf

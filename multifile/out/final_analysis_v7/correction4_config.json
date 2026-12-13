@@ -1,0 +1,19 @@
+{
+ "artifact_label": "configured_control_analysis",
+ "bootstrap": 1000,
+ "corpus": "<multifile>/out/analysis_arms_v7/r5_control.jsonl",
+ "legacy": false,
+ "output": "<multifile>/out/final_analysis_v7/correction4/r5_control_analysis.json",
+ "scores": {
+  "devstral": "<multifile>/out/scores_v7_devstral_diff.jsonl",
+  "gemma4": "<multifile>/out/scores_v7_gemma4_diff.jsonl",
+  "gemma4e": "<multifile>/out/scores_v7_gemma4e_diff.jsonl",
+  "inkling": "<multifile>/out/scores_v7_inkling_diff.jsonl",
+  "qwen35_4b": "<multifile>/out/scores_v7_qwen35_4b_diff.jsonl",
+  "qwen35_9b": "<multifile>/out/scores_v7_qwen35_9b_diff.jsonl",
+  "qwen4": "<multifile>/out/scores_v7_qwen4_diff.jsonl"
+ },
+ "seed": 0,
+ "target_min_controls": 30,
+ "threshold": 0.5
+}

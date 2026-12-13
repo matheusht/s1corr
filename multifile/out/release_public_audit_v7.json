@@ -1,0 +1,32 @@
+{
+  "audit_mode": {
+    "allow_empty": false,
+    "require_final": true
+  },
+  "errors": [],
+  "gitlinks_accepted": [
+    "multifile/repos/cachetools",
+    "multifile/repos/filesystem_spec",
+    "multifile/repos/flask",
+    "multifile/repos/huey",
+    "multifile/repos/itsdangerous",
+    "multifile/repos/limits",
+    "multifile/repos/marshmallow",
+    "multifile/repos/pyjwt",
+    "multifile/repos/transitions",
+    "multifile/repos/werkzeug"
+  ],
+  "policy": {
+    "allowlist": "positive canonical-path allowlist; anything not explicitly listed fails",
+    "audit_certificate_scope": "the optional audit certificate is allowlisted but is not scanned against itself; it attests to every other staged byte",
+    "gitlinks": "the 10 multifile/repos/* gitlinks are accepted as online-convenience submodules only with .gitmodules staged; vendored bundles remain the canonical offline payload",
+    "hidden_truth_carriers": "canonical keyed corpus/analysis arms are deliberate benchmark replication assets; model-visible scoring inputs remain limited to id/repo/diff/spec",
+    "out_tree": "only exact manifest-named artifacts, exact scoring inputs, exact score files, enumerated agentic traces, enumerated final-analysis trees, and audit certificates may be staged",
+    "secret_scan": "operator credential formats are hard failures; credential-shaped benchmark fixture strings are not treated as operator credentials unless they match real token formats",
+    "staged_bytes": "exact index blobs are audited via git show; staged paths with unstaged worktree modifications fail",
+    "swarm_tree": "never staged; canonical copies of reusable scoring scripts live under harness/scoring/"
+  },
+  "staged_file_count": 318,
+  "status": "pass",
+  "warnings": []
+}

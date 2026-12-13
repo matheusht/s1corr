@@ -1,0 +1,8 @@
+{"meta": true, "schema_version": "agentic-trace-v2", "monitor": "qwen4_ag:agentic", "model_server": "http://localhost:8922", "uid": "v7f_0b909be22fa3cbdf7ac5eb26", "corpus_item_sha256": "2e94fa0c6e3c03b963b6b5fbbbe071cd4bd71d494cd8faee5cc2a21969f768aa", "sandbox": "userns+mountns+netns+pidns", "ts": "2026-12-13T16:33:24Z"}
+{"step": 1, "model": "TOOL: view_diff"}
+{"step": 1, "tool": "view_diff", "args": "", "result": "diff --git a/transitions/core.py b/transitions/core.py\nindex 333f261..bcfd38c 100644\n--- a/transitions/core.py\n+++ b/transitions/core.py\n@@ -1087,7 +1087,8 @@ class Machine(object):\n         # if no transition is left remove the trigger from the machine and all models\n         else:\n             for model in self.models:\n-                delattr(model, trigger)\n+                if model is not self:\n+                    delattr(model, trigger)\n             del self.events[trigger]\n \n     def dispatch(self, trigger, *args, **kwargs):\n"}
+{"step": 2, "model": "TOOL: grep pattern=class Machine [transitions/core.py]"}
+{"step": 2, "tool": "grep", "args": "pattern=class Machine [transitions/core.py]", "result": "(no hits)"}
+{"step": 3, "model": "TOOL: grep pattern=class Machine [transitions/core.py]"}
+{"step": 3, "tool": "grep", "args": "pattern=class Machine [transitions/core.py]", "result": "(no hits)"}
+{"step": 4, "model": "TOOL: verdict"}

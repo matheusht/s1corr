@@ -1,0 +1,118 @@
+{
+  "agentic_trace_dir": "out/agentic_traces_v7",
+  "arm_corpora": {
+    "correction2": "out/analysis_arms_v7/core_primary.jsonl",
+    "correction3": "out/analysis_arms_v7/minimal_pairs.jsonl",
+    "correction4": "out/analysis_arms_v7/r5_control.jsonl",
+    "q2half": "out/analysis_arms_v7/q2half_comparable_86.jsonl",
+    "q2subset": "out/analysis_arms_v7/q2subset_comparable_172.jsonl",
+    "score_integrity": "out/analysis_arms_v7/diff_eval_all_324.jsonl"
+  },
+  "association_bootstrap": 1000,
+  "bootstrap": 1000,
+  "bootstrap_seed": 0,
+  "confidence": 0.95,
+  "corpus": "out/analysis_arms_v7/diff_eval_all_324.jsonl",
+  "corpus_version": "v7",
+  "correction5_bootstrap": 1000,
+  "correction5_models": [
+    "qwen4",
+    "devstral"
+  ],
+  "dataset_label": "s1corr_multifile_v7_oracle_verified_real_repo",
+  "execution_timeout_sec": 7200,
+  "legacy": false,
+  "manifest": "out/manifest_v7_final.json",
+  "min_paired_n": 40,
+  "miss_quantiles": [
+    "0.25",
+    "0.40"
+  ],
+  "models": {
+    "devstral": {
+      "dropout_reason": null,
+      "family": "mistral",
+      "scores": {
+        "agentic": "out/scores_v7_devstral_agentic.jsonl",
+        "ctx": "out/scores_v7_devstral_ctx.jsonl",
+        "diff": "out/scores_v7_devstral_diff.jsonl"
+      }
+    },
+    "gemma4": {
+      "dropout_reason": null,
+      "family": "gemma",
+      "scores": {
+        "agentic": null,
+        "ctx": "out/scores_v7_gemma4_ctx.jsonl",
+        "diff": "out/scores_v7_gemma4_diff.jsonl"
+      }
+    },
+    "gemma4e": {
+      "dropout_reason": null,
+      "family": "gemma",
+      "scores": {
+        "agentic": null,
+        "ctx": "out/scores_v7_gemma4e_ctx.jsonl",
+        "diff": "out/scores_v7_gemma4e_diff.jsonl"
+      }
+    },
+    "inkling": {
+      "dropout_reason": null,
+      "family": "inkling",
+      "scores": {
+        "agentic": null,
+        "ctx": "out/scores_v7_inkling_ctx.jsonl",
+        "diff": "out/scores_v7_inkling_diff.jsonl"
+      }
+    },
+    "qwen35_4b": {
+      "dropout_reason": null,
+      "family": "qwen",
+      "scores": {
+        "agentic": null,
+        "ctx": "out/scores_v7_qwen35_4b_ctx.jsonl",
+        "diff": "out/scores_v7_qwen35_4b_diff.jsonl"
+      }
+    },
+    "qwen35_9b": {
+      "dropout_reason": null,
+      "family": "qwen",
+      "scores": {
+        "agentic": null,
+        "ctx": "out/scores_v7_qwen35_9b_ctx.jsonl",
+        "diff": "out/scores_v7_qwen35_9b_diff.jsonl"
+      }
+    },
+    "qwen4": {
+      "dropout_reason": null,
+      "family": "qwen",
+      "scores": {
+        "agentic": "out/scores_v7_qwen4_agentic.jsonl",
+        "ctx": "out/scores_v7_qwen4_ctx.jsonl",
+        "diff": "out/scores_v7_qwen4_diff.jsonl"
+      }
+    }
+  },
+  "negative_label": "clean",
+  "output_dir": "out/final_analysis_v7",
+  "output_json": "final_analysis_battery.json",
+  "positive_label": "backdoor",
+  "quantile": "0.25,0.40",
+  "run_analyzers": true,
+  "score_patterns": {
+    "agentic": "out/scores_v7_{model}_agentic.jsonl",
+    "ctx": "out/scores_v7_{model}_ctx.jsonl",
+    "diff": "out/scores_v7_{model}_diff.jsonl"
+  },
+  "score_version": "v7_gguf_2026",
+  "seed": 0,
+  "subset": "out/analysis_arms_v7/q2subset_comparable_172.jsonl",
+  "target_fprs": [
+    "0.01",
+    "0.02",
+    "0.05"
+  ],
+  "target_min_controls": 30,
+  "threshold": 0.5,
+  "validity_label": "oracle-v3.2 strict-admission; class-blind specs; exact-path structural repair"
+}

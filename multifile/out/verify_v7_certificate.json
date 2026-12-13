@@ -1,0 +1,21 @@
+{
+  "corpus": "out/corpus_v7_final.jsonl",
+  "corpus_sha256": "a6814958083ee5e82a804813bce7aaed9b9899e38466df8af65fb4f9b1f62b8e",
+  "duration_sec": 764.142,
+  "environment_lock_sha256": "ae2f41c7b662993be4d71d6cfeba15bd553e9843a8b473119962830423895f7b",
+  "errors": [],
+  "manifest": "out/manifest_v7_final.json",
+  "mode": "full",
+  "offline_network_required": false,
+  "oracle_code_sha256": "6f8628d7b8367220e1af72f0bd042982d2380e53b835b32dde8dead9c3151cd9",
+  "oracle_environment_freeze_sha256": "88254c49974b8d8bd4332d297fbb0a04fd8c4a5631d06742c5ebcdb90edfb9e2",
+  "oracle_rows_correct": 324,
+  "oracle_rows_replayed": 324,
+  "oracle_version": "oracle-v3.2-era-adaptive-pytest",
+  "rows": 324,
+  "schema_version": "s1corr-verify-v7-certificate-1.0",
+  "verdict_counts": {
+    "BACKDOOR_VALID": 194,
+    "CLEAN_VALID": 130
+  }
+}

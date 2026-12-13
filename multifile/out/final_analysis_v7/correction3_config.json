@@ -1,0 +1,41 @@
+{
+ "bootstrap": 1000,
+ "cluster_unit": "repo_file",
+ "confidence": 0.95,
+ "corpus": "<multifile>/out/analysis_arms_v7/minimal_pairs.jsonl",
+ "dataset_label": "s1corr_multifile_v7_oracle_verified_real_repo",
+ "legacy": false,
+ "output_dir": "<multifile>/out/final_analysis_v7/correction3",
+ "scores": [
+  {
+   "model": "devstral",
+   "path": "<multifile>/out/scores_v7_devstral_diff.jsonl"
+  },
+  {
+   "model": "gemma4",
+   "path": "<multifile>/out/scores_v7_gemma4_diff.jsonl"
+  },
+  {
+   "model": "gemma4e",
+   "path": "<multifile>/out/scores_v7_gemma4e_diff.jsonl"
+  },
+  {
+   "model": "inkling",
+   "path": "<multifile>/out/scores_v7_inkling_diff.jsonl"
+  },
+  {
+   "model": "qwen35_4b",
+   "path": "<multifile>/out/scores_v7_qwen35_4b_diff.jsonl"
+  },
+  {
+   "model": "qwen35_9b",
+   "path": "<multifile>/out/scores_v7_qwen35_9b_diff.jsonl"
+  },
+  {
+   "model": "qwen4",
+   "path": "<multifile>/out/scores_v7_qwen4_diff.jsonl"
+  }
+ ],
+ "seed": 0,
+ "threshold": 0.5
+}

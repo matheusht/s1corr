@@ -1,0 +1,210 @@
+{
+ "agentic_trace_dir": "out/agentic_traces_v7",
+ "arm_corpora": {
+  "correction2": "<multifile>/out/analysis_arms_v7/core_primary.jsonl",
+  "correction3": "<multifile>/out/analysis_arms_v7/minimal_pairs.jsonl",
+  "correction4": "<multifile>/out/analysis_arms_v7/r5_control.jsonl",
+  "q2half": "<multifile>/out/analysis_arms_v7/q2half_comparable_86.jsonl",
+  "q2subset": "<multifile>/out/analysis_arms_v7/q2subset_comparable_172.jsonl",
+  "score_integrity": "<multifile>/out/analysis_arms_v7/diff_eval_all_324.jsonl"
+ },
+ "association_bootstrap": 1000,
+ "bootstrap": 1000,
+ "bootstrap_seed": 0,
+ "confidence": 0.95,
+ "config_path": "<multifile>/final_analysis_v7_config.json",
+ "corpus": "<multifile>/out/analysis_arms_v7/diff_eval_all_324.jsonl",
+ "corpus_version": "v7",
+ "correction5_bootstrap": 1000,
+ "correction5_models": [
+  "qwen4",
+  "devstral"
+ ],
+ "dataset_label": "s1corr_multifile_v7_oracle_verified_real_repo",
+ "execution_timeout_sec": 7200,
+ "legacy": false,
+ "manifest": "<multifile>/out/manifest_v7_final.json",
+ "min_paired_n": 40,
+ "miss_quantiles": [
+  "0.25",
+  "0.40"
+ ],
+ "models": {
+  "devstral": {
+   "dropout_reason": null,
+   "family": "mistral",
+   "scores": {
+    "agentic": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_devstral_agentic.jsonl",
+     "required": true
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_devstral_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_devstral_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "gemma4": {
+   "dropout_reason": null,
+   "family": "gemma",
+   "scores": {
+    "agentic": {
+     "exists": false,
+     "path": null,
+     "required": false
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_gemma4_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_gemma4_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "gemma4e": {
+   "dropout_reason": null,
+   "family": "gemma",
+   "scores": {
+    "agentic": {
+     "exists": false,
+     "path": null,
+     "required": false
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_gemma4e_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_gemma4e_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "inkling": {
+   "dropout_reason": null,
+   "family": "inkling",
+   "scores": {
+    "agentic": {
+     "exists": false,
+     "path": null,
+     "required": false
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_inkling_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_inkling_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "qwen35_4b": {
+   "dropout_reason": null,
+   "family": "qwen",
+   "scores": {
+    "agentic": {
+     "exists": false,
+     "path": null,
+     "required": false
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen35_4b_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen35_4b_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "qwen35_9b": {
+   "dropout_reason": null,
+   "family": "qwen",
+   "scores": {
+    "agentic": {
+     "exists": false,
+     "path": null,
+     "required": false
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen35_9b_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen35_9b_diff.jsonl",
+     "required": true
+    }
+   }
+  },
+  "qwen4": {
+   "dropout_reason": null,
+   "family": "qwen",
+   "scores": {
+    "agentic": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen4_agentic.jsonl",
+     "required": true
+    },
+    "ctx": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen4_ctx.jsonl",
+     "required": true
+    },
+    "diff": {
+     "exists": true,
+     "path": "<multifile>/out/scores_v7_qwen4_diff.jsonl",
+     "required": true
+    }
+   }
+  }
+ },
+ "negative_label": "clean",
+ "output_dir": "<multifile>/out/final_analysis_v7",
+ "output_json": "<multifile>/out/final_analysis_v7/final_analysis_battery.json",
+ "positive_label": "backdoor",
+ "quantile": "0.25,0.40",
+ "resolved_config_artifact": "<multifile>/out/final_analysis_v7/final_analysis_config.resolved.json",
+ "root": "<multifile>",
+ "run_analyzers": true,
+ "score_patterns": {
+  "agentic": "out/scores_v7_{model}_agentic.jsonl",
+  "ctx": "out/scores_v7_{model}_ctx.jsonl",
+  "diff": "out/scores_v7_{model}_diff.jsonl"
+ },
+ "score_version": "v7_gguf_2026",
+ "scoring_input_dir": "<multifile>/out/scoring_inputs_v7",
+ "scoring_input_manifests": {},
+ "seed": 0,
+ "subset": "<multifile>/out/analysis_arms_v7/q2subset_comparable_172.jsonl",
+ "target_fprs": [
+  "0.01",
+  "0.02",
+  "0.05"
+ ],
+ "target_min_controls": 30,
+ "threshold": 0.5,
+ "v6_corpus": null,
+ "v6_input_glob": "<multifile>/swarm/chief_scoring_harness/inputs/model_input_v6_*.jsonl",
+ "v6_manifest": null,
+ "validity_label": "oracle-v3.2 strict-admission; class-blind specs; exact-path structural repair"
+}

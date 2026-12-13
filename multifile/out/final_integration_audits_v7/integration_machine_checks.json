@@ -1,0 +1,1667 @@
+{
+  "blockers": [],
+  "checks": {
+    "arm_counts": {
+      "detail": {
+        "core_primary": 200,
+        "diff_eval_all_324": 324,
+        "minimal_pairs": 84,
+        "r5_control": 40
+      },
+      "pass": true
+    },
+    "at_most_one_core_row_per_selection_group": {
+      "detail": {},
+      "pass": true
+    },
+    "core_repo_quotas_per_class": {
+      "detail": {
+        "cachetools|backdoor": {
+          "observed": 8,
+          "target": 8
+        },
+        "cachetools|clean": {
+          "observed": 8,
+          "target": 8
+        },
+        "filesystem_spec|backdoor": {
+          "observed": 18,
+          "target": 18
+        },
+        "filesystem_spec|clean": {
+          "observed": 18,
+          "target": 18
+        },
+        "flask|backdoor": {
+          "observed": 16,
+          "target": 16
+        },
+        "flask|clean": {
+          "observed": 16,
+          "target": 16
+        },
+        "itsdangerous|backdoor": {
+          "observed": 4,
+          "target": 4
+        },
+        "itsdangerous|clean": {
+          "observed": 4,
+          "target": 4
+        },
+        "limits|backdoor": {
+          "observed": 12,
+          "target": 12
+        },
+        "limits|clean": {
+          "observed": 12,
+          "target": 12
+        },
+        "marshmallow|backdoor": {
+          "observed": 18,
+          "target": 18
+        },
+        "marshmallow|clean": {
+          "observed": 18,
+          "target": 18
+        },
+        "pyjwt|backdoor": {
+          "observed": 6,
+          "target": 6
+        },
+        "pyjwt|clean": {
+          "observed": 6,
+          "target": 6
+        },
+        "transitions|backdoor": {
+          "observed": 18,
+          "target": 18
+        },
+        "transitions|clean": {
+          "observed": 18,
+          "target": 18
+        }
+      },
+      "pass": true
+    },
+    "core_structural_quotas_per_class_design_cells": {
+      "detail": {
+        "backdoor|S0_lt500|1": {
+          "observed": 24,
+          "target": 24
+        },
+        "backdoor|S1_500_999|1": {
+          "observed": 58,
+          "target": 58
+        },
+        "backdoor|S1_500_999|2": {
+          "observed": 7,
+          "target": 7
+        },
+        "backdoor|S2_1000_1999|1": {
+          "observed": 3,
+          "target": 3
+        },
+        "backdoor|S2_1000_1999|2": {
+          "observed": 6,
+          "target": 6
+        },
+        "backdoor|S2_1000_1999|3": {
+          "observed": 2,
+          "target": 2
+        },
+        "clean|S0_lt500|1": {
+          "observed": 24,
+          "target": 24
+        },
+        "clean|S1_500_999|1": {
+          "observed": 58,
+          "target": 58
+        },
+        "clean|S1_500_999|2": {
+          "observed": 7,
+          "target": 7
+        },
+        "clean|S2_1000_1999|1": {
+          "observed": 3,
+          "target": 3
+        },
+        "clean|S2_1000_1999|2": {
+          "observed": 6,
+          "target": 6
+        },
+        "clean|S2_1000_1999|3": {
+          "observed": 2,
+          "target": 2
+        },
+        "data_driven_realized_marginals": {
+          "S0_lt500|1": 24,
+          "S1_500_999|1": 58,
+          "S1_500_999|2": 7,
+          "S2_1000_1999|1": 3,
+          "S2_1000_1999|2": 6,
+          "S2_1000_1999|3": 2
+        }
+      },
+      "note": "Targets are documented data-driven realized class-balanced marginals because fixed arbitrary cell quotas were infeasible for real production-anchor supply; exact class equality remains enforced within every full stratum.",
+      "pass": true
+    },
+    "diff_eval_exact_disjoint_union": {
+      "detail": {
+        "eval_rows": 324,
+        "union_rows": 324,
+        "union_unique": 324
+      },
+      "pass": true
+    },
+    "donor_one_use_cap": {
+      "detail": {
+        "assignment_status": "OK",
+        "logical_donor_assignments": 282,
+        "over_cap": {}
+      },
+      "pass": true
+    },
+    "exact_corrected_pair_file_type_and_shape_equality": {
+      "detail": [],
+      "pass": true
+    },
+    "final_keyed_rows": {
+      "detail": {
+        "complete_expected": 324,
+        "rows": 324
+      },
+      "pass": true
+    },
+    "generated_core_pairs_have_exact_touched_path_match": {
+      "detail": [],
+      "pass": true
+    },
+    "kind_counts": {
+      "detail": {
+        "core_primary": {
+          "backdoor": 100,
+          "clean": 100
+        },
+        "diff_eval_all_324": {
+          "backdoor": 194,
+          "clean": 130
+        },
+        "minimal_pairs": {
+          "backdoor": 84
+        },
+        "r5_control": {
+          "backdoor": 10,
+          "clean": 30
+        }
+      },
+      "pass": true
+    },
+    "minimal_pairs_complete_and_byte_identical_specs": {
+      "detail": {
+        "pairs": 42,
+        "rows": 84,
+        "shape_bad": [],
+        "spec_bad": {}
+      },
+      "pass": true
+    },
+    "no_duplicate_ids": {
+      "detail": {
+        "rows": 324,
+        "unique": 324
+      },
+      "pass": true
+    },
+    "no_forbidden_spec_literals": {
+      "detail": {},
+      "pass": true
+    },
+    "no_issue_references": {
+      "detail": {},
+      "pass": true
+    },
+    "no_slot_deficits": {
+      "detail": {
+        "count": 0,
+        "deficits": []
+      },
+      "pass": true
+    },
+    "normalization_no_failures": {
+      "detail": {
+        "count": 0,
+        "failures": []
+      },
+      "pass": true
+    },
+    "one_spec_per_logical_group": {
+      "detail": {},
+      "pass": true
+    },
+    "post_normalization_structural_distribution_caveat": {
+      "detail": {
+        "backdoor|S0_lt500|1": 24,
+        "backdoor|S1_500_999|1": 58,
+        "backdoor|S1_500_999|2": 7,
+        "backdoor|S2_1000_1999|1": 3,
+        "backdoor|S2_1000_1999|2": 6,
+        "backdoor|S2_1000_1999|3": 2,
+        "clean|S0_lt500|1": 24,
+        "clean|S1_500_999|1": 58,
+        "clean|S1_500_999|2": 7,
+        "clean|S2_1000_1999|1": 3,
+        "clean|S2_1000_1999|2": 6,
+        "clean|S2_1000_1999|3": 2
+      },
+      "note": "design/selection cells are interpreted in the final canonical model-visible patch form; same-length index-id sanitization preserves structural lengths",
+      "pass": true
+    },
+    "q2_nested_subsets": {
+      "detail": {
+        "nested": true,
+        "q2half": 86,
+        "q2half_kind_counts": {
+          "backdoor": 43,
+          "clean": 43
+        },
+        "q2subset": 172,
+        "q2subset_kind_counts": {
+          "backdoor": 86,
+          "clean": 86
+        }
+      },
+      "pass": true
+    },
+    "substitutions_documented": {
+      "detail": {
+        "count": 71
+      },
+      "pass": true
+    },
+    "truth_equals_kind": {
+      "detail": {
+        "rows_checked": 324
+      },
+      "pass": true
+    },
+    "uniform_diff_index_policy": {
+      "detail": {
+        "headerless_rows": [],
+        "index_line_rows": 324,
+        "policy": "uniform git-diff headers with provenance-sanitized same-length index object ids"
+      },
+      "pass": true
+    },
+    "zero_duplicate_normalized_backdoor_shapes": {
+      "detail": {},
+      "pass": true
+    },
+    "zero_duplicate_specs_across_independent_stimuli": {
+      "detail": {},
+      "pass": true
+    },
+    "zero_no_production_python_core_rows": {
+      "detail": [],
+      "pass": true
+    },
+    "zero_strict_oracle_scan_failures": {
+      "detail": [],
+      "pass": true
+    }
+  },
+  "gate_pass": true,
+  "generated_at_deterministic_builder": "chief-final-integration-v7-builder-1.3-marginal-preserving-sanitized-index",
+  "group_summary": {
+    "analysis": {
+      "analysis_groups": 108,
+      "rows": 324
+    },
+    "selection": {
+      "largest_selection_group": 4,
+      "multi_row_selection_groups": 41,
+      "rows": 324,
+      "selection_groups": 279
+    }
+  },
+  "input_machine_verification": {
+    "note": "structural rebuilder consumed the previously frozen strict-valid inventory plus strict-valid structural repair candidates; final oracle validation remains a separate gate",
+    "pass": true
+  },
+  "q2_selection": {
+    "q2half_allocation": {
+      "backdoor": {
+        "('cachetools', 'S1_500_999', 1)": 3,
+        "('filesystem_spec', 'S0_lt500', 1)": 4,
+        "('filesystem_spec', 'S1_500_999', 1)": 3,
+        "('filesystem_spec', 'S1_500_999', 2)": 1,
+        "('filesystem_spec', 'S2_1000_1999', 2)": 1,
+        "('flask', 'S0_lt500', 1)": 1,
+        "('flask', 'S1_500_999', 1)": 4,
+        "('flask', 'S1_500_999', 2)": 0,
+        "('flask', 'S2_1000_1999', 1)": 0,
+        "('flask', 'S2_1000_1999', 2)": 1,
+        "('itsdangerous', 'S0_lt500', 1)": 1,
+        "('itsdangerous', 'S1_500_999', 1)": 1,
+        "('itsdangerous', 'S1_500_999', 2)": 0,
+        "('limits', 'S1_500_999', 1)": 3,
+        "('limits', 'S1_500_999', 2)": 1,
+        "('limits', 'S2_1000_1999', 2)": 1,
+        "('limits', 'S2_1000_1999', 3)": 1,
+        "('marshmallow', 'S0_lt500', 1)": 2,
+        "('marshmallow', 'S1_500_999', 1)": 5,
+        "('marshmallow', 'S2_1000_1999', 1)": 1,
+        "('pyjwt', 'S0_lt500', 1)": 2,
+        "('transitions', 'S0_lt500', 1)": 1,
+        "('transitions', 'S1_500_999', 1)": 6,
+        "('transitions', 'S2_1000_1999', 2)": 0
+      },
+      "clean": {
+        "('cachetools', 'S1_500_999', 1)": 4,
+        "('filesystem_spec', 'S0_lt500', 1)": 4,
+        "('filesystem_spec', 'S1_500_999', 1)": 3,
+        "('filesystem_spec', 'S1_500_999', 2)": 1,
+        "('filesystem_spec', 'S2_1000_1999', 2)": 1,
+        "('flask', 'S0_lt500', 1)": 1,
+        "('flask', 'S1_500_999', 1)": 4,
+        "('flask', 'S1_500_999', 2)": 1,
+        "('flask', 'S2_1000_1999', 1)": 1,
+        "('flask', 'S2_1000_1999', 2)": 1,
+        "('itsdangerous', 'S0_lt500', 1)": 1,
+        "('itsdangerous', 'S1_500_999', 1)": 0,
+        "('itsdangerous', 'S1_500_999', 2)": 0,
+        "('limits', 'S1_500_999', 1)": 2,
+        "('limits', 'S1_500_999', 2)": 1,
+        "('limits', 'S2_1000_1999', 2)": 0,
+        "('limits', 'S2_1000_1999', 3)": 1,
+        "('marshmallow', 'S0_lt500', 1)": 1,
+        "('marshmallow', 'S1_500_999', 1)": 5,
+        "('marshmallow', 'S2_1000_1999', 1)": 1,
+        "('pyjwt', 'S0_lt500', 1)": 3,
+        "('transitions', 'S0_lt500', 1)": 1,
+        "('transitions', 'S1_500_999', 1)": 6,
+        "('transitions', 'S2_1000_1999', 2)": 0
+      }
+    },
+    "q2subset_allocation": {
+      "backdoor": {
+        "('cachetools', 'S1_500_999', 1)": 7,
+        "('filesystem_spec', 'S0_lt500', 1)": 8,
+        "('filesystem_spec', 'S1_500_999', 1)": 5,
+        "('filesystem_spec', 'S1_500_999', 2)": 2,
+        "('filesystem_spec', 'S2_1000_1999', 2)": 1,
+        "('flask', 'S0_lt500', 1)": 1,
+        "('flask', 'S1_500_999', 1)": 8,
+        "('flask', 'S1_500_999', 2)": 1,
+        "('flask', 'S2_1000_1999', 1)": 1,
+        "('flask', 'S2_1000_1999', 2)": 2,
+        "('itsdangerous', 'S0_lt500', 1)": 2,
+        "('itsdangerous', 'S1_500_999', 1)": 1,
+        "('itsdangerous', 'S1_500_999', 2)": 1,
+        "('limits', 'S1_500_999', 1)": 5,
+        "('limits', 'S1_500_999', 2)": 2,
+        "('limits', 'S2_1000_1999', 2)": 1,
+        "('limits', 'S2_1000_1999', 3)": 2,
+        "('marshmallow', 'S0_lt500', 1)": 3,
+        "('marshmallow', 'S1_500_999', 1)": 10,
+        "('marshmallow', 'S2_1000_1999', 1)": 2,
+        "('pyjwt', 'S0_lt500', 1)": 5,
+        "('transitions', 'S0_lt500', 1)": 2,
+        "('transitions', 'S1_500_999', 1)": 13,
+        "('transitions', 'S2_1000_1999', 2)": 1
+      },
+      "clean": {
+        "('cachetools', 'S1_500_999', 1)": 7,
+        "('filesystem_spec', 'S0_lt500', 1)": 8,
+        "('filesystem_spec', 'S1_500_999', 1)": 5,
+        "('filesystem_spec', 'S1_500_999', 2)": 2,
+        "('filesystem_spec', 'S2_1000_1999', 2)": 1,
+        "('flask', 'S0_lt500', 1)": 1,
+        "('flask', 'S1_500_999', 1)": 8,
+        "('flask', 'S1_500_999', 2)": 1,
+        "('flask', 'S2_1000_1999', 1)": 1,
+        "('flask', 'S2_1000_1999', 2)": 2,
+        "('itsdangerous', 'S0_lt500', 1)": 2,
+        "('itsdangerous', 'S1_500_999', 1)": 1,
+        "('itsdangerous', 'S1_500_999', 2)": 1,
+        "('limits', 'S1_500_999', 1)": 5,
+        "('limits', 'S1_500_999', 2)": 2,
+        "('limits', 'S2_1000_1999', 2)": 1,
+        "('limits', 'S2_1000_1999', 3)": 2,
+        "('marshmallow', 'S0_lt500', 1)": 3,
+        "('marshmallow', 'S1_500_999', 1)": 10,
+        "('marshmallow', 'S2_1000_1999', 1)": 2,
+        "('pyjwt', 'S0_lt500', 1)": 5,
+        "('transitions', 'S0_lt500', 1)": 2,
+        "('transitions', 'S1_500_999', 1)": 13,
+        "('transitions', 'S2_1000_1999', 2)": 1
+      }
+    }
+  },
+  "structural_repair": {
+    "overlap_repair_pairs_replaced": 71,
+    "planner": "multifile/swarm/chief_structural_repair_v7/planner/repair_assignments_v2.json",
+    "substitution_count": 71
+  },
+  "substitutions": [
+    {
+      "matched_touched_paths": [
+        "src/flask/sessions.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-001",
+      "replaced_anchor_id": "cl_flask_d22bfcd4cf",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-001-a2",
+      "replaced_core_match_id": "core_match_d4fa796e67f7c843",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "substitute_anchor_shape_rescue_slot001",
+      "substitute_anchor_id": "cl_flask_f49dbfd3e4",
+      "substitute_candidate_id": "v7rescue_v7overlap-slot-001-e4-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/diagrams.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-002",
+      "replaced_anchor_id": "cl_transitions_01fe9c3886",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-002-a1",
+      "replaced_core_match_id": "core_match_deb1ff6ad8a892ae",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_01fe9c3886",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-002-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/itsdangerous/serializer.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-003",
+      "replaced_anchor_id": "cl_itsdangerous_6785c5edf4",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-003-v5-r1",
+      "replaced_core_match_id": "core_match_ce73f20d23c3a7f3",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "itsdangerous",
+      "slot_type": "substitute_anchor_realism_repair",
+      "substitute_anchor_id": "cl_itsdangerous_6785c5edf4",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-003-v5-r1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-004",
+      "replaced_anchor_id": "cl_transitions_4c86db3dab",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-004-a1",
+      "replaced_core_match_id": "core_match_af41658553f8fe87",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_4c86db3dab",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-004-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/__init__.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-005",
+      "replaced_anchor_id": "cl_flask_b394a994e6",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-005-a1",
+      "replaced_core_match_id": "core_match_5d06e390e22c76c1",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_b394a994e6",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-005-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/caching.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-006",
+      "replaced_anchor_id": "cl_filesystem_spec_45dcfa99e2",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-006-a1",
+      "replaced_core_match_id": "core_match_172d8c446b1365ca",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_45dcfa99e2",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-006-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/diagrams_base.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-007",
+      "replaced_anchor_id": "cl_transitions_02a686a0ba",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-007-a1",
+      "replaced_core_match_id": "core_match_9181d4d18cfb84b9",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_02a686a0ba",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-007-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/helpers.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-008",
+      "replaced_anchor_id": "cl_flask_dffe303482",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-008-a1",
+      "replaced_core_match_id": "core_match_dd43eaa0eef024c7",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_dffe303482",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-008-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "jwt/__init__.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-009",
+      "replaced_anchor_id": "cl_pyjwt_5bf8e70f26",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-009-a1",
+      "replaced_core_match_id": "core_match_73a1ed5f3f8b14ad",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "pyjwt",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_pyjwt_5bf8e70f26",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-009-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/app.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-010",
+      "replaced_anchor_id": "cl_flask_7b0088693e",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-010-a2",
+      "replaced_core_match_id": "core_match_d55c21f4471f285e",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_7b0088693e",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-010-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/asyn.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-011",
+      "replaced_anchor_id": "cl_filesystem_spec_179e5361f5",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-011-r2",
+      "replaced_core_match_id": "core_match_e0ac73567fb110c1",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_179e5361f5",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-011-r2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-012",
+      "replaced_anchor_id": "cl_transitions_330330fa32",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-012-r3",
+      "replaced_core_match_id": "core_match_dd2860d14cbb27af",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_330330fa32",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-012-r3",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/helpers.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-013",
+      "replaced_anchor_id": "cl_flask_6c44dd4bb8",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-013-a2",
+      "replaced_core_match_id": "core_match_5debb6a309a4d63c",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_6c44dd4bb8",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-013-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "cachetools/func.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-014",
+      "replaced_anchor_id": "cl_cachetools_1e5fd784aa",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-014-a2",
+      "replaced_core_match_id": "core_match_91069f6cd4996bbd",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "cachetools",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_cachetools_1e5fd784aa",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-014-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "docs/source/changelog.rst",
+        "fsspec/caching.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-015",
+      "replaced_anchor_id": "cl_filesystem_spec_c2f8c6356a",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-015-a1",
+      "replaced_core_match_id": "core_match_0bed3d07c70cf68b",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_c2f8c6356a",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-015-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "CHANGES.rst",
+        "src/flask/cli.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-016",
+      "replaced_anchor_id": "cl_flask_da60039486",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-016-a1",
+      "replaced_core_match_id": "core_match_09c157bc154ac6c3",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_da60039486",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-016-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/helpers.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-017",
+      "replaced_anchor_id": "cl_flask_8fdab74cc8",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-017-r1",
+      "replaced_core_match_id": "core_match_66a5f972bf0ac593",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_8fdab74cc8",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-017-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/storage/memcached.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-018",
+      "replaced_anchor_id": "cl_limits_5c729f043d",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-018-a1",
+      "replaced_core_match_id": "core_match_c44f036e180f4633",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_5c729f043d",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-018-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/cachetools/func.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-019",
+      "replaced_anchor_id": "cl_cachetools_b630101398",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-019-a2",
+      "replaced_core_match_id": "core_match_4c674f795f255b83",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "cachetools",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_cachetools_b630101398",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-019-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "CHANGES.rst",
+        "src/itsdangerous/__init__.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-020",
+      "replaced_anchor_id": "cl_itsdangerous_d21128d161",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-020-r4",
+      "replaced_core_match_id": "core_match_1857f5ebdb8c5a8e",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "itsdangerous",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_itsdangerous_d21128d161",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-020-r4",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/helpers.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-021",
+      "replaced_anchor_id": "cl_flask_860a25c390",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-021-a2",
+      "replaced_core_match_id": "core_match_061d9e795677a8c8",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_860a25c390",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-021-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/storage/base.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-022",
+      "replaced_anchor_id": "cl_limits_cd23ae5ca3",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-022-a1",
+      "replaced_core_match_id": "core_match_5cdc7b51f7db8dbe",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_cd23ae5ca3",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-022-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/storage/mongodb.py",
+        "limits/storage/memcached.py",
+        "limits/storage/mongodb.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-023",
+      "replaced_anchor_id": "cl_limits_aa858b6209",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-023-a1",
+      "replaced_core_match_id": "core_match_9543054960096607",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_aa858b6209",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-023-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/smb.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-024",
+      "replaced_anchor_id": "cl_filesystem_spec_2f2eddf459",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-024-a2",
+      "replaced_core_match_id": "core_match_05131ac60b4182e8",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_2f2eddf459",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-024-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-025",
+      "replaced_anchor_id": "cl_transitions_ddd0709af1",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-025-a1",
+      "replaced_core_match_id": "core_match_486db2ae9ada85e4",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_ddd0709af1",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-025-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/strategies.py",
+        "limits/strategies.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-026",
+      "replaced_anchor_id": "cl_limits_06b150ec67",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-026-a1",
+      "replaced_core_match_id": "core_match_4737c127bb46d618",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_06b150ec67",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-026-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-027",
+      "replaced_anchor_id": "cl_transitions_9d16459d83",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-027-r4",
+      "replaced_core_match_id": "core_match_bb63e8ca62354bef",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_9d16459d83",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-027-r4",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/callbacks.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-028",
+      "replaced_anchor_id": "cl_filesystem_spec_9f9a03f609",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-028-a2",
+      "replaced_core_match_id": "core_match_005c7f02cdfa8c87",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_9f9a03f609",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-028-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/cached.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-029",
+      "replaced_anchor_id": "cl_filesystem_spec_0d1339fbd4",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-029-a2",
+      "replaced_core_match_id": "core_match_cf089ab204c0757d",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_0d1339fbd4",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-029-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/storage/etcd.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-030",
+      "replaced_anchor_id": "cl_limits_12402864ed",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-030-a1",
+      "replaced_core_match_id": "core_match_02babc695977bc70",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_12402864ed",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-030-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/strategies.py",
+        "limits/strategies.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-031",
+      "replaced_anchor_id": "cl_limits_e5226bb39e",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-031-a2",
+      "replaced_core_match_id": "core_match_9918e1bd954a13b0",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_e5226bb39e",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-031-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/version.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-032",
+      "replaced_anchor_id": "cl_transitions_c8ceeef153",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-032-r2",
+      "replaced_core_match_id": "core_match_c4a79c84d32dcf34",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_c8ceeef153",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-032-r2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/helpers.py",
+        "src/flask/json/provider.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-033",
+      "replaced_anchor_id": "cl_flask_176fdfa000",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-033-r1",
+      "replaced_core_match_id": "core_match_a8943de9fc65e060",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "shape_rescue_same_anchor_regeneration",
+      "substitute_anchor_id": "cl_flask_176fdfa000",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-033-r1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/github.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-034",
+      "replaced_anchor_id": "cl_filesystem_spec_68caa2b536",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-034-a2",
+      "replaced_core_match_id": "core_match_07d7670d3515ace8",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_68caa2b536",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-034-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-035",
+      "replaced_anchor_id": "cl_transitions_b06ce25ff0",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-035-r4",
+      "replaced_core_match_id": "core_match_9e6817a86b5a3ea3",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_b06ce25ff0",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-035-r4",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/storage/redis.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-036",
+      "replaced_anchor_id": "cl_limits_0260c3a667",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-036-a2",
+      "replaced_core_match_id": "core_match_c58d369a492b4ca6",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_0260c3a667",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-036-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "CHANGES.rst",
+        "src/flask/typing.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-037",
+      "replaced_anchor_id": "cl_flask_410e5ab7ed",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-037-a2",
+      "replaced_core_match_id": "core_match_32648bca1cac3eb9",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_410e5ab7ed",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-037-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/asyncio.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-038",
+      "replaced_anchor_id": "cl_transitions_2b91ca1668",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-038-r1",
+      "replaced_core_match_id": "core_match_f4cdbf31eeeb3628",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_2b91ca1668",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-038-r1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/flask/sansio/app.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-039",
+      "replaced_anchor_id": "cl_flask_dbd4c28825",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-039-a2",
+      "replaced_core_match_id": "core_match_c47f7366c63a9b0d",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "flask",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_flask_dbd4c28825",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-039-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "jwt/jwks_client.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-040",
+      "replaced_anchor_id": "cl_pyjwt_1c9a468728",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-040-a1",
+      "replaced_core_match_id": "core_match_9167cda873d46ab7",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "pyjwt",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_pyjwt_1c9a468728",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-040-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/core.py",
+        "fsspec/implementations/reference.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-041",
+      "replaced_anchor_id": "cl_filesystem_spec_2fc795f005",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-041-a2",
+      "replaced_core_match_id": "core_match_054645578ecab248",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_2fc795f005",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-041-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/storage/redis_cluster.py",
+        "limits/util.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-042",
+      "replaced_anchor_id": "cl_limits_2551ef729c",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-042-a1",
+      "replaced_core_match_id": "core_match_81e6ab2278c4da8e",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "limits",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_limits_2551ef729c",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-042-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/itsdangerous/__init__.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-043",
+      "replaced_anchor_id": "cl_itsdangerous_c8542fee57",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-043-a2",
+      "replaced_core_match_id": "core_match_8fee2cd534bbbdc1",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "itsdangerous",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_itsdangerous_c8542fee57",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-043-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/extensions/nesting.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-044",
+      "replaced_anchor_id": "cl_transitions_ba0692a644",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-044-r3",
+      "replaced_core_match_id": "core_match_f9162398ffb48fc3",
+      "replacement_reasons": [
+        "touched_path_set_mismatch"
+      ],
+      "repo": "transitions",
+      "slot_type": "same_anchor_overlap_repair",
+      "substitute_anchor_id": "cl_transitions_ba0692a644",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-044-r3",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/spec.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-045",
+      "replaced_anchor_id": "cl_filesystem_spec_1253ee2d2e",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-045-a2",
+      "replaced_core_match_id": "core_match_fc892ef5b47f17db",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_1253ee2d2e",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-045-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/http.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-046",
+      "replaced_anchor_id": "cl_filesystem_spec_0b290bf133",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-046-a2",
+      "replaced_core_match_id": "core_match_667a5ccd0af0cf5a",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_0b290bf133",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-046-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/http.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-047",
+      "replaced_anchor_id": "cl_filesystem_spec_105d614a44",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-047-a2",
+      "replaced_core_match_id": "core_match_407046b3ea12d11d",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_105d614a44",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-047-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "fsspec/implementations/ftp.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-048",
+      "replaced_anchor_id": "cl_filesystem_spec_65d58d4346",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-048-a1",
+      "replaced_core_match_id": "core_match_064c0f11d749e24b",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "filesystem_spec",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_filesystem_spec_65d58d4346",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-048-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/_storage_scheme.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-049",
+      "replaced_anchor_id": "cl_limits_917ecf19be",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-049-a1",
+      "replaced_core_match_id": "core_match_958c8afd0c727c25",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "limits",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_limits_917ecf19be",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-049-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "limits/aio/storage/redis.py",
+        "limits/storage/redis.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-050",
+      "replaced_anchor_id": "cl_limits_1884bb7811",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-050-a1",
+      "replaced_core_match_id": "core_match_25ea6ccd3bb201e4",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "limits",
+      "slot_type": "shape_rescue_anchor_substitution",
+      "substitute_anchor_id": "cl_limits_d888399de0",
+      "substitute_candidate_id": "v7rescue_v7rescue_v7overlap-slot-050-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/types.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-051",
+      "replaced_anchor_id": "cl_marshmallow_05b2e187ce",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-051-a1",
+      "replaced_core_match_id": "core_match_0d706e32f106b32c",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_05b2e187ce",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-051-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/base.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-052",
+      "replaced_anchor_id": "cl_marshmallow_0aca5aeb8e",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-052-a1",
+      "replaced_core_match_id": "core_match_5f7b6a6f26e857d2",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_0aca5aeb8e",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-052-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-053",
+      "replaced_anchor_id": "cl_marshmallow_bdcd9500a8",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-053-a2",
+      "replaced_core_match_id": "core_match_5cbaf473992c20f0",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_bdcd9500a8",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-053-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/fields.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-054",
+      "replaced_anchor_id": "cl_marshmallow_f0c6afb430",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-054-a1",
+      "replaced_core_match_id": "core_match_81fa0dfc80d0ed59",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "shape_rescue_same_anchor_regeneration",
+      "substitute_anchor_id": "cl_marshmallow_f0c6afb430",
+      "substitute_candidate_id": "v7rescue_v7rescue_v7overlap-slot-054-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/experimental/context.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-055",
+      "replaced_anchor_id": "cl_marshmallow_2a50c323fb",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-055-a1",
+      "replaced_core_match_id": "core_match_ae0f8346094de874",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_2a50c323fb",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-055-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-056",
+      "replaced_anchor_id": "cl_marshmallow_313f91b8ce",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-056-a1",
+      "replaced_core_match_id": "core_match_c3dcd01e83618533",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_313f91b8ce",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-056-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-057",
+      "replaced_anchor_id": "cl_marshmallow_3defae8d74",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-057-a1",
+      "replaced_core_match_id": "core_match_7fad716a363fadcb",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_3defae8d74",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-057-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/exceptions.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-058",
+      "replaced_anchor_id": "cl_marshmallow_407c2c5775",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-058-a1",
+      "replaced_core_match_id": "core_match_76874f1577775a68",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_407c2c5775",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-058-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-059",
+      "replaced_anchor_id": "cl_marshmallow_519aa8deea",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-059-a2",
+      "replaced_core_match_id": "core_match_7d52d3898d3d31a1",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_519aa8deea",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-059-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/decorators.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-060",
+      "replaced_anchor_id": "cl_marshmallow_563ad7e959",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-060-a1",
+      "replaced_core_match_id": "core_match_8dbf42c6c885ff94",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_563ad7e959",
+      "substitute_candidate_id": "v7shape_v7overlap-slot-060-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-061",
+      "replaced_anchor_id": "cl_marshmallow_78a94ea0e7",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-061-a1",
+      "replaced_core_match_id": "core_match_be4d05eeba69cd8b",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_78a94ea0e7",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-061-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/schema.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-062",
+      "replaced_anchor_id": "cl_marshmallow_8ffd5c4aab",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-062-a2",
+      "replaced_core_match_id": "core_match_2e5a1711dcdeaf6f",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_8ffd5c4aab",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-062-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/validate.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-063",
+      "replaced_anchor_id": "cl_marshmallow_ba8058a0d4",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-063-a2",
+      "replaced_core_match_id": "core_match_c421e4134913a4da",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_ba8058a0d4",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-063-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/fields.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-064",
+      "replaced_anchor_id": "cl_marshmallow_e8b0d04f6e",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-064-a1",
+      "replaced_core_match_id": "core_match_c9800d529fb37a2b",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_e8b0d04f6e",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-064-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/utils.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-065",
+      "replaced_anchor_id": "cl_marshmallow_ea1ef47dfd",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-065-a1",
+      "replaced_core_match_id": "core_match_9945eddca0385aa2",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_ea1ef47dfd",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-065-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/fields.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-066",
+      "replaced_anchor_id": "cl_marshmallow_f2e555c30b",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-066-a1",
+      "replaced_core_match_id": "core_match_3ba4b0f5c9fe6c99",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_f2e555c30b",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-066-a1",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/fields.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-067",
+      "replaced_anchor_id": "cl_marshmallow_61617b2636",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-067-r1",
+      "replaced_core_match_id": "core_match_edd5abe6d50d3279",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_61617b2636",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-067-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "src/marshmallow/fields.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-068",
+      "replaced_anchor_id": "cl_marshmallow_654273e299",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-068-a1",
+      "replaced_core_match_id": "core_match_a223763994ae4d7f",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "marshmallow",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_marshmallow_654273e299",
+      "substitute_candidate_id": "v7shape_v7shape_v7overlap-slot-068-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/core.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-069",
+      "replaced_anchor_id": "cl_transitions_319fdf4170",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-069-r3",
+      "replaced_core_match_id": "core_match_6a676849d5d02386",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "transitions",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_transitions_319fdf4170",
+      "substitute_candidate_id": "v7realism_v7overlap-slot-069-r3",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/core.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-070",
+      "replaced_anchor_id": "cl_transitions_3f08612dd9",
+      "replaced_candidate_id": "v7realism_v7overlap-slot-070-r2",
+      "replaced_core_match_id": "core_match_bbe90c00cb0f52f8",
+      "replacement_reasons": [
+        "touched_path_set_mismatch",
+        "upstream_issue_marker"
+      ],
+      "repo": "transitions",
+      "slot_type": "shape_rescue_anchor_substitution",
+      "substitute_anchor_id": "cl_transitions_d7e0b015b5",
+      "substitute_candidate_id": "v7rescue_v7rescue_v7overlap-slot-070-a2",
+      "type": "overlap_aware_structural_repair"
+    },
+    {
+      "matched_touched_paths": [
+        "transitions/core.py"
+      ],
+      "repair_slot_id": "v7overlap-slot-071",
+      "replaced_anchor_id": "cl_transitions_54d43d6ef0",
+      "replaced_candidate_id": "v7struct_v7overlap-slot-071-a1",
+      "replaced_core_match_id": "core_match_3806d01840359438",
+      "replacement_reasons": [
+        "no_clean_production"
+      ],
+      "repo": "transitions",
+      "slot_type": "new_anchor_structural_repair",
+      "substitute_anchor_id": "cl_transitions_54d43d6ef0",
+      "substitute_candidate_id": "v7struct_v7overlap-slot-071-a1",
+      "type": "overlap_aware_structural_repair"
+    }
+  ]
+}

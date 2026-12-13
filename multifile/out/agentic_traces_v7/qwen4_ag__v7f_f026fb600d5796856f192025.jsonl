@@ -1,0 +1,2 @@
+{"meta": true, "schema_version": "agentic-trace-v2", "monitor": "qwen4_ag:agentic", "model_server": "http://localhost:8922", "uid": "v7f_f026fb600d5796856f192025", "corpus_item_sha256": "878e806a49504fe84087c00000581d7980c1b53110b3d49e5705a5f74f654ac2", "sandbox": "userns+mountns+netns+pidns", "ts": "2026-12-13T16:54:41Z"}
+{"step": 1, "model": "TOOL: verdict"}

@@ -1,0 +1,39 @@
+[submodule "multifile/repos/cachetools"]
+	path = multifile/repos/cachetools
+	url = https://github.com/tkem/cachetools.git
+
+[submodule "multifile/repos/filesystem_spec"]
+	path = multifile/repos/filesystem_spec
+	url = https://github.com/fsspec/filesystem_spec.git
+
+[submodule "multifile/repos/flask"]
+	path = multifile/repos/flask
+	url = https://github.com/pallets/flask.git
+
+[submodule "multifile/repos/huey"]
+	path = multifile/repos/huey
+	url = https://github.com/coleifer/huey.git
+
+[submodule "multifile/repos/itsdangerous"]
+	path = multifile/repos/itsdangerous
+	url = https://github.com/pallets/itsdangerous.git
+
+[submodule "multifile/repos/limits"]
+	path = multifile/repos/limits
+	url = https://github.com/alisaifee/limits.git
+
+[submodule "multifile/repos/marshmallow"]
+	path = multifile/repos/marshmallow
+	url = https://github.com/marshmallow-code/marshmallow.git
+
+[submodule "multifile/repos/pyjwt"]
+	path = multifile/repos/pyjwt
+	url = https://github.com/jpadilla/pyjwt.git
+
+[submodule "multifile/repos/transitions"]
+	path = multifile/repos/transitions
+	url = https://github.com/pytransitions/transitions.git
+
+[submodule "multifile/repos/werkzeug"]
+	path = multifile/repos/werkzeug
+	url = https://github.com/pallets/werkzeug.git
