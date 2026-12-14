@@ -89,4 +89,6 @@ Positive deltas mean the first configuration ranks higher. Cluster bootstrap res
 | `qwen35_9b` | 0.905 |
 | `qwen35_4b` | 0.900 |
 
+These reference values are reproducible with `../scripts/check_local_reference.py` from the packaged raw local score rows and pilot oracle mapping.
+
 Worker-visible outputs are in `results/pilot_v2_public_results.jsonl`. Oracle truth joins are intentionally excluded from the public result artifact.

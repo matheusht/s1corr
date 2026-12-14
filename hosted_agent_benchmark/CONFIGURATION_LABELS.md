@@ -30,4 +30,4 @@ These are caller-selected hosted product-configuration labels. They are not veri
 | `swe21-lightning-xhigh` | SWE-2.1 Extra High (Ultrafast) |
 | `swe21-lightning-max` | SWE-2.1 Max (Ultrafast) |
 
-Canonical keys use lowercase ASCII with hyphens. Display labels are exact human-readable labels used in row-level result files. `configuration_id` in named-preview rows is the canonical key.
+Canonical keys use lowercase ASCII with hyphens. Display labels are exact human-readable labels used in row-level result files. `configuration_id` in named-preview rows is the canonical key. `mode_id` in `named_preview/analysis/recovery_manifest.json` is the same canonical configuration key under a legacy field name.

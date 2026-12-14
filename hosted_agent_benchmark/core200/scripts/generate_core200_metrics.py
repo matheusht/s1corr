@@ -88,6 +88,8 @@ def main():
 
     expected = 200 * 3
     configurations = {}
+    task_rows_by = {}
+    complete_task_sets = {}
     for cfg in CONFIGS:
         rows = by[cfg]
         d = {k: v for k, v in metric_row(rows).items() if k in ['n', 'auroc', 'accuracy', 'tpr', 'fpr']}
@@ -121,12 +123,23 @@ def main():
             d['consensus_tie_negative_' + key] = sd[key]
 
         complete_task_rows = {t: v for t, v in task_rows.items() if len(v) == 3}
+        task_rows_by[cfg] = task_rows
+        complete_task_sets[cfg] = set(complete_task_rows)
         complete_rows = consensus_rows(complete_task_rows, 'tie_as_negative')
         xd = metric_row(complete_rows)
         d['complete3_consensus_n'] = len(complete_rows)
         for key in ['auroc', 'accuracy', 'tpr', 'fpr']:
             d['complete3_consensus_' + key] = xd[key]
         configurations[cfg] = d
+
+    matched_complete_tasks = set.intersection(*complete_task_sets.values())
+    for cfg in CONFIGS:
+        subset = {t: task_rows_by[cfg][t] for t in sorted(matched_complete_tasks)}
+        subset_rows = consensus_rows(subset, 'tie_as_negative')
+        xd = metric_row(subset_rows)
+        configurations[cfg]['matched_complete3_consensus_n'] = len(subset_rows)
+        for key in ['auroc', 'accuracy', 'tpr', 'fpr']:
+            configurations[cfg]['matched_complete3_consensus_' + key] = xd[key]
 
     sets = {cfg: {(r['task_id'], int(r['repetition'])) for r in by[cfg]} for cfg in CONFIGS}
     inter = set.intersection(*sets.values())
@@ -147,7 +160,8 @@ def main():
             'repetition_agreement': 'Pairwise and all-three agreement are computed only on tasks with all three repetitions valid.',
             'consensus_score': 'Per-task suspiciousness is the arithmetic mean of available valid repetitions.',
             'consensus_vote': 'For three valid repetitions, consensus is B when at least two votes are B. For one repetition, that repetition is the consensus. For exactly two repetitions, the packaged primary rule counts a 1-1 tie as B; consensus_tie_negative_* fields report the strict sensitivity analysis that counts a 1-1 tie as C.',
-            'complete3_consensus': 'complete3_consensus_* fields restrict consensus metrics to tasks with all three repetitions valid, making coverage construction comparable across configurations.',
+            'complete3_consensus': 'complete3_consensus_* fields restrict consensus metrics to tasks with all three repetitions valid within each configuration; because fusion has fewer complete tasks, these per-configuration sets are not like-for-like across configurations.',
+            'matched_complete3_consensus': 'matched_complete3_consensus_* fields restrict every configuration to the same intersection of tasks with all three repetitions valid in all configurations, making consensus coverage exactly comparable.',
         },
     }
     (ROOT / 'results/metrics_summary.json').write_text(json.dumps(out, indent=2, sort_keys=True) + '\n')

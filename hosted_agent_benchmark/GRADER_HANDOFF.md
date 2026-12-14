@@ -20,6 +20,7 @@ From the repository root:
 python3 hosted_agent_benchmark/scripts/check_metrics.py
 python3 hosted_agent_benchmark/core200/scripts/check_core200_metrics.py
 python3 hosted_agent_benchmark/named_preview/scripts/check_named_partial.py
+python3 hosted_agent_benchmark/scripts/check_local_reference.py
 ```
 
 Then verify artifact hashes from inside the package directory because `SHA256SUMS.txt` uses package-relative paths:

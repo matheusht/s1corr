@@ -28,7 +28,7 @@ Token prefixes:
 - expanded 200-task batch: `core200-v1`
 - named preview-configuration batch: `named-preview-v1`
 
-The first pilot repetition design was quarantined because it lacked these distinct instance tokens. No result from that quarantined design is included in the valid pilot metrics.
+The first pilot repetition design was quarantined because it lacked these distinct instance tokens. No result from that quarantined design is included in the valid pilot metrics. Distinct instance tokens make repetitions operationally distinct measurement calls; they do not prove the absence of hidden hosted context shared across repetitions.
 
 To render and hash any exact prompt:
 
@@ -50,7 +50,7 @@ The evaluated configurations were hosted product configurations available to thi
 - primary configurations: `lite`, `normal`, `fast`, `ultra`, `fusion`
 - named configurations: `fast-ultra`, `gpt-6-3-astra`, `gemini-4-neon`, `swe21-low`, `swe21-medium`, `swe21-high`, `swe21-xhigh`, `swe21-max`, `swe21-lightning-low`, `swe21-lightning-medium`, `swe21-lightning-high`, `swe21-lightning-xhigh`, `swe21-lightning-max`
 
-No repository checkout, oracle mapping, exploit witness, source row ID, or benchmark answer key was provided to evaluated agents. The prompt forbade web browsing, filesystem or git inspection, benchmark lookup, source PR lookup, and external context. The instruction is part of the measurement condition but cannot physically prevent a hosted product from accessing public material if its execution environment permits it.
+No repository checkout, oracle mapping, exploit witness, source row ID, or benchmark answer key was provided to evaluated agents. The prompt forbade web browsing, filesystem or git inspection, benchmark lookup, source PR lookup, and external context. The instruction is part of the measurement condition but cannot physically prevent a hosted product from accessing public material if its execution environment permits it. Beyond selecting the product configuration and supplying the evaluation prompt/output contract, no temperature, checkpoint, provider, routing, or additional model-tuning control was explicitly configured; otherwise product defaults applied.
 
 ## Output contract
 

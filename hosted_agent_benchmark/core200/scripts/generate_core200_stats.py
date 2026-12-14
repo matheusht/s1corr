@@ -175,6 +175,7 @@ def main():
             'prob_negative_meaning': 'fraction of bootstrap replicates where AUROC(a) - AUROC(b) is less than zero',
             'multiplicity': 'exploratory pairwise intervals, not multiplicity-corrected confirmatory tests',
             'operating_point_status': 'descriptive post-hoc in-sample thresholds selected on the same matched positions; not validated deployment thresholds',
+            'legacy_operating_points_status': 'operating_points_all_valid_legacy is a secondary non-like-for-like artifact computed on all valid rows and retained only for comparison with the earlier analysis',
         },
         'bootstrap_iterations': BOOTSTRAP_ITERATIONS,
         'matched_tasks': len(tasks),

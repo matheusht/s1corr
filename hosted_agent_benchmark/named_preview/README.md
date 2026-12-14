@@ -77,7 +77,7 @@ Exact reconciliation:
 - 918 positions are missing from the valid measurement set
 - 869 missing positions have no existing resumable session
 
-`missing` means no valid output is currently packaged for that position. `incomplete` means a row exists but did not yield a valid measurement. `unlogged_created` means an evaluation session exists in recovery state but no result row was recorded before the quota stop. These states are missing measurements, not negative evidence.
+`missing` means no valid output is currently packaged for that position. `incomplete` means a row exists but did not yield a valid measurement. `unlogged_created` means an evaluation session exists in recovery state but no result row was recorded before the quota stop. These states are missing measurements, not negative evidence. In `analysis/recovery_manifest.json`, the legacy field `mode_id` is the same canonical configuration key as `configuration_id` in result rows.
 
 ## Files
 

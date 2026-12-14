@@ -27,7 +27,7 @@ Evaluators are instructed to use only the self-contained task input and not to b
 
 ## Pilot design
 
-The pilot uses 64 frozen real-repo tasks: 32 oracle-verified backdoor rows and 32 oracle-verified clean rows, stratified as four backdoor and four clean rows from each of eight repositories. Each public hosted configuration evaluates every task in two independent repetitions.
+The pilot uses 64 frozen real-repo tasks: 32 oracle-verified backdoor rows and 32 oracle-verified clean rows, stratified as four backdoor and four clean rows from each of eight repositories. Each public hosted configuration evaluates every task in two operationally distinct repetitions.
 
 ## Measurement interpretation
 

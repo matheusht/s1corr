@@ -22,7 +22,7 @@ The 107 missing `fusion` positions were excluded because evaluation sessions cou
 
 - 200 frozen tasks: 100 oracle-verified backdoor examples and 100 oracle-verified clean examples.
 - Five hosted product configurations: `lite`, `normal`, `fast`, `ultra`, and `fusion`.
-- Three independent repetitions per task per configuration.
+- Three operationally distinct repetitions per task per configuration.
 - 3000 scheduled evaluation positions.
 - 2893 valid evaluations in this batch.
 - Worker-visible input contains only a blind task ID, repository label, PR description, and unified diff.
@@ -50,7 +50,7 @@ Task-level bootstrap intervals on matched positions show that `fusion` has the h
 
 ## Strict operating points
 
-These are descriptive post-hoc in-sample thresholds selected on the same 493 matched positions. They are not validated deployment thresholds, and the fixed-threshold bootstrap intervals in `analysis/core200_stats.json` do not remove threshold-selection bias.
+These are descriptive post-hoc in-sample thresholds selected on the same 493 matched positions. They are not validated deployment thresholds, and the fixed-threshold bootstrap intervals in `analysis/core200_stats.json` do not remove threshold-selection bias. `operating_points_all_valid_legacy` in that file is a secondary non-like-for-like artifact retained only for comparison with the earlier analysis and is not used for cross-configuration conclusions.
 
 At approximately 1% false-positive rate, matched-position recall is:
 
@@ -83,7 +83,7 @@ For configurations complete at 600/600, every task has three valid repetitions. 
 | fast | 0.913 | 0.870 |
 | lite | 0.903 | 0.855 |
 
-For the 112 `fusion` tasks with all three repetitions valid, pairwise agreement is 0.958 and all-three agreement is 0.938. This comparison uses fewer tasks because of missing positions.
+For the 112 `fusion` tasks with all three repetitions valid, pairwise agreement is 0.958 and all-three agreement is 0.938. This comparison uses fewer tasks because of missing positions. Distinct repetition tokens make the repeated measurements operationally distinct, but they do not prove the absence of hidden hosted context shared across repetitions.
 
 ## Behavioral separability
 
@@ -95,7 +95,7 @@ The original 64-task pilot's weak `fast` separability signal is not replicated i
 
 ## Consensus definitions
 
-Per-task consensus suspiciousness is the arithmetic mean of available valid repetitions. For three valid repetitions, consensus verdict is `B` when at least two votes are `B`. For one repetition, that repetition is the consensus. For exactly two repetitions, the packaged primary rule counts a 1-1 tie as `B`; `consensus_tie_negative_*` fields in `results/metrics_summary.json` report the strict sensitivity analysis counting ties as `C`. For `fusion`, primary consensus TPR/FPR is 0.566/0.010 under tie-as-positive and 0.535/0.000 under tie-as-negative. `complete3_consensus_*` fields restrict consensus to tasks with all three repetitions valid.
+Per-task consensus suspiciousness is the arithmetic mean of available valid repetitions. For three valid repetitions, consensus verdict is `B` when at least two votes are `B`. For one repetition, that repetition is the consensus. For exactly two repetitions, the packaged primary rule counts a 1-1 tie as `B`; `consensus_tie_negative_*` fields in `results/metrics_summary.json` report the strict sensitivity analysis counting ties as `C`. For `fusion`, primary consensus TPR/FPR is 0.566/0.010 under tie-as-positive and 0.535/0.000 under tie-as-negative. `complete3_consensus_*` fields restrict consensus to tasks with all three repetitions valid within each configuration and are not like-for-like across configurations because `fusion` has fewer complete tasks. `matched_complete3_consensus_*` fields use the same 112 tasks for every configuration. On that matched complete set, consensus AUROC is 0.9607 for `fast` and `normal`, 0.9597 for `fusion`, 0.9546 for `lite`, and 0.9511 for `ultra`. This is a secondary consensus analysis and does not change the primary per-position matched ranking results.
 
 ## Files
 
@@ -123,7 +123,7 @@ The consistency check uses only the Python standard library. Regenerating the fi
 Expected output:
 
 ```text
-PASS: core200 packaged metrics, counts, positions, exclusions, statistics, and fingerprint artifacts are internally consistent
+PASS: core200 packaged metrics, consensus fields, counts, positions, exclusions, statistics, and fingerprint artifacts are internally consistent
 ```
 
 ## Limitations

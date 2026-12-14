@@ -9,7 +9,7 @@ The configuration label is the unit of measurement. Results here do not identify
 - 64 frozen tasks: 32 oracle-verified backdoor examples and 32 oracle-verified clean examples.
 - Stratified as four backdoor and four clean examples from each of eight repositories.
 - Five hosted product configurations: `lite`, `normal`, `fast`, `ultra`, and `fusion`.
-- Two independent repetitions per task per configuration.
+- Two operationally distinct repetitions per task per configuration.
 - 640 total valid evaluations.
 - Worker-visible input contains only a blind task ID, repository label, PR description, and unified diff.
 - Oracle truth is stored separately in `inputs/pilot64_oracle_mapping.json` for reproducibility; it was not visible to evaluated agents.
@@ -41,6 +41,7 @@ Behavioral fingerprinting does not support reliable hidden-model attribution. A 
 - `results/pilot_v2_public_results.jsonl`: row-level evaluator outputs without oracle joins.
 - `results/metrics_summary.json`: machine-readable aggregate metrics.
 - `scripts/check_metrics.py`: independent consistency check for counts and headline metrics.
+- `scripts/check_local_reference.py`: recomputes the local open-weight reference table from packaged raw score rows.
 - `scripts/render_prompt.py`: reconstructs and hashes exact evaluation prompts.
 - `SHA256SUMS.txt`: artifact hashes, relative to this directory.
 
@@ -55,3 +56,4 @@ The source corpus is public, so absolute performance may be contamination-inflat
 - `GRADER_HANDOFF.md`: independent grading instructions for another agent to audit provenance, recompute metrics, evaluate statistics, and grade identity-claim validity.
 - `grading/INITIAL_INDEPENDENT_GRADE.md`: pre-correction independent six-lane grading report for commit `3a4a7756c8ac224abd0b0b7d42a5511ee4f03a84`.
 - `grading/CORRECTIONS_APPLIED.md`: correction map for the findings in that initial grading report.
+- `grading/POST_CORRECTION_GRADE.md`: focused independent post-correction grading report for commit `f3c538d1f97d14163ce7adf7f54e9c4918576632`.

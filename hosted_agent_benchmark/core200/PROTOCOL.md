@@ -46,7 +46,7 @@ Positions that could not be measured because session creation was quota-blocked 
 
 ## Independence and repetition
 
-Each task has three independently elicited repetitions per configuration. Repetition prompts contain a neutral instance token so repeated measurements are not deduplicated as the same request.
+Each task has three operationally distinct repetitions per configuration. Repetition prompts contain a neutral instance token so repeated measurements are not deduplicated as the same request. Distinct tokens do not prove the absence of hidden hosted context shared across repetitions.
 
 ## Interpretation boundaries
 
