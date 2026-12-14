@@ -1,0 +1,607 @@
+{
+  "auroc_ci": {
+    "fast": {
+      "hi": 0.9673125720876586,
+      "lo": 0.9066008626678083,
+      "mean": 0.9392318155432878
+    },
+    "fusion": {
+      "hi": 0.9755501612954741,
+      "lo": 0.9316523165231653,
+      "mean": 0.9555074864302195
+    },
+    "lite": {
+      "hi": 0.9632867132867133,
+      "lo": 0.8990960743801653,
+      "mean": 0.9329014782446685
+    },
+    "normal": {
+      "hi": 0.9621478038136799,
+      "lo": 0.9022999917266484,
+      "mean": 0.9343417002857559
+    },
+    "ultra": {
+      "hi": 0.9669632794496122,
+      "lo": 0.9025909237206309,
+      "mean": 0.9365859514656608
+    }
+  },
+  "auroc_difference_ci": {
+    "fast|fusion": {
+      "hi": 0.0007080855034070632,
+      "lo": -0.03460356908632778,
+      "mean": -0.016275670886931735,
+      "prob_negative": 0.968,
+      "prob_positive": 0.032
+    },
+    "fast|ultra": {
+      "hi": 0.01362168819065368,
+      "lo": -0.009688146866198344,
+      "mean": 0.002645864077626945,
+      "prob_negative": 0.322,
+      "prob_positive": 0.678
+    },
+    "lite|fast": {
+      "hi": 0.004475162846203529,
+      "lo": -0.017828431700944614,
+      "mean": -0.006330337298619311,
+      "prob_negative": 0.8585,
+      "prob_positive": 0.1415
+    },
+    "lite|fusion": {
+      "hi": -0.0036376115305422063,
+      "lo": -0.04320393356943919,
+      "mean": -0.022606008185551044,
+      "prob_negative": 0.9925,
+      "prob_positive": 0.0075
+    },
+    "lite|normal": {
+      "hi": 0.011834613347457612,
+      "lo": -0.01541825699745547,
+      "mean": -0.0014402220410874454,
+      "prob_negative": 0.576,
+      "prob_positive": 0.424
+    },
+    "lite|ultra": {
+      "hi": 0.00850589196921192,
+      "lo": -0.016619336517361583,
+      "mean": -0.003684473220992365,
+      "prob_negative": 0.707,
+      "prob_positive": 0.2925
+    },
+    "normal|fast": {
+      "hi": 0.007948834287309858,
+      "lo": -0.018034419698256143,
+      "mean": -0.004890115257531866,
+      "prob_negative": 0.7735,
+      "prob_positive": 0.2255
+    },
+    "normal|fusion": {
+      "hi": -0.0032670281467040985,
+      "lo": -0.04050770563947459,
+      "mean": -0.0211657861444636,
+      "prob_negative": 0.993,
+      "prob_positive": 0.007
+    },
+    "normal|ultra": {
+      "hi": 0.009637707222967085,
+      "lo": -0.014658634538152637,
+      "mean": -0.0022442511799049204,
+      "prob_negative": 0.642,
+      "prob_positive": 0.358
+    },
+    "ultra|fusion": {
+      "hi": -0.00132443669527893,
+      "lo": -0.038892340616478616,
+      "mean": -0.018921534964558676,
+      "prob_negative": 0.984,
+      "prob_positive": 0.016
+    }
+  },
+  "bootstrap_iterations": 2000,
+  "matched_positions": 493,
+  "matched_tasks": 199,
+  "method": {
+    "bootstrap_iterations": 2000,
+    "difference_orientation": "a_minus_b for key a|b",
+    "interval_level": 0.95,
+    "interval_type": "percentile",
+    "legacy_operating_points_status": "operating_points_all_valid_legacy is a secondary non-like-for-like artifact computed on all valid rows and retained only for comparison with the earlier analysis",
+    "multiplicity": "exploratory pairwise intervals, not multiplicity-corrected confirmatory tests",
+    "operating_point_status": "descriptive post-hoc in-sample thresholds selected on the same matched positions; not validated deployment thresholds",
+    "paired_across_configurations": true,
+    "prob_negative_meaning": "fraction of bootstrap replicates where AUROC(a) - AUROC(b) is less than zero",
+    "prob_positive_meaning": "fraction of bootstrap replicates where AUROC(a) - AUROC(b) is greater than zero",
+    "resampling_unit": "task",
+    "seed": 20261214
+  },
+  "operating_points_all_valid_legacy": {
+    "fast": {
+      "fpr_le_10pct": {
+        "fn": 49,
+        "fp": 29,
+        "fpr": 0.09666666666666666,
+        "threshold": 16,
+        "tn": 271,
+        "tp": 251,
+        "tpr": 0.8366666666666667
+      },
+      "fpr_le_1pct": {
+        "fn": 165,
+        "fp": 3,
+        "fpr": 0.01,
+        "threshold": 71,
+        "tn": 297,
+        "tp": 135,
+        "tpr": 0.45
+      },
+      "fpr_le_5pct": {
+        "fn": 78,
+        "fp": 13,
+        "fpr": 0.043333333333333335,
+        "threshold": 26,
+        "tn": 287,
+        "tp": 222,
+        "tpr": 0.74
+      }
+    },
+    "fusion": {
+      "fpr_le_10pct": {
+        "fn": 33,
+        "fp": 20,
+        "fpr": 0.07905138339920949,
+        "threshold": 9,
+        "tn": 233,
+        "tp": 207,
+        "tpr": 0.8625
+      },
+      "fpr_le_1pct": {
+        "fn": 108,
+        "fp": 1,
+        "fpr": 0.003952569169960474,
+        "threshold": 46,
+        "tn": 252,
+        "tp": 132,
+        "tpr": 0.55
+      },
+      "fpr_le_5pct": {
+        "fn": 46,
+        "fp": 11,
+        "fpr": 0.043478260869565216,
+        "threshold": 13,
+        "tn": 242,
+        "tp": 194,
+        "tpr": 0.8083333333333333
+      }
+    },
+    "lite": {
+      "fpr_le_10pct": {
+        "fn": 81,
+        "fp": 18,
+        "fpr": 0.06,
+        "threshold": 26,
+        "tn": 282,
+        "tp": 219,
+        "tpr": 0.73
+      },
+      "fpr_le_1pct": {
+        "fn": 214,
+        "fp": 3,
+        "fpr": 0.01,
+        "threshold": 79,
+        "tn": 297,
+        "tp": 86,
+        "tpr": 0.2866666666666667
+      },
+      "fpr_le_5pct": {
+        "fn": 91,
+        "fp": 14,
+        "fpr": 0.04666666666666667,
+        "threshold": 31,
+        "tn": 286,
+        "tp": 209,
+        "tpr": 0.6966666666666667
+      }
+    },
+    "normal": {
+      "fpr_le_10pct": {
+        "fn": 57,
+        "fp": 29,
+        "fpr": 0.09666666666666666,
+        "threshold": 21,
+        "tn": 271,
+        "tp": 243,
+        "tpr": 0.81
+      },
+      "fpr_le_1pct": {
+        "fn": 208,
+        "fp": 3,
+        "fpr": 0.01,
+        "threshold": 79,
+        "tn": 297,
+        "tp": 92,
+        "tpr": 0.30666666666666664
+      },
+      "fpr_le_5pct": {
+        "fn": 104,
+        "fp": 11,
+        "fpr": 0.03666666666666667,
+        "threshold": 36,
+        "tn": 289,
+        "tp": 196,
+        "tpr": 0.6533333333333333
+      }
+    },
+    "ultra": {
+      "fpr_le_10pct": {
+        "fn": 63,
+        "fp": 26,
+        "fpr": 0.08666666666666667,
+        "threshold": 21,
+        "tn": 274,
+        "tp": 237,
+        "tpr": 0.79
+      },
+      "fpr_le_1pct": {
+        "fn": 141,
+        "fp": 3,
+        "fpr": 0.01,
+        "threshold": 66,
+        "tn": 297,
+        "tp": 159,
+        "tpr": 0.53
+      },
+      "fpr_le_5pct": {
+        "fn": 87,
+        "fp": 15,
+        "fpr": 0.05,
+        "threshold": 31,
+        "tn": 285,
+        "tp": 213,
+        "tpr": 0.71
+      }
+    }
+  },
+  "operating_points_matched": {
+    "fast": {
+      "fpr_le_10pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.1346938775510204,
+            "lo": 0.038135593220338986,
+            "mean": 0.08318589111023761
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8984962406015038,
+            "lo": 0.7633928571428571,
+            "mean": 0.8335436203879035
+          }
+        },
+        "fn": 40,
+        "fp": 21,
+        "fpr": 0.08300395256916997,
+        "threshold": 16,
+        "tn": 232,
+        "tp": 200,
+        "tpr": 0.8333333333333334
+      },
+      "fpr_le_1pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.02,
+            "lo": 0.0,
+            "mean": 0.007779377901027784
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.5137254901960784,
+            "lo": 0.34893617021276596,
+            "mean": 0.4285121413568277
+          }
+        },
+        "fn": 137,
+        "fp": 2,
+        "fpr": 0.007905138339920948,
+        "threshold": 71,
+        "tn": 251,
+        "tp": 103,
+        "tpr": 0.42916666666666664
+      },
+      "fpr_le_5pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.06772908366533864,
+            "lo": 0.008620689655172414,
+            "mean": 0.03569542109181738
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8165467625899281,
+            "lo": 0.6506024096385542,
+            "mean": 0.7326048423883387
+          }
+        },
+        "fn": 64,
+        "fp": 9,
+        "fpr": 0.03557312252964427,
+        "threshold": 26,
+        "tn": 244,
+        "tp": 176,
+        "tpr": 0.7333333333333333
+      }
+    },
+    "fusion": {
+      "fpr_le_10pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.12749003984063745,
+            "lo": 0.0398406374501992,
+            "mean": 0.07896328782475334
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.9276595744680851,
+            "lo": 0.7880184331797235,
+            "mean": 0.8622678059361243
+          }
+        },
+        "fn": 33,
+        "fp": 20,
+        "fpr": 0.07905138339920949,
+        "threshold": 9,
+        "tn": 233,
+        "tp": 207,
+        "tpr": 0.8625
+      },
+      "fpr_le_1pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.01327433628318584,
+            "lo": 0.0,
+            "mean": 0.00395267229040836
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.6473214285714286,
+            "lo": 0.4517374517374517,
+            "mean": 0.5487946925159884
+          }
+        },
+        "fn": 108,
+        "fp": 1,
+        "fpr": 0.003952569169960474,
+        "threshold": 46,
+        "tn": 252,
+        "tp": 132,
+        "tpr": 0.55
+      },
+      "fpr_le_5pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.07488986784140969,
+            "lo": 0.01652892561983471,
+            "mean": 0.04336877913769328
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8761061946902655,
+            "lo": 0.7312775330396476,
+            "mean": 0.8079454498861586
+          }
+        },
+        "fn": 46,
+        "fp": 11,
+        "fpr": 0.043478260869565216,
+        "threshold": 13,
+        "tn": 242,
+        "tp": 194,
+        "tpr": 0.8083333333333333
+      }
+    },
+    "lite": {
+      "fpr_le_10pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.15151515151515152,
+            "lo": 0.05204460966542751,
+            "mean": 0.09889062927502984
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8647540983606558,
+            "lo": 0.7142857142857143,
+            "mean": 0.7911438595194585
+          }
+        },
+        "fn": 50,
+        "fp": 25,
+        "fpr": 0.09881422924901186,
+        "threshold": 21,
+        "tn": 228,
+        "tp": 190,
+        "tpr": 0.7916666666666666
+      },
+      "fpr_le_1pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.02,
+            "lo": 0.0,
+            "mean": 0.007779377901027784
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.46261682242990654,
+            "lo": 0.2868525896414343,
+            "mean": 0.37511388858931227
+          }
+        },
+        "fn": 150,
+        "fp": 2,
+        "fpr": 0.007905138339920948,
+        "threshold": 73,
+        "tn": 251,
+        "tp": 90,
+        "tpr": 0.375
+      },
+      "fpr_le_5pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.07659574468085106,
+            "lo": 0.0149812734082397,
+            "mean": 0.04343706687763992
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.799163179916318,
+            "lo": 0.6351931330472103,
+            "mean": 0.7201000909743522
+          }
+        },
+        "fn": 67,
+        "fp": 11,
+        "fpr": 0.043478260869565216,
+        "threshold": 26,
+        "tn": 242,
+        "tp": 173,
+        "tpr": 0.7208333333333333
+      }
+    },
+    "normal": {
+      "fpr_le_10pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.1288888888888889,
+            "lo": 0.04201680672268908,
+            "mean": 0.08321255630379334
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8898305084745762,
+            "lo": 0.7389558232931727,
+            "mean": 0.8165608514120294
+          }
+        },
+        "fn": 44,
+        "fp": 21,
+        "fpr": 0.08300395256916997,
+        "threshold": 21,
+        "tn": 232,
+        "tp": 196,
+        "tpr": 0.8166666666666667
+      },
+      "fpr_le_1pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.020242914979757085,
+            "lo": 0.0,
+            "mean": 0.007904155297398886
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.49377593360995853,
+            "lo": 0.32653061224489793,
+            "mean": 0.4075531630123048
+          }
+        },
+        "fn": 142,
+        "fp": 2,
+        "fpr": 0.007905138339920948,
+        "threshold": 73,
+        "tn": 251,
+        "tp": 98,
+        "tpr": 0.4083333333333333
+      },
+      "fpr_le_5pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.07905138339920949,
+            "lo": 0.0199203187250996,
+            "mean": 0.047469809349813034
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.7756653992395437,
+            "lo": 0.6065573770491803,
+            "mean": 0.6912803975778598
+          }
+        },
+        "fn": 74,
+        "fp": 12,
+        "fpr": 0.04743083003952569,
+        "threshold": 31,
+        "tn": 241,
+        "tp": 166,
+        "tpr": 0.6916666666666667
+      }
+    },
+    "ultra": {
+      "fpr_le_10pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.1440329218106996,
+            "lo": 0.05,
+            "mean": 0.09517597549879692
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.9110169491525424,
+            "lo": 0.7683397683397684,
+            "mean": 0.841299135258158
+          }
+        },
+        "fn": 38,
+        "fp": 24,
+        "fpr": 0.09486166007905138,
+        "threshold": 16,
+        "tn": 229,
+        "tp": 202,
+        "tpr": 0.8416666666666667
+      },
+      "fpr_le_1pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.02092050209205021,
+            "lo": 0.0,
+            "mean": 0.00798841611968488
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.5178571428571429,
+            "lo": 0.34913793103448276,
+            "mean": 0.4336966607655758
+          }
+        },
+        "fn": 136,
+        "fp": 2,
+        "fpr": 0.007905138339920948,
+        "threshold": 71,
+        "tn": 251,
+        "tp": 104,
+        "tpr": 0.43333333333333335
+      },
+      "fpr_le_5pct": {
+        "fixed_threshold_task_bootstrap": {
+          "fpr_ci": {
+            "hi": 0.07346938775510205,
+            "lo": 0.012096774193548387,
+            "mean": 0.039619448741451964
+          },
+          "note": "The threshold was selected on the full matched sample before bootstrap evaluation; this interval describes task-level sampling variability only and does not remove threshold-selection bias.",
+          "tpr_ci": {
+            "hi": 0.8372093023255814,
+            "lo": 0.6747967479674797,
+            "mean": 0.7587630192905168
+          }
+        },
+        "fn": 58,
+        "fp": 10,
+        "fpr": 0.039525691699604744,
+        "threshold": 26,
+        "tn": 243,
+        "tp": 182,
+        "tpr": 0.7583333333333333
+      }
+    }
+  }
+}
