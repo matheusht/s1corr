@@ -89,4 +89,4 @@ Positive deltas mean the first configuration ranks higher. Cluster bootstrap res
 | `qwen35_9b` | 0.905 |
 | `qwen35_4b` | 0.900 |
 
-Worker-visible outputs are in `public_results.jsonl`. Oracle truth joins are intentionally excluded from the public result artifact.
+Worker-visible outputs are in `results/pilot_v2_public_results.jsonl`. Oracle truth joins are intentionally excluded from the public result artifact.

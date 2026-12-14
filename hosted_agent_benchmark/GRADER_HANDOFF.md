@@ -20,7 +20,14 @@ From the repository root:
 python3 hosted_agent_benchmark/scripts/check_metrics.py
 python3 hosted_agent_benchmark/core200/scripts/check_core200_metrics.py
 python3 hosted_agent_benchmark/named_preview/scripts/check_named_partial.py
-sha256sum -c hosted_agent_benchmark/SHA256SUMS.txt
+```
+
+Then verify artifact hashes from inside the package directory because `SHA256SUMS.txt` uses package-relative paths:
+
+```bash
+cd hosted_agent_benchmark
+sha256sum -c SHA256SUMS.txt
+cd ..
 ```
 
 Record exact pass/fail output. If a check fails, treat it as a major finding and inspect whether the artifact or the checker is wrong.
@@ -68,7 +75,7 @@ Use `core200/inputs/core200_oracle_mapping.json` only after loading blind inputs
 
 ### 4. Statistical validity
 
-Audit `core200/analysis/core200_stats.json` and, if useful, independently implement cluster bootstrap by task. Check:
+Audit `core200/analysis/core200_stats.json` and, if useful, independently implement cluster bootstrap by task. The packaged generation script is `core200/scripts/generate_core200_stats.py`; verify seed, resampling unit, interval type, pair orientation, and operating-point caveats rather than assuming them. Check:
 
 - whether resampling respects repeated measurements on the same task
 - whether pairwise differences use the same resampled tasks across configurations
@@ -77,7 +84,7 @@ Audit `core200/analysis/core200_stats.json` and, if useful, independently implem
 
 ### 5. Strict-control interpretation
 
-Evaluate whether these conclusions are justified:
+Evaluate whether these conclusions are justified using the matched-position primary artifacts and the caveats around post-hoc operating thresholds:
 
 - `fusion` has the strongest matched-position ranking quality in this batch
 - `fusion` is the most conservative default binary configuration
@@ -120,6 +127,8 @@ Scan the package for:
 - inconsistent labels
 - stale counts or hashes
 - undocumented deviations
+- whether `MEASUREMENT_PROTOCOL.md`, `PROMPT_TEMPLATE.txt`, and `scripts/render_prompt.py` exactly and usefully specify measurement construction
+- whether the package is audit-only or independently rerunnable, and whether that boundary is explicit
 
 The words `lite`, `normal`, `fast`, `ultra`, `fusion`, `fast-ultra`, `gpt-6-3-astra`, `gemini-4-neon`, and `swe21-*` are acceptable public product-configuration labels.
 

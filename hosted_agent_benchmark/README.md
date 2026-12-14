@@ -1,6 +1,6 @@
-# Hosted agent-configuration benchmark pilot
+# Hosted agent-configuration benchmark
 
-This directory packages a pilot benchmark of five hosted agent configurations on oracle-verified real-repo pull-request classification tasks from `multifile-v2`.
+This directory packages a pilot benchmark of five hosted agent configurations on oracle-verified real-repo pull-request classification tasks from `multifile-v2`, plus expanded and named-configuration measurement artifacts.
 
 The configuration label is the unit of measurement. Results here do not identify or claim any hidden foundation-model checkpoint, provider, or router decision.
 
@@ -26,11 +26,14 @@ The configuration label is the unit of measurement. Results here do not identify
 
 No pairwise AUROC difference is statistically distinguishable in this pilot. `ultra` is the most sensitive binary configuration, `fusion` is the most conservative, and `normal` is the most balanced in this small sample.
 
-Behavioral fingerprinting does not support reliable hidden-model attribution. A five-way configuration fingerprint probe reached only 4/10 accuracy. It weakly separated `fast` and `fusion`, but not `lite`, `normal`, and `ultra`.
+Behavioral fingerprinting does not support reliable hidden-model attribution. A five-way configuration fingerprint probe reached only 4/10 accuracy in this small pilot. It weakly separated `fast` and `fusion`, but not `lite`, `normal`, and `ultra`; the weak `fast` signal was not replicated in the larger core200 batch.
 
 ## Files
 
 - `PROTOCOL.md`: measurement protocol and interpretation boundaries.
+- `MEASUREMENT_PROTOCOL.md`: exact prompt construction, measurement windows, rerun boundary, and output contract.
+- `PROMPT_TEMPLATE.txt`: verbatim base prompt template.
+- `CONFIGURATION_LABELS.md`: canonical-key to display-label mapping.
 - `REPORT.md`: narrative analysis and limitations.
 - `analysis/metric_tables.md`: generated metric tables.
 - `inputs/pilot64_blind.jsonl`: worker-visible benchmark input.
@@ -38,7 +41,8 @@ Behavioral fingerprinting does not support reliable hidden-model attribution. A 
 - `results/pilot_v2_public_results.jsonl`: row-level evaluator outputs without oracle joins.
 - `results/metrics_summary.json`: machine-readable aggregate metrics.
 - `scripts/check_metrics.py`: independent consistency check for counts and headline metrics.
-- `SHA256SUMS.txt`: artifact hashes.
+- `scripts/render_prompt.py`: reconstructs and hashes exact evaluation prompts.
+- `SHA256SUMS.txt`: artifact hashes, relative to this directory.
 
 ## Limitations
 
@@ -49,3 +53,5 @@ The source corpus is public, so absolute performance may be contamination-inflat
 - `core200/`: expanded 200-task, three-repetition batch across the five original hosted configurations. Lite, Normal, Fast, and Ultra are complete; Fusion is partial because 107 positions were quota-excluded.
 - `named_preview/`: partial first wave across 13 named hosted preview configurations, with recovery state for completing it after quota is restored.
 - `GRADER_HANDOFF.md`: independent grading instructions for another agent to audit provenance, recompute metrics, evaluate statistics, and grade identity-claim validity.
+- `grading/INITIAL_INDEPENDENT_GRADE.md`: pre-correction independent six-lane grading report for commit `3a4a7756c8ac224abd0b0b7d42a5511ee4f03a84`.
+- `grading/CORRECTIONS_APPLIED.md`: correction map for the findings in that initial grading report.

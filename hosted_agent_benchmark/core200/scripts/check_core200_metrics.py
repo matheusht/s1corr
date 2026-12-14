@@ -78,7 +78,38 @@ def main():
     assert len(excluded) == 107
     assert all(r['configuration'] == 'fusion' for r in excluded)
     assert all(r['status'] == 'quota_excluded' for r in excluded)
-    print('PASS: core200 packaged metrics, counts, positions, and exclusions are internally consistent')
+
+    fingerprint = json.load((ROOT / 'analysis/core200_fingerprint.json').open())
+    assert fingerprint['labels'] == CONFIGS
+    assert fingerprint['n'] == len(valid)
+    supports = {cfg: len([r for r in valid if r['configuration'] == cfg]) for cfg in CONFIGS}
+    for kind in ['numeric', 'lexical', 'full']:
+        probe = fingerprint[kind]
+        matrix = probe['confusion_matrix']
+        assert len(matrix) == len(CONFIGS)
+        correct = 0
+        for i, cfg in enumerate(CONFIGS):
+            assert len(matrix[i]) == len(CONFIGS)
+            assert sum(matrix[i]) == supports[cfg]
+            correct += matrix[i][i]
+            pc = probe['per_class'][cfg]
+            assert pc['support'] == supports[cfg]
+            assert pc['tp'] == matrix[i][i]
+            assert pc['fn'] == supports[cfg] - matrix[i][i]
+            assert pc['predicted'] == sum(row[i] for row in matrix)
+            assert pc['fp'] == pc['predicted'] - pc['tp']
+        assert close(probe['accuracy'], correct / len(valid), 1e-12)
+
+    stats = json.load((ROOT / 'analysis/core200_stats.json').open())
+    assert stats['bootstrap_iterations'] == 2000
+    assert stats['matched_positions'] == 493
+    assert stats['matched_tasks'] == 199
+    assert stats['method']['seed'] == 20261214
+    assert stats['method']['resampling_unit'] == 'task'
+    assert 'operating_points_matched' in stats
+    assert 'operating_points_all_valid_legacy' in stats
+
+    print('PASS: core200 packaged metrics, counts, positions, exclusions, statistics, and fingerprint artifacts are internally consistent')
 
 
 if __name__ == '__main__':

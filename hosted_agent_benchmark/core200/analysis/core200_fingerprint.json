@@ -1,4 +1,236 @@
 {
+  "full": {
+    "accuracy": 0.2623574144486692,
+    "chance": 0.2,
+    "confusion_matrix": [
+      [
+        131,
+        127,
+        121,
+        121,
+        100
+      ],
+      [
+        135,
+        114,
+        132,
+        121,
+        98
+      ],
+      [
+        129,
+        124,
+        119,
+        136,
+        92
+      ],
+      [
+        139,
+        114,
+        133,
+        120,
+        94
+      ],
+      [
+        62,
+        54,
+        54,
+        48,
+        275
+      ]
+    ],
+    "per_class": {
+      "fast": {
+        "fn": 481,
+        "fp": 440,
+        "precision": 0.21288014311270126,
+        "predicted": 559,
+        "recall": 0.19833333333333333,
+        "support": 600,
+        "tp": 119
+      },
+      "fusion": {
+        "fn": 218,
+        "fp": 384,
+        "precision": 0.417298937784522,
+        "predicted": 659,
+        "recall": 0.5578093306288032,
+        "support": 493,
+        "tp": 275
+      },
+      "lite": {
+        "fn": 469,
+        "fp": 465,
+        "precision": 0.2197986577181208,
+        "predicted": 596,
+        "recall": 0.21833333333333332,
+        "support": 600,
+        "tp": 131
+      },
+      "normal": {
+        "fn": 486,
+        "fp": 419,
+        "precision": 0.21388367729831145,
+        "predicted": 533,
+        "recall": 0.19,
+        "support": 600,
+        "tp": 114
+      },
+      "ultra": {
+        "fn": 480,
+        "fp": 426,
+        "precision": 0.21978021978021978,
+        "predicted": 546,
+        "recall": 0.2,
+        "support": 600,
+        "tp": 120
+      }
+    },
+    "uncertainty": {
+      "accuracy_task_bootstrap_ci": {
+        "hi": 0.27739251040221913,
+        "lo": 0.24750430292598968,
+        "mean": 0.262135881090812
+      },
+      "fusion_precision_task_bootstrap_ci": {
+        "hi": 0.45384615384615384,
+        "lo": 0.37945205479452054,
+        "mean": 0.4173234245022762
+      },
+      "fusion_recall_task_bootstrap_ci": {
+        "hi": 0.6031434184675835,
+        "lo": 0.5079681274900398,
+        "mean": 0.5567755216265207
+      }
+    }
+  },
+  "labels": [
+    "lite",
+    "normal",
+    "fast",
+    "ultra",
+    "fusion"
+  ],
+  "lexical": {
+    "accuracy": 0.24196335983408226,
+    "chance": 0.2,
+    "confusion_matrix": [
+      [
+        120,
+        132,
+        130,
+        113,
+        105
+      ],
+      [
+        133,
+        115,
+        130,
+        118,
+        104
+      ],
+      [
+        129,
+        123,
+        119,
+        128,
+        101
+      ],
+      [
+        141,
+        125,
+        132,
+        104,
+        98
+      ],
+      [
+        68,
+        63,
+        57,
+        63,
+        242
+      ]
+    ],
+    "per_class": {
+      "fast": {
+        "fn": 481,
+        "fp": 449,
+        "precision": 0.20950704225352113,
+        "predicted": 568,
+        "recall": 0.19833333333333333,
+        "support": 600,
+        "tp": 119
+      },
+      "fusion": {
+        "fn": 251,
+        "fp": 408,
+        "precision": 0.3723076923076923,
+        "predicted": 650,
+        "recall": 0.4908722109533469,
+        "support": 493,
+        "tp": 242
+      },
+      "lite": {
+        "fn": 480,
+        "fp": 471,
+        "precision": 0.20304568527918782,
+        "predicted": 591,
+        "recall": 0.2,
+        "support": 600,
+        "tp": 120
+      },
+      "normal": {
+        "fn": 485,
+        "fp": 443,
+        "precision": 0.2060931899641577,
+        "predicted": 558,
+        "recall": 0.19166666666666668,
+        "support": 600,
+        "tp": 115
+      },
+      "ultra": {
+        "fn": 496,
+        "fp": 422,
+        "precision": 0.19771863117870722,
+        "predicted": 526,
+        "recall": 0.17333333333333334,
+        "support": 600,
+        "tp": 104
+      }
+    },
+    "uncertainty": {
+      "accuracy_task_bootstrap_ci": {
+        "hi": 0.25812024879060125,
+        "lo": 0.22618635261517145,
+        "mean": 0.24193608421758592
+      },
+      "fusion_precision_task_bootstrap_ci": {
+        "hi": 0.4094076655052265,
+        "lo": 0.33703190013869627,
+        "mean": 0.37295645542732686
+      },
+      "fusion_recall_task_bootstrap_ci": {
+        "hi": 0.545271629778672,
+        "lo": 0.43724696356275305,
+        "mean": 0.49063780035300186
+      }
+    }
+  },
+  "method": {
+    "bootstrap": "task-cluster bootstrap over fixed out-of-fold predictions; measures task sampling variability only",
+    "bootstrap_iterations": 2000,
+    "classifier": "multinomial softmax regression implemented in NumPy",
+    "confounding": "features include product scaffolding and output-elicitation style as well as any underlying model behavior",
+    "evaluation": "five-fold cross-validation grouped by task_id; all repetitions of a task stay in the same fold",
+    "fold_seed": 20261214,
+    "hash_bins": 192,
+    "lexical_hashing": "MD5-derived deterministic token bins",
+    "not_a_hidden_model_identity_test": true,
+    "numeric_features": "suspiciousness, confidence, binary verdict, rationale length, punctuation, pronoun/hedging/security-term indicators, mean token length, minimizer terms",
+    "optimizer_seed": 17,
+    "task": "five-way hosted product-configuration fingerprint probe"
+  },
+  "n": 2893,
   "numeric": {
     "accuracy": 0.25993778085032837,
     "chance": 0.2,
@@ -39,111 +271,69 @@
         294
       ]
     ],
-    "labels": [
-      "lite",
-      "normal",
-      "fast",
-      "ultra",
-      "fusion"
-    ],
-    "n": 2893
-  },
-  "lexical": {
-    "accuracy": 0.25337020394054616,
-    "chance": 0.2,
-    "confusion_matrix": [
-      [
-        137,
-        116,
-        135,
-        117,
-        95
-      ],
-      [
-        124,
-        126,
-        134,
-        123,
-        93
-      ],
-      [
-        130,
-        136,
-        130,
-        124,
-        80
-      ],
-      [
-        127,
-        116,
-        146,
-        108,
-        103
-      ],
-      [
-        73,
-        55,
-        56,
-        77,
-        232
-      ]
-    ],
-    "labels": [
-      "lite",
-      "normal",
-      "fast",
-      "ultra",
-      "fusion"
-    ],
-    "n": 2893
-  },
-  "full": {
-    "accuracy": 0.2716902868994124,
-    "chance": 0.2,
-    "confusion_matrix": [
-      [
-        133,
-        120,
-        136,
-        125,
-        86
-      ],
-      [
-        126,
-        129,
-        144,
-        122,
-        79
-      ],
-      [
-        135,
-        134,
-        134,
-        126,
-        71
-      ],
-      [
-        128,
-        106,
-        158,
-        117,
-        91
-      ],
-      [
-        60,
-        44,
-        49,
-        67,
-        273
-      ]
-    ],
-    "labels": [
-      "lite",
-      "normal",
-      "fast",
-      "ultra",
-      "fusion"
-    ],
-    "n": 2893
+    "per_class": {
+      "fast": {
+        "fn": 516,
+        "fp": 344,
+        "precision": 0.19626168224299065,
+        "predicted": 428,
+        "recall": 0.14,
+        "support": 600,
+        "tp": 84
+      },
+      "fusion": {
+        "fn": 199,
+        "fp": 515,
+        "precision": 0.36341161928306553,
+        "predicted": 809,
+        "recall": 0.5963488843813387,
+        "support": 493,
+        "tp": 294
+      },
+      "lite": {
+        "fn": 470,
+        "fp": 419,
+        "precision": 0.23679417122040072,
+        "predicted": 549,
+        "recall": 0.21666666666666667,
+        "support": 600,
+        "tp": 130
+      },
+      "normal": {
+        "fn": 538,
+        "fp": 244,
+        "precision": 0.20261437908496732,
+        "predicted": 306,
+        "recall": 0.10333333333333333,
+        "support": 600,
+        "tp": 62
+      },
+      "ultra": {
+        "fn": 418,
+        "fp": 619,
+        "precision": 0.2272159800249688,
+        "predicted": 801,
+        "recall": 0.30333333333333334,
+        "support": 600,
+        "tp": 182
+      }
+    },
+    "uncertainty": {
+      "accuracy_task_bootstrap_ci": {
+        "hi": 0.27426597582038,
+        "lo": 0.24560193170058642,
+        "mean": 0.25970681994252054
+      },
+      "fusion_precision_task_bootstrap_ci": {
+        "hi": 0.4037184594953519,
+        "lo": 0.3274647887323944,
+        "mean": 0.36329256174654906
+      },
+      "fusion_recall_task_bootstrap_ci": {
+        "hi": 0.6468253968253969,
+        "lo": 0.5469387755102041,
+        "mean": 0.5953877967440383
+      }
+    }
   }
 }

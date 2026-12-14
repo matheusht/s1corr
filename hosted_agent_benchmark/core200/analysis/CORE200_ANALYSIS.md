@@ -2,6 +2,8 @@
 
 Valid rows: 2893/3000. Matched all-configuration positions: 493.
 
+Consensus AUROC in the unmatched table uses all available valid repetitions per task. Three-vote tasks use majority vote; exactly two-vote 1-1 ties count as `B` in the primary rule. See `../README.md` for tie-negative sensitivity and complete-three-repetition consensus metrics.
+
 ## Unmatched valid-row metrics
 
 | configuration | n | coverage | AUROC | accuracy | TPR | FPR | pairwise rep agreement | consensus AUROC |

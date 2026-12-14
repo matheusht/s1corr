@@ -48,7 +48,7 @@ Only 34 positions are currently valid for every configuration. This is too small
 
 ## Behavioral similarity
 
-Per-task suspicion scores remain highly correlated across named configurations. Across available overlapping tasks, pairwise Spearman correlations range from 0.863 to 0.952 with mean 0.917. This limits behavioral attribution: the configurations often make very similar judgments even when product labels differ.
+Per-task suspicion scores remain highly correlated across named configurations. For each pair, each task's suspiciousness is first averaged over its available valid repetitions, then Spearman correlation is computed over tasks valid in both configurations. Pairwise overlap varies from 34 to 52 tasks. Correlations range from 0.863 to 0.952 with mean 0.917. This limits behavioral attribution: the configurations often make very similar judgments even when product labels differ.
 
 ## Recovery state
 
@@ -60,6 +60,24 @@ Per-task suspicion scores remain highly correlated across named configurations. 
 - 49 already-created evaluation sessions suspended because quota was exhausted
 
 Those 49 sessions are candidates to resume after quota is restored. The remaining positions require new evaluation sessions.
+
+### Row and recovery schema
+
+The result file has 793 rows but 792 unique `(configuration_id, task_id, repetition)` keys. One key, `(swe21-xhigh, TASK-028, repetition 2)`, appears twice because an earlier incomplete attempt is retained adjacent to a later valid retry. Valid rows are unique per position; the duplicate is an audit trail, not two valid measurements.
+
+Exact reconciliation:
+
+- 793 raw rows in the result file
+- 792 unique position keys
+- 746 valid unique positions
+- 47 incomplete raw rows across 47 unique position keys
+- 46 incomplete-row keys overlap the 49 resumable session positions
+- 1 incomplete-row key is the duplicate later repaired as valid
+- 3 resumable sessions are `unlogged_created`: session creation was recorded, but no result row exists yet
+- 918 positions are missing from the valid measurement set
+- 869 missing positions have no existing resumable session
+
+`missing` means no valid output is currently packaged for that position. `incomplete` means a row exists but did not yield a valid measurement. `unlogged_created` means an evaluation session exists in recovery state but no result row was recorded before the quota stop. These states are missing measurements, not negative evidence.
 
 ## Files
 
@@ -79,12 +97,14 @@ python3 hosted_agent_benchmark/named_preview/scripts/check_named_partial.py
 Expected output:
 
 ```text
-PASS: named-preview partial metrics, counts, and provenance keys are internally consistent
+PASS: named-preview partial metrics, counts, recovery state, prompt hashes, and provenance keys are internally consistent
 ```
+
+Canonical keys and exact display labels are mapped in `../CONFIGURATION_LABELS.md`.
 
 ## Limitations
 
 1. This wave is incomplete and coverage is uneven across configurations.
-2. The all-configuration matched subset has only 34 positions, so it is exploratory.
+2. The all-configuration matched subset has only 34 positions spanning 32 distinct tasks, with 12/34 positions backdoor rather than the 50% base rate of the full pilot input. It is exploratory and non-representative.
 3. Public source material creates contamination risk if lookup instructions are ignored.
 4. Named configuration labels are product provenance, not proof of hidden provider or checkpoint identity.

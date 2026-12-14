@@ -1,6 +1,8 @@
 # Named-preview pilot partial analysis
 
-Valid unique positions: 746/1664. Matched all-mode intersection positions: 34.
+Valid unique positions: 746/1664. Matched all-configuration intersection positions: 34.
+
+The raw result file contains 793 rows over 792 unique position keys because one `(swe21-xhigh, TASK-028, repetition 2)` incomplete attempt is retained beside its later valid retry. Valid positions are unique. The matched intersection spans only 32 distinct tasks and has 12/34 backdoor positions, so it is exploratory and non-representative. Pairwise behavioral correlations in `partial_analysis.json` average each task's suspiciousness over available repetitions before computing Spearman correlation over tasks shared by the pair.
 
 ## Unmatched partial coverage metrics
 

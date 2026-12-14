@@ -38,3 +38,5 @@ Cross-configuration behavioral similarity is only indirect evidence. Similar beh
 ## Public labels
 
 Public result tables use product labels such as `lite`, `normal`, `fast`, `ultra`, and `fusion`. These labels mean only the selected hosted product configuration during the measurement window.
+
+Exact prompt construction, repetition tokens, measurement windows, and rerun boundaries are documented in `MEASUREMENT_PROTOCOL.md`.

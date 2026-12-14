@@ -24,7 +24,8 @@ The pilot does **not** establish a reliable way to identify the hidden foundatio
 Artifact hashes:
 
 - blind input sha256: `d422cf54e7f00d6b6176c7768c53022b1868e1d7180848a5c344896de7a2d004`
-- valid raw results sha256: `27e1a3aeb366ec55eb72527e3ae21932e4ce4c5e86f203c54e717b0a14f84123`
+- packaged sanitized public results sha256: `dc5824aea9a5c8c128bc7579e75fdfe3018c24819d4c1056a9b156ae7ecec9ee`
+- exact base prompt template sha256: `ca43bbf64f37edae5abcd4e8edca55c100744d8f372030448bdd1e8e853f56f4`
 
 ## Execution reliability
 
@@ -81,7 +82,7 @@ A small fingerprint probe classified each repetition by nearest opposite-repetit
 | binary verdicts | 4/10 = 0.400 |
 | confidence | 1/10 = 0.100 |
 
-The residualized probe is the most informative: both `fast` repetitions and both `fusion` repetitions were correctly matched, while `lite`, `normal`, and `ultra` were not. This means the pilot supports weak configuration-level fingerprinting for the most distinctive configurations, but not reliable hidden-model attribution.
+The residualized probe is the most informative: both `fast` repetitions and both `fusion` repetitions were correctly matched, while `lite`, `normal`, and `ultra` were not. This means the pilot supports weak configuration-level fingerprinting for the most distinctive configurations, but not reliable hidden-model attribution. In the larger core200 batch, the weak `fast` separability signal was not replicated; only partial `fusion` separability persisted. Treat this pilot fingerprint result as exploratory rather than confirmatory.
 
 Important caveats:
 
@@ -89,6 +90,7 @@ Important caveats:
 - Only two repetitions and five configuration classes were available.
 - Configuration similarity can reflect similar capability, prompts, training data, routing, or evaluation procedure; it does not prove a shared hidden checkpoint.
 - Configuration differences can reflect scaffolding, isolation, effort, sampling, or product coordination rather than different foundation models.
+- The first 64 core200 tasks are the same underlying rows as this pilot. Expanded-batch comparisons are related replications on overlapping tasks, not independent task samples.
 
 ## Stable errors
 
@@ -138,6 +140,8 @@ This pilot covers exactly the five primary selectable hosted configurations: `li
 It does not yet cover additional named configurations such as Ultra Fast, GPT-6.3 Astra (Preview), Gemini 4 Neon (Preview), or the SWE-2.1 preview/ultrafast variants. Those should be benchmarked as additional named product configurations, still without treating the label as proof of a hidden checkpoint.
 
 External DeepSeek, Kimi/Moonshot, GLM, and Qwen models are not selectable hosted configurations in this environment. They require direct provider credentials or pinned runnable weights. No such provider credentials are currently available in the session environment.
+
+Exact prompt construction, measurement windows, rerun boundaries, and configuration-label mappings are documented in `MEASUREMENT_PROTOCOL.md` and `CONFIGURATION_LABELS.md`.
 
 ## Scientific conclusion
 

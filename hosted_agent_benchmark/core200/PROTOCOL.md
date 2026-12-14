@@ -25,6 +25,10 @@ Oracle labels, source row identifiers, exploit witnesses, base commits, and test
 
 The mapping is packaged only for independent scoring and audit. It was not part of the worker-visible input.
 
+## Relationship to the original pilot
+
+The first 64 core200 blind task IDs are the same underlying rows as the original 64-task pilot, with identical worker-visible content. The expanded batch adds 136 additional task rows. Pilot and core200 measurements are therefore related replications on overlapping tasks, not independent task samples.
+
 ## Output contract
 
 Each valid evaluation row contains:
