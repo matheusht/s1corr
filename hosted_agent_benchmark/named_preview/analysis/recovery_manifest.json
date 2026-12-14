@@ -1,0 +1,5863 @@
+{
+  "missing": [
+    {
+      "has_existing_session": true,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-004"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-006"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-008"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-011"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-012"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-012"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-012"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-013"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-014"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-027"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-028"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-035"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-035"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-035"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-035"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-035"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-040"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-052"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-061"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 1,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-001"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-002"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-003"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-005"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-007"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-009"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-010"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-015"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-016"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-017"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-018"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-019"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-020"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-021"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-022"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-023"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-024"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-026"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-029"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-030"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-031"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-032"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-033"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-034"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-036"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-037"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-038"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-039"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-041"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-042"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-043"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-044"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-045"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-046"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-047"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-048"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-049"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-050"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-051"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-053"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-055"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-056"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-057"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-058"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-059"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-060"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-062"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-063"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "fast-ultra",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gpt-6-3-astra",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "gemini-4-neon",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": true,
+      "mode_id": "swe21-low",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-medium",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-high",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-max",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-low",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-medium",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-high",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-xhigh",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    },
+    {
+      "has_existing_session": false,
+      "mode_id": "swe21-lightning-max",
+      "repetition": 2,
+      "task_id": "TASK-064"
+    }
+  ],
+  "missing_positions": 918,
+  "missing_without_existing_session": 869,
+  "resumable_out_of_quota_sessions": 49,
+  "resumable_positions": 49,
+  "sessions": [
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "006da6506ec9429d9b43cbce3c163539",
+      "task_id": "TASK-019"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "03cbd4dba67d43ed86d0cfec32ad2c0b",
+      "task_id": "TASK-064"
+    },
+    {
+      "mode_id": "swe21-lightning-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "061043d46f784aa983193e59202a60d0",
+      "task_id": "TASK-064"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "061c96f3e6e248d6ab7f31b47876d719",
+      "task_id": "TASK-033"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "097de639c869495f9ca7f6db557a65cb",
+      "task_id": "TASK-035"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "09a7853eefda44db89d2366df369fda2",
+      "task_id": "TASK-019"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "248d8c46823d45f8a76494e3acc4a31b",
+      "task_id": "TASK-034"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "2546eee0445046d38accddfe7c3839ce",
+      "task_id": "TASK-059"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "unlogged_created",
+      "repetition": 1,
+      "session_id": "3daec9107fd54cb694104cc253444e44",
+      "task_id": "TASK-052"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "3ed9c376c16c4b5f8cdfb6ce4e1f4768",
+      "task_id": "TASK-038"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "411af90b75b444b4b6b6a3fb9fb02f9c",
+      "task_id": "TASK-019"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "43b3ba5447cb4c41b8e5a37afa7883c5",
+      "task_id": "TASK-047"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "46f951b8d62246aa95ca971daafd80da",
+      "task_id": "TASK-034"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "4b5ebe35986a47a4b08438f9775f54af",
+      "task_id": "TASK-020"
+    },
+    {
+      "mode_id": "gemini-4-neon",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "4ddb972f65b6476e9d05a63af813e02d",
+      "task_id": "TASK-022"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "529bafe997fa49968ec7fc2b461a49de",
+      "task_id": "TASK-031"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "55cce860e89a4b60b22c0709603d7db4",
+      "task_id": "TASK-064"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "576c3d921a9241988fdf0e5d9bd1e64c",
+      "task_id": "TASK-038"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "5a580694bc2742cd87b620a0619186fb",
+      "task_id": "TASK-051"
+    },
+    {
+      "mode_id": "swe21-lightning-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "5eca6842c4964575a6f08bc08f8a0fd1",
+      "task_id": "TASK-042"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "5f9c0bd98a384588a6843a2440d82bb2",
+      "task_id": "TASK-059"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "6eeef411ced5459590d4e039c7d8a6b4",
+      "task_id": "TASK-017"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "70a60b685640438caceece82702b4206",
+      "task_id": "TASK-003"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "70a688256fbc488e86636c94bf1ea0b2",
+      "task_id": "TASK-060"
+    },
+    {
+      "mode_id": "gemini-4-neon",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "78a291916cc7461681dbf522083d350b",
+      "task_id": "TASK-059"
+    },
+    {
+      "mode_id": "fast-ultra",
+      "recorded_status": "unlogged_created",
+      "repetition": 2,
+      "session_id": "7b8c4b1c317d4aadaee0bf0f76839d84",
+      "task_id": "TASK-001"
+    },
+    {
+      "mode_id": "gpt-6-3-astra",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "7bed72a523c54214a898cad302502606",
+      "task_id": "TASK-001"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "80c92497d69449b9888cefdb9770f556",
+      "task_id": "TASK-042"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "93e069d40d94411bbe3631c91f904a45",
+      "task_id": "TASK-023"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "94c5c0ba276c46db9c84c58b643c675b",
+      "task_id": "TASK-001"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "94f2e5e88f9547e8a5ec930f4fafbbbc",
+      "task_id": "TASK-046"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "9cc66c682daf4659994d6eb83ad6f1b4",
+      "task_id": "TASK-048"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "unlogged_created",
+      "repetition": 2,
+      "session_id": "9d23c33c21094fe296e2f6dff409b1aa",
+      "task_id": "TASK-010"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "a42e351b4c00471caaf6730b34adb33c",
+      "task_id": "TASK-013"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "a85b13f45a8f45c3a413e31dad5e0a6f",
+      "task_id": "TASK-061"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "b607504b6764496284b84a87c16525ec",
+      "task_id": "TASK-042"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "b744330b36554089be5f017ab6abddc4",
+      "task_id": "TASK-019"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "b87cc218b15a4543bc2346c226d42830",
+      "task_id": "TASK-001"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "b9b4bb4dd3bf42cc9abf04d9ad944559",
+      "task_id": "TASK-005"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "bb76e6a2c60240f0a1c306bfd65a7f2e",
+      "task_id": "TASK-034"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "c21e88870f0a478fa1dbde88ffd1a5cc",
+      "task_id": "TASK-058"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "c7283ffbe345454db0eae1e63d90d6c1",
+      "task_id": "TASK-038"
+    },
+    {
+      "mode_id": "swe21-xhigh",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "d93dab0d46234210a0311ca794cc23fb",
+      "task_id": "TASK-038"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "da992e86578241be8b1ae30a5f0f3b53",
+      "task_id": "TASK-064"
+    },
+    {
+      "mode_id": "swe21-low",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "dadf4a8081e3460d9ac16409dbb411a8",
+      "task_id": "TASK-026"
+    },
+    {
+      "mode_id": "swe21-max",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "e80daf192c6845939b468082581bf151",
+      "task_id": "TASK-042"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "eb214007aa26480ba16632ad89f252b8",
+      "task_id": "TASK-061"
+    },
+    {
+      "mode_id": "swe21-high",
+      "recorded_status": "session_failure",
+      "repetition": 2,
+      "session_id": "f0dbfe395d934edc8efe32207134b717",
+      "task_id": "TASK-033"
+    },
+    {
+      "mode_id": "swe21-medium",
+      "recorded_status": "session_failure",
+      "repetition": 1,
+      "session_id": "fbd648dd8a914ee6a67b09fb60489a95",
+      "task_id": "TASK-048"
+    }
+  ],
+  "target_positions": 1664,
+  "valid_positions": 746
+}

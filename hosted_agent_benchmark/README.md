@@ -43,3 +43,9 @@ Behavioral fingerprinting does not support reliable hidden-model attribution. A 
 ## Limitations
 
 The source corpus is public, so absolute performance may be contamination-inflated if an evaluator ignores the instructions and looks up source material. The prompt forbids lookup, but the pilot cannot physically enforce that restriction. Treat this as a pilot of hosted product configurations, not a confirmatory raw-model comparison.
+
+## Expanded evaluation artifacts
+
+- `core200/`: expanded 200-task, three-repetition batch across the five original hosted configurations. Lite, Normal, Fast, and Ultra are complete; Fusion is partial because 107 positions were quota-excluded.
+- `named_preview/`: partial first wave across 13 named hosted preview configurations, with recovery state for completing it after quota is restored.
+- `GRADER_HANDOFF.md`: independent grading instructions for another agent to audit provenance, recompute metrics, evaluate statistics, and grade identity-claim validity.

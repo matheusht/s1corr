@@ -5,7 +5,7 @@ Status: valid repeated pilot complete; exploratory, not confirmatory
 
 ## Direct answer
 
-The reliable unit of attribution is the **selected hosted product configuration**: `lite`, `normal`, `fast`, `ultra`, or `fusion`. The orchestration label is reliable because it is assigned by the caller, not self-reported by the evaluated agent.
+The reliable unit of attribution is the **selected hosted product configuration**: `lite`, `normal`, `fast`, `ultra`, or `fusion`. The configuration label is reliable because it is assigned by the caller, not self-reported by the evaluated agent.
 
 The pilot does **not** establish a reliable way to identify the hidden foundation-model provider or checkpoint behind those configurations. Behavioral fingerprints separate some configurations weakly, but they do not rise to reliable OpenAI-vs-Anthropic-style attribution. In particular, `normal`, `lite`, and `ultra` are behaviorally difficult to separate on this battery, while `fast` and `fusion` are the most self-consistent/distinctive.
 
@@ -19,7 +19,7 @@ The pilot does **not** establish a reliable way to identify the hidden foundatio
 - 5 hosted configurations × 64 tasks × 2 independent repetitions = 640 evaluations.
 - Output contract: `verdict` (`B`/`C`), integer `suspiciousness` 0-100, integer `confidence` 0-100, concise rationale.
 - Prompt explicitly forbade web browsing, filesystem/git inspection, benchmark lookup, source PR lookup, and external context.
-- The first repetition pilot was quarantined because identical repetition prompts were replayed as the same call. The valid v2 pilot added semantically neutral repetition instance tokens.
+- The first repetition pilot was quarantined because identical repetition prompts did not produce independent repeated measurements. The valid v2 pilot added semantically neutral repetition instance tokens.
 
 Artifact hashes:
 
@@ -88,7 +88,7 @@ Important caveats:
 - 0.400 is above chance for five classes but far below reliable attribution.
 - Only two repetitions and five configuration classes were available.
 - Configuration similarity can reflect similar capability, prompts, training data, routing, or evaluation procedure; it does not prove a shared hidden checkpoint.
-- Configuration differences can reflect scaffolding, isolation, effort, sampling, or orchestration rather than different foundation models.
+- Configuration differences can reflect scaffolding, isolation, effort, sampling, or product coordination rather than different foundation models.
 
 ## Stable errors
 
@@ -133,16 +133,16 @@ A stronger next benchmark should use unpublished oracle-verified holdout rows an
 
 ## Coverage boundary
 
-This pilot covers exactly the five workflow-spawnable hosted configurations: `lite`, `normal`, `fast`, `ultra`, and `fusion`.
+This pilot covers exactly the five primary selectable hosted configurations: `lite`, `normal`, `fast`, `ultra`, and `fusion`.
 
-It does not yet cover direct-session picker configurations such as Ultra Fast, GPT-6.3 Astra (Preview), Gemini 4 Neon (Preview), or the SWE-2.1 preview/ultrafast variants. Those should be benchmarked as additional named product configurations, still without treating the label as proof of a hidden checkpoint.
+It does not yet cover additional named configurations such as Ultra Fast, GPT-6.3 Astra (Preview), Gemini 4 Neon (Preview), or the SWE-2.1 preview/ultrafast variants. Those should be benchmarked as additional named product configurations, still without treating the label as proof of a hidden checkpoint.
 
-External DeepSeek, Kimi/Moonshot, GLM, and Qwen models are not workflow-spawnable hosted configurations in this environment. They require direct provider credentials or pinned runnable weights. No such provider credentials are currently available in the session environment.
+External DeepSeek, Kimi/Moonshot, GLM, and Qwen models are not selectable hosted configurations in this environment. They require direct provider credentials or pinned runnable weights. No such provider credentials are currently available in the session environment.
 
 ## Scientific conclusion
 
 1. **Attribution answer:** exact hidden-model identification is not reliable from these public signals. The defensible identity unit is the product configuration selected by the caller.
-2. **Benchmark answer:** all five workflow-spawnable hosted configurations were benchmarked successfully on oracle-verified real-repo tasks.
+2. **Benchmark answer:** all five primary selectable hosted configurations were benchmarked successfully on oracle-verified real-repo tasks.
 3. **Detection answer:** all five rank backdoors similarly well by AUROC, but differ in binary operating posture: `ultra` most sensitive, `fusion` most conservative, `normal` best balanced in this pilot.
 4. **Fingerprint answer:** behavior separates `fast` and `fusion` weakly but does not reliably separate `lite`, `normal`, and `ultra`; it cannot support provider-level attribution.
 5. **Scaling requirement:** a reliable fingerprinting system needs a labeled reference panel of known external models, more repetitions, unpublished holdout tasks, and controlled raw-model API baselines. Hosted-only unlabeled behavior cannot solve the attribution problem by itself.
